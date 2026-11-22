@@ -2,11 +2,763 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=index.html#/calculator/loan">
-  <title>Loan EMI Calculator - Calculate Fast</title>
-  <script>window.location.replace("index.html#/calculator/loan");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan EMI Calculator – Calculate Monthly Loan Repayments | Calculate Fast</title>
+  <meta name="description" content="Calculate monthly loan EMI, total interest payable, and annual amortization schedule using the standard monthly reducing balance method for personal, auto, and term loans.">
+  <meta name="keywords" content="loan EMI calculator, personal loan EMI, car loan EMI, auto loan calculator, reducing balance EMI, monthly reducing balance, loan amortization schedule, monthly installment calculator">
+  <link rel="canonical" href="https://calculate-fast.com/loan.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:site_name" content="Calculate Fast">
+  <meta property="og:title" content="Loan EMI Calculator – Calculate Monthly Loan Repayments | Calculate Fast">
+  <meta property="og:description" content="Free online Loan EMI Calculator using the standard monthly reducing balance method. Calculate EMI, total interest, and amortization schedule.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calculate-fast.com/loan.html">
+  <meta property="og:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Loan EMI Calculator – Calculate Monthly Loan Repayments | Calculate Fast">
+  <meta name="twitter:description" content="Free online Loan EMI Calculator using the standard monthly reducing balance method. Calculate EMI, total interest, and amortization schedule.">
+  <meta name="twitter:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://calculate-fast.com/loan.html#webpage",
+        "url": "https://calculate-fast.com/loan.html",
+        "name": "Loan EMI Calculator – Calculate Monthly Loan Repayments",
+        "description": "Calculate personal loan, auto loan, or term loan EMI using the standard monthly reducing-balance formula with an amortization schedule.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://calculate-fast.com/#website",
+          "url": "https://calculate-fast.com/",
+          "name": "Calculate Fast"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://calculate-fast.com/loan.html#software",
+        "name": "Loan EMI Calculator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://calculate-fast.com/loan.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://calculate-fast.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Financial Calculators",
+            "item": "https://calculate-fast.com/category-financial.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Loan EMI Calculator"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://calculate-fast.com/loan.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an Equated Monthly Installment (EMI)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Equated Monthly Installment (EMI) is a fixed payment amount made by a borrower to a lender on a specified calendar date each month. Each EMI payment consists of both principal repayment and interest charges, structured such that the loan balance is fully paid off by the end of the loan tenure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the monthly reducing balance method work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under the monthly reducing balance method widely used in retail banking, interest is computed only on the outstanding principal balance at the beginning of each monthly cycle, rather than on the initial loan amount. As you pay each EMI, a portion reduces the principal balance, resulting in progressively lower interest charges and higher principal repayment each month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Reducing Balance EMI and Flat Rate Loan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In a flat-rate loan, interest is calculated on the entire original loan amount throughout the full tenure, ignoring repayments. In contrast, reducing balance calculates interest only on the remaining balance. A 10% flat rate loan can be equivalent to a 17% to 19% effective annual percentage rate (APR) on a reducing balance basis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I prepay my loan to reduce total interest?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Making lump-sum prepayments directly reduces your outstanding principal balance. This either lowers your future monthly EMI or shortens your remaining loan tenure, significantly reducing total interest payable over the loan life. Prepayment terms, conditions, and potential fees depend on individual lender policies and loan agreements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does loan tenure affect my monthly EMI and total interest?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A longer tenure (e.g. 7 years vs 3 years) lowers your monthly EMI payment, making it more affordable in the short term. However, a longer tenure increases the total interest paid over the life of the loan. A shorter tenure increases monthly EMI but substantially cuts total interest."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css?v=4.0">
+  <link rel="stylesheet" href="css/calculators.css?v=4.0">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 </head>
 <body>
-  <p>Redirecting to <a href="index.html#/calculator/loan">Loan EMI Calculator</a>...</p>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo" title="Calculate Fast - Modern Online Calculators" aria-label="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast Logo" height="34" class="brand-logo-img">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <div class="nav-item-dropdown" id="megaMenuDropdown">
+            <a href="categories.html" class="nav-link dropdown-toggle active" id="btnMegaMenu" aria-expanded="false" aria-haspopup="true">
+              Calculators
+              <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <!-- Mega Menu Panel -->
+            <div class="mega-menu-panel" id="megaMenuPanel" role="region" aria-label="Calculator Categories">
+              <div class="mega-menu-grid">
+                <div class="mega-menu-col">
+                  <div class="mega-menu-col-header">
+                    <span class="mega-menu-col-icon">💰</span>
+                    <a href="category-financial.html" class="mega-menu-col-title">Financial</a>
+                  </div>
+                  <ul class="mega-menu-list">
+                    <li><a href="sip.html" class="mega-menu-link">SIP Calculator India</a></li>
+                    <li><a href="income-tax.html" class="mega-menu-link">Income Tax (New vs Old)</a></li>
+                    <li><a href="pension.html" class="mega-menu-link">Pension (EPF, EPS &amp; NPS)</a></li>
+                    <li><a href="mortgage.html" class="mega-menu-link">Home Loan EMI</a></li>
+                    <li><a href="loan.html" class="mega-menu-link active" style="font-weight:700; color:var(--blue-600);">Loan EMI Calculator</a></li>
+                    <li><a href="compound-interest.html" class="mega-menu-link">Compound Interest</a></li>
+                    <li><a href="lease.html" class="mega-menu-link">Car Lease vs Auto Loan</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu-col">
+                  <div class="mega-menu-col-header">
+                    <span class="mega-menu-col-icon">📐</span>
+                    <a href="category-math.html" class="mega-menu-col-title">Math &amp; Percent</a>
+                  </div>
+                  <ul class="mega-menu-list">
+                    <li><a href="index.html#/calculator/standard" class="mega-menu-link">Standard Calculator</a></li>
+                    <li><a href="index.html#/calculator/scientific" class="mega-menu-link">Scientific Calculator</a></li>
+                    <li><a href="index.html#/calculator/percentage" class="mega-menu-link">Percentage Calculator</a></li>
+                    <li><a href="index.html#/calculator/fractions" class="mega-menu-link">Fractions Calculator</a></li>
+                    <li><a href="index.html#/calculator/tip" class="mega-menu-link">Tip &amp; Bill Splitter</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu-col">
+                  <div class="mega-menu-col-header">
+                    <span class="mega-menu-col-icon">🏃</span>
+                    <a href="category-health.html" class="mega-menu-col-title">Health</a>
+                  </div>
+                  <ul class="mega-menu-list">
+                    <li><a href="index.html#/calculator/bmi" class="mega-menu-link">BMI Calculator</a></li>
+                    <li><a href="index.html#/calculator/calorie" class="mega-menu-link">Calorie &amp; TDEE</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu-col">
+                  <div class="mega-menu-col-header">
+                    <span class="mega-menu-col-icon">🔄</span>
+                    <a href="category-converters.html" class="mega-menu-col-title">Converters</a>
+                  </div>
+                  <ul class="mega-menu-list">
+                    <li><a href="index.html#/calculator/currency" class="mega-menu-link">Currency Converter</a></li>
+                    <li><a href="index.html#/calculator/length-converter" class="mega-menu-link">Length Converter</a></li>
+                    <li><a href="index.html#/calculator/weight-converter" class="mega-menu-link">Weight &amp; Mass</a></li>
+                    <li><a href="index.html#/calculator/temperature-converter" class="mega-menu-link">Temperature</a></li>
+                    <li><a href="index.html#/calculator/area-converter" class="mega-menu-link">Area Converter</a></li>
+                    <li><a href="index.html#/calculator/speed-converter" class="mega-menu-link">Speed Converter</a></li>
+                  </ul>
+                </div>
+                <div class="mega-menu-col">
+                  <div class="mega-menu-col-header">
+                    <span class="mega-menu-col-icon">🛠️</span>
+                    <a href="category-tools.html" class="mega-menu-col-title">Everyday Tools</a>
+                  </div>
+                  <ul class="mega-menu-list">
+                    <li><a href="salary.html" class="mega-menu-link">Salary &amp; Wage Converter</a></li>
+                    <li><a href="index.html#/calculator/age" class="mega-menu-link">Age Calculator</a></li>
+                    <li><a href="index.html#/calculator/discount" class="mega-menu-link">Discount Calculator</a></li>
+                    <li><a href="index.html#/calculator/word-counter" class="mega-menu-link">Word Counter</a></li>
+                    <li><a href="index.html#/calculator/data-storage" class="mega-menu-link">Data Storage &amp; Speed</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mega-menu-footer">
+                <a href="categories.html" class="mega-menu-footer-link">
+                  <span>Browse all 26 precision calculators</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="categories.html" class="nav-link">Categories</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <!-- Right Side Header Actions -->
+        <div class="header-actions">
+          <!-- Spotlight Search Trigger -->
+          <button type="button" class="search-trigger-btn js-open-search" id="btnOpenSearch" aria-label="Search calculators">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span class="search-placeholder-text">Search...</span>
+            <kbd class="search-shortcut-badge">⌘K</kbd>
+          </button>
+
+          <!-- Currency Selector Pill -->
+          <div class="currency-selector-wrapper" id="currencySelectorWrapper">
+            <button type="button" class="currency-pill-btn" id="btnOpenCurrencyModal" aria-label="Select Country and Currency" title="Choose from 160+ World Currencies">
+              <span class="currency-pill-flag" id="headerCurrencyFlag">🇮🇳</span>
+              <span class="currency-pill-text" id="headerCurrencyText">₹ INR</span>
+              <span class="currency-pill-badge">160+</span>
+              <svg class="currency-pill-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <select id="currencySelector" class="currency-fallback-select" title="Choose Country Currency">
+              <option value="INR" selected>🇮🇳 INR (₹) - India</option>
+              <option value="USD">🇺🇸 USD ($) - United States</option>
+              <option value="EUR">🇪🇺 EUR (€) - Eurozone</option>
+              <option value="GBP">🇬🇧 GBP (£) - United Kingdom</option>
+              <option value="AED">🇦🇪 AED (د.إ) - UAE</option>
+              <option value="SAR">🇸🇦 SAR (﷼) - Saudi Arabia</option>
+              <option value="CAD">🇨🇦 CAD (C$) - Canada</option>
+              <option value="AUD">🇦🇺 AUD (A$) - Australia</option>
+              <option value="JPY">🇯🇵 JPY (¥) - Japan</option>
+              <option value="SGD">🇸🇬 SGD (S$) - Singapore</option>
+              <option value="CHF">🇨🇭 CHF (CHF) - Switzerland</option>
+              <option value="CNY">🇨🇳 CNY (¥) - China</option>
+            </select>
+          </div>
+
+          <!-- History Drawer Trigger -->
+          <button type="button" class="btn-icon" id="btnOpenHistory" title="Calculation History" aria-label="Calculation History">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span class="badge-count" id="historyBadge" style="display:none;">0</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="history-drawer-backdrop" id="mobileNavDrawer" style="z-index: 1500;">
+    <div class="history-drawer" style="left:0; right:auto; transform: translateX(-100%);">
+      <div class="history-drawer-header">
+        <a href="index.html" class="brand-logo" title="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="32" class="brand-logo-img">
+        </a>
+        <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close menu">✕</button>
+      </div>
+      <div class="history-drawer-body">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin-bottom:0.4rem;">Navigation</div>
+        <a href="index.html" class="mega-menu-item-link" style="font-weight:600;">🏠 Home</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">📑 All Categories</a>
+        <a href="blog.html" class="mega-menu-item-link" style="font-weight:600;">📰 Blog &amp; Guides</a>
+        <a href="about.html" class="mega-menu-item-link" style="font-weight:600;">ℹ️ About Us</a>
+        <a href="contact.html" class="mega-menu-item-link" style="font-weight:600;">✉️ Contact Us</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Calculator Hubs</div>
+        <a href="category-financial.html" class="mega-menu-item-link">💰 Financial Calculators (8)</a>
+        <a href="category-math.html" class="mega-menu-item-link">📐 Math &amp; Percentage (5)</a>
+        <a href="category-health.html" class="mega-menu-item-link">🏃 Health &amp; Fitness (2)</a>
+        <a href="category-converters.html" class="mega-menu-item-link">🔄 Unit Converters (6)</a>
+        <a href="category-tools.html" class="mega-menu-item-link">🛠️ Tools &amp; Utilities (5)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Spotlight Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Spotlight Calculator Search">
+      <div class="search-modal-input-wrap">
+        <svg class="search-modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchModalInput" class="search-modal-input" placeholder="Type a calculator name or category..." autocomplete="off">
+        <button type="button" class="search-modal-esc" id="btnSearchEsc">ESC</button>
+      </div>
+      <div class="search-modal-filters">
+        <button class="search-filter-pill active" data-cat="all">All</button>
+        <button class="search-filter-pill" data-cat="financial">Financial</button>
+        <button class="search-filter-pill" data-cat="math">Math</button>
+        <button class="search-filter-pill" data-cat="health">Health</button>
+        <button class="search-filter-pill" data-cat="converters">Converters</button>
+        <button class="search-filter-pill" data-cat="tools">Tools</button>
+      </div>
+      <div class="search-modal-results" id="searchModalResults"></div>
+      <div class="search-modal-footer">
+        <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+        <span>26 calculators indexed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- World Currency Modal (160+ Currencies) -->
+  <div class="currency-modal-backdrop" id="currencyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="currencyModalTitle">
+    <div class="currency-modal">
+      <div class="currency-modal-header">
+        <div class="currency-modal-title-group">
+          <div class="currency-modal-icon-badge">🌍</div>
+          <div>
+            <h2 class="currency-modal-title" id="currencyModalTitle">Select Country &amp; Currency</h2>
+            <p class="currency-modal-subtitle">Choose from 160+ world currencies to customize calculations</p>
+          </div>
+        </div>
+        <button type="button" class="btn-icon" id="btnCloseCurrencyModal" aria-label="Close currency modal">✕</button>
+      </div>
+      <div class="currency-modal-search-wrap">
+        <div class="currency-search-bar">
+          <svg class="currency-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="currencySearchInput" class="currency-search-input" placeholder="Search 160+ currencies (e.g. India, USD, Euro, Yen, Dirham...)" autocomplete="off">
+        </div>
+        <div class="currency-featured-strip" id="currencyFeaturedStrip">
+          <span class="currency-featured-label">⭐ Quick Pick:</span>
+          <button type="button" class="currency-featured-chip" data-code="INR">🇮🇳 INR (₹)</button>
+          <button type="button" class="currency-featured-chip" data-code="USD">🇺🇸 USD ($)</button>
+          <button type="button" class="currency-featured-chip" data-code="EUR">🇪🇺 EUR (€)</button>
+          <button type="button" class="currency-featured-chip" data-code="GBP">🇬🇧 GBP (£)</button>
+          <button type="button" class="currency-featured-chip" data-code="AED">🇦🇪 AED (د.إ)</button>
+          <button type="button" class="currency-featured-chip" data-code="SAR">🇸🇦 SAR (﷼)</button>
+          <button type="button" class="currency-featured-chip" data-code="CAD">🇨🇦 CAD (C$)</button>
+          <button type="button" class="currency-featured-chip" data-code="AUD">🇦🇺 AUD (A$)</button>
+        </div>
+      </div>
+      <div class="currency-modal-body">
+        <div class="currency-grid" id="currencyModalGrid"></div>
+      </div>
+      <div class="currency-modal-footer">
+        <div id="currencyModalCount">160+ Currencies Available</div>
+        <div>Calculations update instantly upon selection.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- History Drawer -->
+  <div class="history-drawer-backdrop" id="historyDrawerBackdrop">
+    <div class="history-drawer" role="dialog" aria-modal="true" aria-label="Calculation History">
+      <div class="history-drawer-header">
+        <span class="history-drawer-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Calculation History
+        </span>
+        <button type="button" class="btn-icon" id="btnCloseHistory" aria-label="Close history">✕</button>
+      </div>
+      <div class="history-drawer-body" id="historyDrawerList"></div>
+      <div class="history-drawer-footer">
+        <button type="button" class="btn-clear-history" id="btnClearHistory">Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Calculator Page Container -->
+  <main class="page-main">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb Navigation">
+        <a href="index.html" class="breadcrumb-link">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="category-financial.html" class="breadcrumb-link">Financial Calculators</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Loan EMI Calculator</span>
+      </nav>
+
+      <!-- Calculator Page Header -->
+      <div class="calc-page-header">
+        <span class="calc-page-badge">Financial Calculator</span>
+        <h1 class="calc-page-title">Loan EMI Calculator (Monthly Reducing Balance Method)</h1>
+        <p class="calc-page-desc">
+          Calculate your exact monthly loan installment (EMI), total interest payable, and annual amortization schedule using the standard monthly reducing balance method. The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender.
+        </p>
+        <div class="calc-currency-notice" style="display:inline-flex; align-items:center; gap:0.5rem; background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; padding:0.45rem 0.85rem; font-size:0.85rem; font-weight:600; color:#065f46; margin-top:0.85rem;">
+          <span style="font-size:1.15rem; line-height:1;">🇮🇳</span>
+          <span><strong>Currency Notice:</strong> This calculator is strictly denominated in <strong>Indian Rupees (₹ INR)</strong>. The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender.</span>
+        </div>
+      </div>
+
+      <!-- Mount Target for Verified Calculator UI -->
+      <div id="calculatorContainer" class="calculator-mount-area">
+        <!-- The Loan EMI template and binder are mounted here via JavaScript -->
+        <noscript>
+          <div style="padding: 2rem; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; color: #92400e; text-align: center;">
+            <h3 style="margin-bottom: 0.5rem;">JavaScript Required</h3>
+            <p>Please enable JavaScript in your browser to use the interactive Loan EMI Calculator with real-time sliders and amortization tables.</p>
+          </div>
+        </noscript>
+      </div>
+
+      <!-- In-Content AdSense Slot -->
+      <div class="ad-banner-wrapper in-content" data-ad-slot="calculator-in-article" style="margin: 2.5rem 0;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-slot-box ad-in-article">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+               data-ad-slot="5005005005"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <div class="ad-placeholder-preview">
+            <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <span>Google AdSense In-Article Responsive Banner <span class="ad-placeholder-badge">Auto / Fluid</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Value Educational & Formula Content -->
+      <section class="calc-educational-content" style="background:#ffffff; border:1px solid var(--slate-200); border-radius:16px; padding:2.5rem; margin-top:2rem; box-shadow:0 4px 14px rgba(0,0,0,0.04);">
+        <h2 style="font-size:1.6rem; color:var(--slate-900); margin-bottom:1rem; font-weight:800;">
+          How Loan EMI is Calculated: The Standard Monthly Reducing Balance Formula
+        </h2>
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+          Retail term loans—including personal loans, auto loans, and consumer loans—are amortized using the standard <strong>Monthly Reducing Balance Method</strong>. The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender. Unlike flat-rate calculations, reducing balance ensures that interest is charged strictly on the remaining outstanding principal balance at the start of each month.
+        </p>
+
+        <div style="background:var(--slate-50); border:1px solid var(--slate-200); border-left:4px solid var(--blue-600); border-radius:8px; padding:1.25rem 1.5rem; margin-bottom:2rem; font-family:'JetBrains Mono', monospace; font-size:1.05rem; color:var(--slate-900);">
+          <strong>Mathematical Formula:</strong><br><br>
+          EMI = P &times; [ r(1 + r)<sup>n</sup> ] / [ (1 + r)<sup>n</sup> - 1 ]
+        </div>
+
+        <h3 style="font-size:1.15rem; color:var(--slate-900); margin-bottom:0.75rem; font-weight:700;">Formula Variables Explained:</h3>
+        <ul style="color:var(--slate-600); line-height:1.8; margin-left:1.5rem; margin-bottom:2rem;">
+          <li><strong>P (Principal Loan Amount):</strong> The initial amount of money borrowed from the bank or NBFC.</li>
+          <li><strong>r (Periodic Monthly Interest Rate):</strong> The annual nominal interest rate divided by 12 months and expressed as a decimal: <code>r = (Annual Rate / 100) / 12</code>. For example, 10.5% p.a. gives <code>0.105 / 12 = 0.00875</code>.</li>
+          <li><strong>n (Tenure in Months):</strong> The total duration of the loan expressed in months: <code>Tenure in Years &times; 12</code>. A 5-year loan equals 60 monthly installments.</li>
+        </ul>
+
+        <h2 style="font-size:1.4rem; color:var(--slate-900); margin-top:2rem; margin-bottom:1rem; font-weight:800;">
+          Reducing Balance vs. Flat Rate Loans: Avoid the Deceptive Flat-Rate Trap
+        </h2>
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.25rem;">
+          Some lenders and car dealerships quote flat interest rates (e.g., "Flat 7.5% p.a.") to make loans appear cheaper than they truly are. In a flat rate loan, interest is calculated on the entire original principal for the entire loan life, ignoring that you are repaying principal every month.
+        </p>
+
+        <div class="calc-table-wrap" style="margin-bottom:2rem;">
+          <table class="calc-data-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Standard Reducing Balance Method</th>
+                <th>Flat Rate Method (Deceptive)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Interest Base</strong></td>
+                <td>Calculated only on remaining outstanding principal</td>
+                <td>Calculated on the full initial loan amount forever</td>
+              </tr>
+              <tr>
+                <td><strong>Effective Annual Cost (APR)</strong></td>
+                <td>Matches stated interest rate (e.g. 10.5% APR)</td>
+                <td>Almost double the stated rate (7% flat &approx; 13%–14% APR)</td>
+              </tr>
+              <tr>
+                <td><strong>Principal Reduction</strong></td>
+                <td>Increases with every monthly installment</td>
+                <td>Remains fixed on paper until the final month</td>
+              </tr>
+              <tr>
+                <td><strong>Prepayment Benefit</strong></td>
+                <td>Directly cuts outstanding principal &amp; future interest</td>
+                <td>Minimal or zero interest benefit upon early closure</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style="font-size:1.4rem; color:var(--slate-900); margin-top:2rem; margin-bottom:1rem; font-weight:800;">
+          Frequently Asked Questions (FAQ)
+        </h2>
+        <div class="faq-container" style="margin-top:1.25rem;">
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h4 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">What is an Equated Monthly Installment (EMI)?</h4>
+            <p style="color:var(--slate-600); line-height:1.7;">An Equated Monthly Installment (EMI) is a fixed payment amount made by a borrower to a lender on a specified calendar date each month. Each EMI payment consists of both principal repayment and interest charges, structured such that the loan balance is fully paid off by the end of the loan tenure.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h4 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">How does the monthly reducing balance method work?</h4>
+            <p style="color:var(--slate-600); line-height:1.7;">Under the monthly reducing balance method widely used in retail banking, interest is computed only on the outstanding principal balance at the beginning of each monthly cycle, rather than on the initial loan amount. As you pay each EMI, a portion reduces the principal balance, resulting in progressively lower interest charges and higher principal repayment each month.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h4 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">What is the difference between Reducing Balance EMI and Flat Rate Loan?</h4>
+            <p style="color:var(--slate-600); line-height:1.7;">In a flat-rate loan, interest is calculated on the entire original loan amount throughout the full tenure, ignoring repayments. In contrast, reducing balance calculates interest only on the remaining balance. A 10% flat rate loan can be equivalent to a 17% to 19% effective annual percentage rate (APR) on a reducing balance basis.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h4 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">Can I prepay my loan to reduce total interest?</h4>
+            <p style="color:var(--slate-600); line-height:1.7;">Yes. Making lump-sum prepayments directly reduces your outstanding principal balance. This either lowers your future monthly EMI or shortens your remaining loan tenure, significantly reducing total interest payable over the loan life. Prepayment terms, conditions, and potential fees depend on individual lender policies and loan agreements.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h4 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">Does loan tenure affect my monthly EMI and total interest?</h4>
+            <p style="color:var(--slate-600); line-height:1.7;">Yes. A longer tenure (e.g. 7 years vs 3 years) lowers your monthly EMI payment, making it more affordable in the short term. However, a longer tenure increases the total interest paid over the life of the loan. A shorter tenure increases monthly EMI but substantially cuts total interest.</p>
+          </div>
+        </div>
+
+        <div style="background:#fffbeb; border-left:4px solid #f59e0b; border-radius:0 8px 8px 0; padding:1.25rem 1.5rem; margin-top:2rem; font-size:0.88rem; color:#92400e; line-height:1.65;">
+          <strong>Disclaimer:</strong> This Loan EMI Calculator provides mathematical projections based on the standard monthly reducing balance formula. The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender.
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" title="Calculate Fast">
+            <img src="assets/logo.svg" alt="Calculate Fast" height="34" class="brand-logo-img">
+          </a>
+          <p class="footer-desc">
+            Calculate Fast provides precision financial tools for loans, taxes, mutual funds, and retirement. 100% private in-browser calculations.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Financial Calculators</div>
+          <ul class="footer-link-list">
+            <li><a href="sip.html" class="footer-link">SIP Calculator India</a></li>
+            <li><a href="income-tax.html" class="footer-link">Income Tax Calculator</a></li>
+            <li><a href="mortgage.html" class="footer-link">Home Loan EMI</a></li>
+            <li><a href="pension.html" class="footer-link">Pension &amp; NPS</a></li>
+            <li><a href="loan.html" class="footer-link" style="color:var(--blue-400); font-weight:600;">Loan EMI Calculator</a></li>
+            <li><a href="compound-interest.html" class="footer-link">Compound Interest</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Other Categories</div>
+          <ul class="footer-link-list">
+            <li><a href="category-math.html" class="footer-link">Math &amp; Percentage (5)</a></li>
+            <li><a href="category-health.html" class="footer-link">Health &amp; Fitness (2)</a></li>
+            <li><a href="category-converters.html" class="footer-link">Unit Converters (6)</a></li>
+            <li><a href="category-tools.html" class="footer-link">Everyday Tools (5)</a></li>
+            <li><a href="categories.html" class="footer-link">All Categories (26)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Company &amp; Legal</div>
+          <ul class="footer-link-list">
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            <li><a href="blog.html" class="footer-link">Blog &amp; Guides</a></li>
+            <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Calculate Fast. All rights reserved. Precision-engineered calculation suite.
+        </div>
+        <div class="footer-legal-links">
+          <a href="categories.html" class="footer-link">All Categories</a>
+          <a href="blog.html" class="footer-link">Blog</a>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="contact.html" class="footer-link">Contact Us</a>
+          <a href="disclaimer.html" class="footer-link">Disclaimer</a>
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sourced Dependencies (Unmodified Shared Layers) -->
+  <script src="js/data.js?v=4.0"></script>
+  <script src="js/engine.js?v=4.0"></script>
+  <script src="js/history.js?v=4.0"></script>
+  <script src="js/ui.js?v=4.0"></script>
+  <script src="js/search.js?v=4.0"></script>
+  <script src="js/megamenu.js?v=4.0"></script>
+
+  <!-- Standalone Mount & Parameter Initialization Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Initialize Shared Header Subsystems
+      if (window.SearchModal) SearchModal.init();
+      if (window.Navigation) {
+        Navigation.initScrollListener();
+        Navigation.initMegaMenu();
+        Navigation.initMobileDrawer();
+        Navigation.initCurrencyPreference();
+      }
+      if (window.HistoryManager) HistoryManager.init();
+
+      // 2. Resolve Calculator Metadata from Data Registry
+      const rawMeta = (window.CALCULATORS || []).find(c => c.slug === 'loan') || {};
+      const calcMeta = Object.assign({}, rawMeta, {
+        id: rawMeta.id || 'loan',
+        slug: 'loan',
+        title: 'Loan EMI Calculator (Monthly Reducing Balance Method)',
+        category: 'financial'
+      });
+
+      // 3. Define Modular Mount & Render Function with Input Preservation
+      const renderAndBindLoan = (preserveCurrentInputs = false) => {
+        let currentAmount = 500000;
+        let currentRate = 10.5;
+        let currentTenure = 5;
+
+        if (preserveCurrentInputs) {
+          const curAmtEl = document.getElementById('loanAmount');
+          const curRateEl = document.getElementById('loanRate');
+          const curTenEl = document.getElementById('loanTenure');
+          if (curAmtEl && !isNaN(parseFloat(curAmtEl.value))) currentAmount = parseFloat(curAmtEl.value);
+          if (curRateEl && !isNaN(parseFloat(curRateEl.value))) currentRate = parseFloat(curRateEl.value);
+          if (curTenEl && !isNaN(parseFloat(curTenEl.value))) currentTenure = parseFloat(curTenEl.value);
+        } else {
+          // Parse & validate URL search parameters on initial page load
+          const params = new URLSearchParams(window.location.search);
+          const pAmount = parseFloat(params.get('amount'));
+          const pRate = parseFloat(params.get('rate'));
+          const pTenure = parseFloat(params.get('tenure'));
+
+          // Support legitimate loan amounts up to ₹10 Crore (100,000,000), including ₹1.5 Cr
+          if (!isNaN(pAmount) && pAmount >= 10000 && pAmount <= 100000000) {
+            currentAmount = pAmount;
+          }
+          // Support interest rates from 1.0% to 30.0%
+          if (!isNaN(pRate) && pRate >= 1.0 && pRate <= 30.0) {
+            currentRate = pRate;
+          }
+          // Support long-term loan tenures up to 30 years (e.g. 20Y, 25Y, 30Y)
+          if (!isNaN(pTenure) && pTenure >= 1 && pTenure <= 30) {
+            currentTenure = Math.round(pTenure);
+          }
+        }
+
+        const container = document.getElementById('calculatorContainer');
+        if (!container || !window.CalculatorUI || typeof window.CalculatorUI.getLoanTemplate !== 'function') return;
+
+        // Anchor CalculatorUI currency strictly to Indian Rupee (₹ INR)
+        // Guard against non-INR symbol substitution to ensure financial integrity
+        if (window.CalculatorUI) {
+          try {
+            Object.defineProperty(window.CalculatorUI, 'activeCurrency', {
+              get: () => '₹',
+              set: () => {}, // Guard against external overrides from global selector
+              configurable: true
+            });
+          } catch (e) {
+            window.CalculatorUI.activeCurrency = '₹';
+          }
+          window.CalculatorUI.activeCalcSlug = 'loan';
+        }
+
+        // Mount fresh template strictly denominated in ₹ INR and sanitized of RBI wording
+        let templateHtml = window.CalculatorUI.getLoanTemplate(calcMeta);
+        templateHtml = templateHtml
+          .replace(/<!-- RBI Standard Banner -->/g, '<!-- Standard Reducing Balance Formula Banner -->')
+          .replace(/<span><strong>RBI Standard:<\/strong>[\s\S]*?<\/span>/g,
+            '<span><strong>Standard Formula:</strong> The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender.</span>')
+          .replace(/Calculate Loan EMI \(RBI Method\)/g, 'Calculate Loan EMI (Monthly Reducing Balance)')
+          .replace(/Loan Amortization Milestone Schedule \(RBI Reducing Balance Method\)/g, 'Loan Amortization Milestone Schedule (Monthly Reducing Balance Method)');
+        container.innerHTML = templateHtml;
+
+        // Apply preserved/URL values and align input attributes
+        const inputAmount = document.getElementById('loanAmount');
+        const sliderAmount = document.getElementById('sliderLoanAmount');
+        const inputRate = document.getElementById('loanRate');
+        const sliderRate = document.getElementById('sliderLoanRate');
+        const inputTenure = document.getElementById('loanTenure');
+
+        if (inputAmount) {
+          inputAmount.max = "100000000"; // Align input max with 10 Cr limit
+          inputAmount.value = currentAmount;
+          if (sliderAmount) {
+            sliderAmount.value = Math.min(Math.max(currentAmount, 25000), 5000000);
+          }
+          document.querySelectorAll('#loanAmountPresets [data-lamt]').forEach(b => {
+            b.classList.toggle('active', b.getAttribute('data-lamt') === String(currentAmount));
+          });
+        }
+
+        if (inputRate) {
+          inputRate.max = "30";
+          inputRate.value = currentRate;
+          if (sliderRate) {
+            sliderRate.value = Math.min(Math.max(currentRate, 6.5), 20.0);
+          }
+          document.querySelectorAll('#loanRatePresets [data-lrate]').forEach(b => {
+            b.classList.toggle('active', parseFloat(b.getAttribute('data-lrate')) === currentRate);
+          });
+        }
+
+        if (inputTenure) {
+          inputTenure.max = "30"; // Align input max with 30-year limit
+          inputTenure.value = currentTenure;
+          document.querySelectorAll('[data-loanterm]').forEach(b => {
+            b.classList.toggle('active', b.getAttribute('data-loanterm') === String(currentTenure));
+          });
+        }
+
+        // Invoke verified event binder on the newly mounted elements
+        if (typeof window.CalculatorUI.bindLoanCalculator === 'function') {
+          window.CalculatorUI.bindLoanCalculator();
+        }
+      };
+
+      // 4. Currency Selector Guard: Keep Loan EMI strictly in ₹ INR without artificial conversion
+      if (window.CalculatorUI) {
+        window.CalculatorUI.updateCurrencyAcrossDom = function(symbol, code) {
+          // Preserve header pill & preferences, but keep Loan calculations firmly in ₹ INR
+          if (code !== 'INR' && window.Toast) {
+            window.Toast.show(
+              'Currency saved. Loan EMI Calculator remains denominated in Indian Rupees (₹ INR).',
+              'info'
+            );
+          }
+        };
+      }
+
+      // 5. Initial Render and Bind (Guaranteed ₹ INR Denomination)
+      renderAndBindLoan(false);
+    });
+  </script>
 </body>
 </html>
