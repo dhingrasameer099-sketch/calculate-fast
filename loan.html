@@ -413,6 +413,10 @@
         <p class="calc-page-desc">
           Calculate your exact monthly loan installment (EMI), total interest payable, and annual amortization schedule using the standard RBI monthly reducing balance method. Suitable for personal loans, auto loans, and general term financing.
         </p>
+        <div class="calc-currency-notice" style="display:inline-flex; align-items:center; gap:0.5rem; background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; padding:0.45rem 0.85rem; font-size:0.85rem; font-weight:600; color:#065f46; margin-top:0.85rem;">
+          <span style="font-size:1.15rem; line-height:1;">🇮🇳</span>
+          <span><strong>Currency Notice:</strong> This calculator is specifically calibrated to RBI banking standards and is strictly denominated in <strong>Indian Rupees (₹ INR)</strong>.</span>
+        </div>
       </div>
 
       <!-- Mount Target for Verified Calculator UI -->
@@ -670,15 +674,22 @@
         const container = document.getElementById('calculatorContainer');
         if (!container || !window.CalculatorUI || typeof window.CalculatorUI.getLoanTemplate !== 'function') return;
 
-        // Synchronize CalculatorUI currency state directly with Navigation active currency
-        if (window.Navigation && window.Navigation.activeCurrency) {
-          window.CalculatorUI.activeCurrency = window.Navigation.activeCurrency;
-        } else {
-          window.CalculatorUI.activeCurrency = '₹';
+        // Anchor CalculatorUI currency strictly to Indian Rupee (₹ INR)
+        // Guard against non-INR symbol substitution to ensure financial integrity
+        if (window.CalculatorUI) {
+          try {
+            Object.defineProperty(window.CalculatorUI, 'activeCurrency', {
+              get: () => '₹',
+              set: () => {}, // Guard against external overrides from global selector
+              configurable: true
+            });
+          } catch (e) {
+            window.CalculatorUI.activeCurrency = '₹';
+          }
+          window.CalculatorUI.activeCalcSlug = 'loan';
         }
-        window.CalculatorUI.activeCalcSlug = 'loan';
 
-        // Mount fresh template with active currency symbol
+        // Mount fresh template strictly denominated in ₹ INR
         container.innerHTML = window.CalculatorUI.getLoanTemplate(calcMeta);
 
         // Apply preserved/URL values and align input attributes
@@ -724,15 +735,20 @@
         }
       };
 
-      // 4. Connect Currency Selection to Calculator Re-rendering (Defect B Fix)
+      // 4. Currency Selector Guard: Keep Loan EMI strictly in ₹ INR without artificial conversion
       if (window.CalculatorUI) {
         window.CalculatorUI.updateCurrencyAcrossDom = function(symbol, code) {
-          window.CalculatorUI.activeCurrency = symbol;
-          renderAndBindLoan(true); // Preserve user inputs across currency changes
+          // Preserve header pill & preferences, but keep Loan calculations firmly in ₹ INR
+          if (code !== 'INR' && window.Toast) {
+            window.Toast.show(
+              'Currency saved. Loan EMI Calculator remains denominated in Indian Rupees (₹ INR).',
+              'info'
+            );
+          }
         };
       }
 
-      // 5. Initial Render and Bind (Defect A & Boundary D Fixes)
+      // 5. Initial Render and Bind (Guaranteed ₹ INR Denomination)
       renderAndBindLoan(false);
     });
   </script>
