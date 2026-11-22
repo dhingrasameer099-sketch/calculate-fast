@@ -110,7 +110,12 @@ The previous minimal stub pages were completely upgraded into authoritative, res
   - **Income Tax Department (CBDT) Disclosures:** Tax calculations reflect provisions under Section 115BAC (Finance Act 2024) and Old Regime brackets, subject to annual legislative updates.
   - **WHO Health Disclosures:** Body Mass Index (BMI) and Calorie (TDEE) estimators serve purely as general screening benchmarks and cannot replace professional medical diagnosis.
 
-*Note: All legal pages include standardized placeholders `[Operator Name / Legal Entity]`, `[support@calculate-fast.com]`, and `[Jurisdiction / Governing Law]` for future formal legal entity insertion.*
+*Note on Legal Entities, Governing Law & Regulatory Flags:*
+- **Operator Name:** Flagged explicitly as `[PENDING LEGAL CONFIRMATION: Operator Name / Legal Entity]`.
+- **Support Channel:** Flagged explicitly as `[PENDING CONFIRMATION: Official Support Email Address / e.g., support@calculate-fast.com]`.
+- **Governing Law & Jurisdiction:** Set explicitly to **India** across `terms.html`, `privacy.html`, and `disclaimer.html`.
+- **Privacy Nuance & Contact Disclosures:** Nuanced distinctions clarify that while calculator operations execute client-side in the browser, visiting web pages involves standard network requests to Google Fonts and Google AdSense, and contact form messages are saved locally to `localStorage` (`calc_fast_inquiries`) rather than submitted to an automated marketing CRM.
+- **Regulatory & Tax References:** Statutorily cited frameworks (SEBI mutual fund guidelines, AMFI risk warnings, RBI reducing-balance directives, CBDT Section 115BAC / Finance Act 2024 provisions, and WHO BMI cutoffs) are explicitly flagged with `[PENDING LEGAL & TECHNICAL VERIFICATION]` notices in `disclaimer.html`, `terms.html`, and `category-financial.html`.
 
 ---
 
@@ -163,11 +168,11 @@ An automated PowerShell verification test suite (`scratch/validate_phase2.ps1`) 
   [OK] categories.html - Exactly 5 category cards present
 
 === 5. VALIDATING LEGAL DISCLOSURES & PLACEHOLDERS ===
-  [OK] privacy.html - Correctly discloses LocalStorage keys and AdSense cookies
-  [OK] disclaimer.html - Correctly includes SEBI, RBI, Income Tax 115BAC, and WHO BMI regulatory disclosures
-  [OK] privacy.html - Includes standard legal placeholder [Operator Name / Legal Entity]
-  [OK] terms.html - Includes standard legal placeholder [Operator Name / Legal Entity]
-  [OK] disclaimer.html - Includes standard legal placeholder [Operator Name / Legal Entity]
+  [OK] privacy.html - Correctly discloses LocalStorage keys, AdSense cookies, and client-side scope
+  [OK] disclaimer.html - Correctly flags SEBI, RBI, Income Tax 115BAC, and WHO BMI with pending verification notices
+  [OK] privacy.html - Includes unmistakable pending operator and support email placeholders
+  [OK] terms.html - Includes unmistakable pending operator placeholder and sets governing law to India
+  [OK] disclaimer.html - Includes unmistakable pending operator placeholder and sets jurisdiction to India
 
 === 6. ENGINE SAFETY CHECK ===
   [OK] git diff js/engine.js: 0 lines changed (100% untouched)
