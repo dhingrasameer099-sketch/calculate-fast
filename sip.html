@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIP Calculator India – Calculate Mutual Fund SIP Returns | Calculate Fast</title>
+  <meta name="description" content="Calculate future returns on your mutual fund Systematic Investment Plan (SIP) in India. Free online SIP calculator following SEBI/AMFI guidelines with Annuity Due and Ordinary Annuity models, annual step-up top-up, inflation-adjusted purchasing power, and capital gains tax analysis.">
+  <meta name="keywords" content="SIP calculator, SIP calculator India, mutual fund SIP returns, SEBI AMFI guidelines, step up SIP calculator, annuity due SIP, inflation adjusted SIP, capital gains tax mutual funds, Nifty 50 SIP">
+  <link rel="canonical" href="https://calculator-fast.com/sip.html">
+  <meta property="og:title" content="SIP Calculator India – Calculate Mutual Fund SIP Returns">
+  <meta property="og:description" content="Free, mathematically rigorous Indian mutual fund SIP calculator featuring Annuity Due and Ordinary Annuity timing, annual step-up, inflation discounting, and SEBI/AMFI compliance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calculator-fast.com/sip.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SIP Calculator India – Calculate Mutual Fund SIP Returns">
+  <meta name="twitter:description" content="Plan your Indian mutual fund wealth with accurate Beginning-of-Month and End-of-Month compounding, step-up, and inflation adjustments.">
+
+  <!-- Google AdSense SPA Integration -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-900: #0f172a;
+      --emerald: #059669;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--slate-50);
+      color: var(--slate-700);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .page-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 2.5rem;
+      border-radius: 16px;
+      border: 1px solid var(--slate-200);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      margin-bottom: 0.75rem;
+    }
+    h1 { font-size: 2rem; color: var(--slate-900); margin-bottom: 0.75rem; line-height: 1.25; }
+    h2 { font-size: 1.35rem; color: var(--slate-900); margin: 2rem 0 0.75rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--slate-200); }
+    h3 { font-size: 1.1rem; color: var(--slate-900); margin: 1.25rem 0 0.5rem; }
+    p { margin-bottom: 1rem; }
+    .interactive-cta {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      margin: 1.75rem 0;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+      transition: background 0.15s ease;
+    }
+    .cta-btn:hover { background: var(--primary-dark); }
+    .formula-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.95rem;
+      color: var(--slate-900);
+      margin: 1rem 0;
+      overflow-x: auto;
+    }
+    .example-card {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin: 1rem 0;
+    }
+    .disclaimer-box {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      padding: 1rem 1.25rem;
+      font-size: 0.88rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    ul, ol { margin-left: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .faq-item {
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--slate-100);
+      padding-bottom: 1rem;
+    }
+    .faq-q { font-weight: 700; color: var(--slate-900); margin-bottom: 0.35rem; }
+    .meta-bar {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--slate-200);
+      font-size: 0.82rem;
+      color: var(--slate-600);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    a { color: var(--primary); }
+
+    /* Google AdSense Ready Containers */
+    .ad-banner-wrapper {
+      margin: 1.75rem auto;
+      text-align: center;
+      width: 100%;
+    }
+    .ad-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      margin-bottom: 0.35rem;
+    }
+    .ad-slot-box {
+      width: 100%;
+      background: #fbfcfe;
+      border: 1px dashed #cbd5e1;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 90px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+    .ad-placeholder-preview {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1rem;
+      color: #94a3b8;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .ad-placeholder-badge {
+      background: #f1f5f9;
+      color: #475569;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.65rem;
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 1rem 0.5rem; }
+      .page-container { padding: 1.25rem; border-radius: 12px; }
+      h1 { font-size: 1.5rem; }
+      h2 { font-size: 1.2rem; }
+      .formula-box { font-size: 0.82rem; padding: 0.75rem; }
+      .interactive-cta { padding: 1.25rem 1rem; }
+      .cta-btn { width: 100%; text-align: center; }
+      .ad-slot-box { min-height: 100px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <span class="badge">Indian Mutual Funds • SEBI & AMFI Compliant</span>
+    <h1>SIP Calculator India – Calculate Mutual Fund SIP Returns</h1>
+    <p>
+      A Systematic Investment Plan (SIP) is one of the most effective and disciplined wealth-creation avenues for Indian retail investors. By contributing a fixed sum on a monthly schedule into mutual funds, investors benefit from <strong>Rupee Cost Averaging</strong> and the compounding interest of market growth without having to time volatile market peaks and troughs.
+    </p>
+
+    <div class="interactive-cta">
+      <h3 style="margin-top:0; color:#1e3a8a;">Ready to simulate your Mutual Fund SIP?</h3>
+      <p style="color:#1e40af; font-size:0.95rem; margin-bottom:1rem;">
+        Use our interactive calculator with synced sliders, live Donut charts, Step-Up SIP top-ups, inflation purchasing power, and scenario analysis.
+      </p>
+      <a href="index.html#/calculator/sip" class="cta-btn">Open Interactive SIP Calculator &rarr;</a>
+    </div>
+
+    <!-- Google AdSense Ready Slot (Top Banner) -->
+    <div class="ad-banner-wrapper" data-ad-slot="sip-top-banner">
+      <div class="ad-label">Advertisement</div>
+      <div class="ad-slot-box">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="6006006006"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <div class="ad-placeholder-preview">
+          <span>Google AdSense Responsive Unit <span class="ad-placeholder-badge">728×90 / 320×100</span></span>
+        </div>
+      </div>
+    </div>
+
+    <h2>1. The Mathematics of SIP: Annuity Due vs. Ordinary Annuity</h2>
+    <p>
+      In financial mathematics, a Systematic Investment Plan represents a recurring stream of equal periodic cash flows compounded at an expected periodic rate of return. Depending on when your bank auto-debit transfers your contribution, two distinct mathematical formulas apply:
+    </p>
+
+    <h3>A. Beginning-of-Month SIP (Annuity Due)</h3>
+    <p>
+      In India, most mutual fund SIPs are scheduled on designated dates at the beginning or early part of the month (e.g. 1st, 5th, or 10th of each month). Because each installment begins compounding immediately from the first day of that month, it compounds for the full period:
+    </p>
+    <div class="formula-box">
+      M = P × [ ((1 + i)^n – 1) / i ] × (1 + i)
+    </div>
+    <p>Where:</p>
+    <ul>
+      <li><strong>M</strong> = Estimated Future Maturity Value</li>
+      <li><strong>P</strong> = Monthly investment amount in INR (₹)</li>
+      <li><strong>i</strong> = Periodic monthly rate of return = <code>(Expected Annual Return r) / 12 / 100</code></li>
+      <li><strong>n</strong> = Total number of monthly installments = <code>(Years × 12) + Months</code></li>
+    </ul>
+
+    <h3>B. End-of-Month SIP (Ordinary Annuity)</h3>
+    <p>
+      When installments are contributed at the close of each monthly cycle, they earn returns starting in the subsequent month:
+    </p>
+    <div class="formula-box">
+      M = P × [ ((1 + i)^n – 1) / i ]
+    </div>
+
+    <h2>2. Worked Numerical Example</h2>
+    <div class="example-card">
+      <h3 style="color:#166534; margin-top:0;">Illustrative Calculation: 10-Year Equity Index SIP</h3>
+      <ul>
+        <li><strong>Monthly Investment (P):</strong> ₹10,000</li>
+        <li><strong>Tenure (n):</strong> 10 Years = 120 Months</li>
+        <li><strong>Expected CAGR (r):</strong> 12.0% p.a. &rarr; Monthly Rate <code>i = 12 / 12 / 100 = 0.01</code></li>
+        <li><strong>Total Capital Invested:</strong> ₹10,000 × 120 = <strong>₹12,00,000</strong></li>
+      </ul>
+      <p style="margin-top:0.5rem; margin-bottom:0.5rem;"><strong>Results Comparison:</strong></p>
+      <ul>
+        <li><strong>Beginning-of-Month (Annuity Due):</strong> M = ₹10,000 × [(1.01^120 – 1) / 0.01] × 1.01 = <strong>₹23,23,391</strong> (Wealth Gain: <strong>₹11,23,391</strong>)</li>
+        <li><strong>End-of-Month (Ordinary Annuity):</strong> M = ₹10,000 × [(1.01^120 – 1) / 0.01] = <strong>₹23,00,387</strong> (Wealth Gain: <strong>₹11,00,387</strong>)</li>
+        <li><strong>Timing Difference:</strong> Contributing at the beginning of the month earns an additional <strong>₹23,004</strong> in compounded returns!</li>
+      </ul>
+    </div>
+
+    <h2>3. Annual Step-Up SIP (Top-Up Compounding)</h2>
+    <p>
+      Salaried professionals generally receive annual increments. An <strong>Annual Step-Up SIP</strong> automatically increases your monthly installment by a set percentage (e.g. 10%) every 12 months. This allows your investment portfolio to scale exponentially with your earning capacity:
+    </p>
+    <div class="formula-box">
+      Installment for Year y: P(y) = P_1 × (1 + s)^(y – 1)
+    </div>
+    <p>
+      Over a 20-year horizon, adding a modest 10% annual step-up to a ₹10,000 monthly SIP can more than double your ultimate retirement corpus compared to a flat SIP.
+    </p>
+
+    <h2>4. Inflation-Adjusted Purchasing Power</h2>
+    <p>
+      Nominal returns show the future numerical figure, but inflation erodes real purchasing power over decades. At India's long-term average Consumer Price Index (CPI) inflation benchmark of <strong>6.0% p.a.</strong>, goods double in price approximately every 12 years. The real purchasing power is calculated as:
+    </p>
+    <div class="formula-box">
+      Real Purchasing Power = Nominal Maturity Value / (1 + Inflation Rate)^T
+    </div>
+    <p>
+      Our calculator computes both nominal wealth and real inflation-hedged purchasing power side-by-side.
+    </p>
+
+    <h2>5. Indian Taxation Rules on Mutual Fund SIPs (Finance Act 2024)</h2>
+    <p>
+      Mutual fund capital gains taxation depends on asset class and holding period:
+    </p>
+    <ul>
+      <li><strong>Equity Mutual Funds (&gt;65% domestic equity):</strong>
+        <ul>
+          <li><strong>Long-Term Capital Gains (LTCG, held &gt; 12 months):</strong> Taxed at <strong>12.5%</strong> on gains exceeding <strong>₹1.25 Lakhs</strong> per financial year (Section 112A).</li>
+          <li><strong>Short-Term Capital Gains (STCG, held &le; 12 months):</strong> Taxed at <strong>20%</strong> (Section 111A).</li>
+          <li><em>FIFO Rule:</em> For Systematic Investment Plans, redemption follows First-In, First-Out. Each monthly installment has its own 12-month holding clock.</li>
+        </ul>
+      </li>
+      <li><strong>Debt Mutual Funds:</strong> Taxed at the investor's applicable income tax slab rates (Section 50AA) for units acquired on or after April 1, 2023.</li>
+    </ul>
+
+    <div class="disclaimer-box">
+      <strong>SEBI & AMFI Regulatory Notice:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully. A Systematic Investment Plan (SIP) is an investment route and not a guaranteed financial scheme. Returns depend on daily NAV movements, market performance, Total Expense Ratios (TER: 0.5%–2.25%), exit loads, and government taxes.
+    </div>
+
+    <!-- Google AdSense Ready Slot (Bottom Banner) -->
+    <div class="ad-banner-wrapper" data-ad-slot="sip-bottom-banner">
+      <div class="ad-label">Advertisement</div>
+      <div class="ad-slot-box">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="7007007007"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <div class="ad-placeholder-preview">
+          <span>Google AdSense Responsive Unit <span class="ad-placeholder-badge">In-Article / Display</span></span>
+        </div>
+      </div>
+    </div>
+
+    <h2>6. Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <div class="faq-q">What is the difference between Annuity Due and Ordinary Annuity?</div>
+      <div>Annuity Due assumes your investment happens at the beginning of the monthly period (compounding across all 30 days of that month). Ordinary Annuity assumes payment at the end of the month. In India, most bank auto-debits (NACH) execute near the start of the month (1st–10th).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Does SIP guarantee positive returns?</div>
+      <div>No. Mutual funds invest in market instruments (equities, bonds, money market). While SIP averages purchase costs over market cycles, past performance does not guarantee future results.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can I pause, stop, or increase my SIP anytime?</div>
+      <div>Yes. Mutual fund SIPs offer high liquidity. You can pause, modify dates, cancel, or increase installments without penalties. However, exit loads (typically 1%) may apply if units are redeemed within 1 year of allotment.</div>
+    </div>
+
+    <h2>7. Related Indian Financial Calculators</h2>
+    <ul>
+      <li><a href="index.html#/calculator/income-tax">Income Tax Calculator (FY 2024-25 & 2025-26 New vs Old Regime)</a></li>
+      <li><a href="index.html#/calculator/pension">Pension & Retirement Calculator (EPF 8.25%, EPS-95 & NPS)</a></li>
+      <li><a href="index.html#/calculator/compound-interest">Compound Interest & Wealth Calculator</a></li>
+      <li><a href="index.html#/calculator/loan">Loan EMI & Amortization Calculator</a></li>
+    </ul>
+
+    <h2>8. Official References & Regulatory Sources</h2>
+    <ul>
+      <li><a href="https://www.amfiindia.com" target="_blank" rel="noopener noreferrer">Association of Mutual Funds in India (AMFI)</a> – Official mutual fund industry guidelines & NAV data.</li>
+      <li><a href="https://www.sebi.gov.in" target="_blank" rel="noopener noreferrer">Securities and Exchange Board of India (SEBI)</a> – Investor protection & regulatory framework.</li>
+      <li><a href="https://www.incometax.gov.in" target="_blank" rel="noopener noreferrer">Income Tax Department of India</a> – Capital gains provisions under Section 111A and 112A.</li>
+    </ul>
+
+    <div class="meta-bar">
+      <div><strong>Last Updated:</strong> November 2026 (Reflecting Finance Act 2024 & SEBI/AMFI Disclosures)</div>
+      <div>&copy; 2026 <a href="index.html">Calculate Fast</a>. Precision Engineering.</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Robots.txt for calculate-fast.com
+User-agent: *
+Allow: /
+
+# Google AdSense Content Crawler
+User-agent: Mediapartners-Google
+Allow: /
+
+# LLM & AI Context
+# https://calculate-fast.com/llms.txt
+
+Sitemap: https://calculate-fast.com/sitemap.xml

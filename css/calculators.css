@@ -1,0 +1,1605 @@
+/* ==========================================================================
+   Calculate Fast - Dedicated Calculator Layouts & Component Styles
+   ========================================================================== */
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--slate-400);
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-link {
+  color: var(--slate-600);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb-link:hover {
+  color: var(--blue-600);
+}
+
+.breadcrumb-sep {
+  color: var(--slate-300);
+}
+
+.breadcrumb-current {
+  color: var(--slate-900);
+  font-weight: 600;
+}
+
+/* Calculator Header */
+.calc-page-header {
+  margin-bottom: 2rem;
+}
+
+.calc-page-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  background: var(--blue-50);
+  color: var(--blue-700);
+  border: 1px solid var(--blue-200);
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.calc-page-title {
+  font-size: clamp(1.65rem, 5vw, 2.25rem);
+  font-weight: 800;
+  color: var(--slate-900);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.calc-page-desc {
+  font-size: 1.05rem;
+  color: var(--slate-600);
+  max-width: 720px;
+  line-height: 1.5;
+}
+
+/* Two-Column Master Calculator Layout */
+.calculator-view-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .calculator-view-grid {
+    grid-template-columns: 1.2fr 0.95fr;
+    gap: 2rem;
+  }
+}
+
+/* Input Panel Card */
+.calc-inputs-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 768px) {
+  .calc-inputs-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .calc-inputs-card {
+    padding: 1.15rem;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.calc-inputs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.inputs-header-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-reset-calc {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--slate-500);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.btn-reset-calc:hover {
+  background: var(--slate-100);
+  color: var(--slate-800);
+}
+
+/* Form Fields */
+.calc-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.calc-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.calc-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--slate-800);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.calc-tooltip-icon {
+  color: var(--slate-400);
+  cursor: help;
+}
+
+.calc-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.calc-input-affix {
+  position: absolute;
+  color: var(--slate-400);
+  font-weight: 600;
+  font-size: 0.95rem;
+  pointer-events: none;
+}
+
+.calc-input-affix.prefix {
+  left: 1rem;
+}
+
+.calc-input-affix.suffix {
+  right: 1rem;
+}
+
+.calc-input {
+  width: 100%;
+  height: 48px;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 0 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--slate-900);
+  transition: all var(--transition-fast);
+}
+
+.calc-input.has-prefix {
+  padding-left: 2rem;
+}
+
+.calc-input.has-suffix {
+  padding-right: 2.5rem;
+}
+
+.calc-input:focus {
+  background: var(--white);
+  border-color: var(--blue-500);
+  outline: none;
+  box-shadow: var(--shadow-glow);
+}
+
+/* Range Slider */
+.calc-slider-wrap {
+  margin-top: 0.65rem;
+}
+
+.calc-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--slate-200);
+  border-radius: var(--radius-full);
+  outline: none;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.calc-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  border: 2px solid var(--white);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  cursor: grab;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.calc-range-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: var(--blue-700);
+}
+
+.calc-range-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+
+.slider-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  color: var(--slate-400);
+}
+
+/* Preset Buttons Pill Bar */
+.preset-pills {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.preset-pill-btn {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: var(--slate-100);
+  color: var(--slate-600);
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.preset-pill-btn:hover {
+  background: var(--blue-50);
+  color: var(--blue-700);
+}
+
+.preset-pill-btn.active {
+  background: var(--blue-600);
+  color: var(--white);
+}
+
+/* Unit Switcher Tabs */
+.unit-switcher-row {
+  display: inline-flex;
+  padding: 0.2rem;
+  background: var(--slate-100);
+  border-radius: var(--radius-md);
+  margin-bottom: 1.25rem;
+}
+
+.unit-switch-btn {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-sm);
+  color: var(--slate-600);
+  transition: all var(--transition-fast);
+}
+
+.unit-switch-btn.active {
+  background: var(--white);
+  color: var(--blue-600);
+  box-shadow: var(--shadow-xs);
+}
+
+/* ==========================================================================
+   Results Panel (Sticky Premium SaaS Widget)
+   ========================================================================== */
+
+.calc-results-card {
+  position: static;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 960px) {
+  .calc-results-card {
+    position: sticky;
+    top: calc(var(--header-height) + 1.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .calc-results-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .calc-results-card {
+    padding: 1.15rem;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.results-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.results-badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--emerald-700);
+  background: var(--emerald-50);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.live-pulse {
+  width: 7px;
+  height: 7px;
+  background: var(--emerald-500);
+  border-radius: 50%;
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* Primary Result Box */
+.primary-result-box {
+  background: linear-gradient(135deg, var(--blue-50) 0%, #F0F7FF 100%);
+  border: 1px solid var(--blue-200);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.primary-result-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--blue-900);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.primary-result-value {
+  font-size: clamp(1.85rem, 6.5vw, 2.75rem);
+  font-weight: 800;
+  color: var(--blue-700);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.25rem;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.primary-result-sub {
+  font-size: 0.82rem;
+  color: var(--slate-500);
+}
+
+/* Secondary Metrics 2x2 Grid */
+.secondary-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+@media (max-width: 420px) {
+  .secondary-metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+}
+
+.metric-stat-box {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+}
+
+.metric-stat-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--slate-500);
+  margin-bottom: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.metric-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.metric-dot.blue { background: var(--blue-600); }
+.metric-dot.emerald { background: var(--emerald-500); }
+.metric-dot.amber { background: var(--amber-500); }
+.metric-dot.indigo { background: var(--indigo-600); }
+
+.metric-stat-val {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Stacked Visual Breakdown Progress Bar */
+.visual-breakdown-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.breakdown-title-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--slate-600);
+}
+
+.stacked-bar-container {
+  height: 12px;
+  border-radius: var(--radius-full);
+  background: var(--slate-100);
+  overflow: hidden;
+  display: flex;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.bar-segment {
+  height: 100%;
+  transition: width var(--transition-normal);
+}
+
+.bar-segment.blue { background: var(--blue-600); }
+.bar-segment.emerald { background: var(--emerald-500); }
+.bar-segment.amber { background: var(--amber-500); }
+.bar-segment.indigo { background: var(--indigo-600); }
+
+.breakdown-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--slate-600);
+}
+
+/* Results Actions (Copy, Save, Print) */
+.results-actions-row {
+  display: flex;
+  gap: 0.65rem;
+}
+
+@media (max-width: 440px) {
+  .results-actions-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .btn-result-action {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.btn-result-action {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--slate-100);
+  color: var(--slate-700);
+  border: 1px solid var(--slate-200);
+  transition: all var(--transition-fast);
+}
+
+.btn-result-action:hover {
+  background: var(--slate-200);
+  color: var(--slate-900);
+}
+
+.btn-result-action.primary {
+  background: var(--blue-600);
+  color: var(--white);
+  border-color: var(--blue-600);
+}
+
+.btn-result-action.primary:hover {
+  background: var(--blue-700);
+}
+
+/* ==========================================================================
+   Standard & Tape Calculator Component
+   ========================================================================== */
+
+.tape-calculator-deck {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .tape-calculator-deck {
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+
+.keypad-container {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.keypad-display-screen {
+  background: var(--slate-900);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  text-align: right;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.display-history-line {
+  font-size: 0.88rem;
+  color: var(--slate-400);
+  min-height: 1.25rem;
+  font-family: 'JetBrains Mono', monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.display-main-line {
+  font-size: clamp(1.6rem, 5.5vw, 2.25rem);
+  font-weight: 700;
+  color: var(--white);
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: -0.02em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Keypad Grid */
+.keys-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.65rem;
+}
+
+@media (max-width: 420px) {
+  .keys-grid {
+    gap: 0.45rem;
+  }
+}
+
+.calc-btn-key {
+  height: 54px;
+  border-radius: var(--radius-md);
+  font-size: 1.15rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+@media (max-width: 420px) {
+  .calc-btn-key {
+    height: 48px;
+    font-size: 1.05rem;
+  }
+}
+
+.calc-btn-key:active {
+  transform: scale(0.96);
+}
+
+/* Digit keys */
+.calc-btn-digit {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  color: var(--slate-800);
+  box-shadow: var(--shadow-xs);
+}
+
+.calc-btn-digit:hover {
+  background: var(--slate-100);
+}
+
+/* Operator keys */
+.calc-btn-op {
+  background: var(--blue-50);
+  border: 1px solid var(--blue-200);
+  color: var(--blue-700);
+}
+
+.calc-btn-op:hover {
+  background: var(--blue-100);
+}
+
+/* Action keys */
+.calc-btn-action {
+  background: var(--slate-100);
+  border: 1px solid var(--slate-200);
+  color: var(--slate-600);
+}
+
+.calc-btn-action:hover {
+  background: var(--slate-200);
+  color: var(--slate-900);
+}
+
+/* Equals key */
+.calc-btn-equals {
+  background: var(--blue-600);
+  border: 1px solid var(--blue-600);
+  color: var(--white);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.calc-btn-equals:hover {
+  background: var(--blue-700);
+}
+
+/* Running Paper Tape Container */
+.tape-paper-container {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  max-height: 520px;
+}
+
+.tape-paper-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.tape-paper-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--slate-800);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tape-paper-stream {
+  flex: 1;
+  overflow-y: auto;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--slate-50);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  border: 1px dashed var(--slate-300);
+}
+
+.tape-entry-row {
+  display: flex;
+  justify-content: space-between;
+  color: var(--slate-700);
+  padding: 0.2rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.tape-entry-total {
+  font-weight: 700;
+  color: var(--blue-700);
+  border-top: 1px solid var(--slate-300);
+  padding-top: 0.35rem;
+}
+
+/* ==========================================================================
+   Scientific Calculator Grid
+   ========================================================================== */
+
+.scientific-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .scientific-grid {
+    gap: 0.35rem;
+  }
+}
+
+.sci-btn {
+  height: 44px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  color: var(--slate-700);
+  transition: all var(--transition-fast);
+}
+
+@media (max-width: 480px) {
+  .sci-btn {
+    height: 38px;
+    font-size: 0.78rem;
+    padding: 0 2px;
+  }
+}
+
+.sci-btn:hover {
+  background: var(--blue-50);
+  color: var(--blue-700);
+  border-color: var(--blue-300);
+}
+
+/* ==========================================================================
+   Fraction Calculator Components
+   ========================================================================== */
+
+.fraction-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .fraction-row {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.fraction-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 90px;
+}
+
+.fraction-bar {
+  width: 100%;
+  height: 2px;
+  background: var(--slate-800);
+}
+
+.fraction-op-select {
+  width: 50px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--blue-50);
+  border: 1px solid var(--blue-200);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--blue-700);
+  text-align: center;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Unit Converter Dual Card Layout
+   ========================================================================== */
+
+.unit-converter-box {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .unit-converter-box {
+    grid-template-columns: 1fr auto 1fr;
+  }
+}
+
+.unit-swap-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--blue-50);
+  color: var(--blue-600);
+  border: 1px solid var(--blue-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.unit-swap-btn:hover {
+  background: var(--blue-600);
+  color: var(--white);
+  transform: rotate(180deg);
+}
+
+/* Converter Category Switcher Pills */
+.unit-category-pills {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.unit-category-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.unit-category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.95rem;
+  background: var(--slate-100);
+  color: var(--slate-700);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  user-select: none;
+  text-decoration: none;
+}
+
+.unit-category-pill:hover {
+  background: var(--blue-50);
+  color: var(--blue-700);
+  border-color: var(--blue-300);
+}
+
+.unit-category-pill.active {
+  background: var(--blue-600);
+  color: var(--white);
+  border-color: var(--blue-600);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.28);
+}
+
+/* Cross-Metric Equivalents Matrix */
+.unit-matrix-wrap {
+  border-top: 1px solid var(--slate-100);
+  padding-top: 1.15rem;
+}
+
+.unit-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+@media (max-width: 440px) {
+  .unit-matrix-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.unit-matrix-item {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.unit-matrix-item:hover {
+  background: var(--blue-50);
+  border-color: var(--blue-300);
+}
+
+.unit-matrix-name {
+  color: var(--slate-600);
+  font-weight: 500;
+}
+
+.unit-matrix-val {
+  color: var(--slate-900);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Amortization & Data Tables
+   ========================================================================== */
+
+.calc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  margin-top: 2rem;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xs);
+}
+
+@media (max-width: 640px) {
+  .calc-table-wrap {
+    margin-top: 1.25rem;
+    border-radius: var(--radius-lg);
+  }
+}
+
+.calc-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.calc-data-table th {
+  background: var(--slate-50);
+  color: var(--slate-600);
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--slate-200);
+  white-space: nowrap;
+}
+
+.calc-data-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--slate-100);
+  color: var(--slate-700);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .calc-data-table th,
+  .calc-data-table td {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}
+
+.calc-data-table tr:hover td {
+  background: var(--blue-50);
+}
+
+/* ==========================================================================
+   Collapsible Formula & FAQ Accordion
+   ========================================================================== */
+
+.calc-info-accordion {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.accordion-item {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.accordion-item:hover {
+  border-color: var(--blue-300);
+}
+
+.accordion-trigger {
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  background: var(--white);
+  text-align: left;
+}
+
+.accordion-chevron {
+  width: 18px;
+  height: 18px;
+  color: var(--slate-400);
+  transition: transform var(--transition-fast);
+}
+
+.accordion-item.open .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  padding: 0 1.5rem 1.25rem;
+  display: none;
+  font-size: 0.92rem;
+  color: var(--slate-600);
+  line-height: 1.6;
+}
+
+.accordion-item.open .accordion-content {
+  display: block;
+}
+
+.formula-callout {
+  background: var(--slate-50);
+  border-left: 3px solid var(--blue-600);
+  padding: 1rem 1.25rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.95rem;
+  color: var(--blue-900);
+  margin: 0.75rem 0;
+}
+
+/* ==========================================================================
+   Tax & Pension Specific Component Styles
+   ========================================================================== */
+
+.tax-recommendation-card {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-xl);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1.5px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.tax-recommendation-card.new-regime {
+  background: linear-gradient(135deg, rgba(239, 246, 255, 0.95) 0%, rgba(219, 234, 254, 0.6) 100%);
+  border-color: var(--blue-300);
+}
+
+.tax-recommendation-card.old-regime {
+  background: linear-gradient(135deg, rgba(236, 253, 245, 0.95) 0%, rgba(209, 250, 229, 0.6) 100%);
+  border-color: #6ee7b7;
+}
+
+.tax-rec-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.new-regime .tax-rec-icon {
+  background: var(--blue-600);
+  color: var(--white);
+}
+
+.old-regime .tax-rec-icon {
+  background: #059669;
+  color: var(--white);
+}
+
+.tax-rec-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.tax-rec-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.25rem;
+}
+
+.new-regime .tax-rec-badge {
+  background: var(--blue-100);
+  color: var(--blue-800);
+}
+
+.old-regime .tax-rec-badge {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.tax-rec-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  margin-bottom: 0.2rem;
+}
+
+.tax-rec-sub {
+  font-size: 0.85rem;
+  color: var(--slate-600);
+}
+
+.tax-comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 540px) {
+  .tax-comparison-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+.regime-box {
+  padding: 1.15rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  transition: all var(--transition-fast);
+}
+
+.regime-box.highlight {
+  border-color: var(--blue-500);
+  background: var(--blue-50);
+  box-shadow: 0 0 0 1px var(--blue-500);
+}
+
+.regime-box-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--slate-600);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.regime-tax-val {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  margin-bottom: 0.25rem;
+}
+
+.regime-box.highlight .regime-tax-val {
+  color: var(--blue-700);
+}
+
+.regime-take-home {
+  font-size: 0.8rem;
+  color: var(--slate-500);
+}
+
+/* Pension Pillars Grid */
+.pension-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.pension-pillar-card {
+  padding: 1.15rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.pension-pillar-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--slate-500);
+  margin-bottom: 0.6rem;
+}
+
+.pension-pillar-val {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  margin-bottom: 0.25rem;
+}
+
+.pension-pillar-desc {
+  font-size: 0.78rem;
+  color: var(--slate-500);
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   Indian Mutual Fund SIP Calculator (SEBI / AMFI Standards)
+   ========================================================================== */
+
+/* Visual Donut Chart Component */
+.sip-donut-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  padding: 1.25rem 1rem;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .sip-donut-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+
+.sip-donut-chart {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+}
+
+.sip-donut-chart svg {
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.sip-donut-circle-bg {
+  fill: none;
+  stroke: var(--slate-200);
+  stroke-width: 18;
+}
+
+.sip-donut-segment-invested {
+  fill: none;
+  stroke: var(--blue-600);
+  stroke-width: 18;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sip-donut-segment-returns {
+  fill: none;
+  stroke: var(--emerald-500);
+  stroke-width: 18;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sip-donut-center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.sip-donut-multiple {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  line-height: 1;
+}
+
+.sip-donut-sub {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--slate-500);
+  margin-top: 2px;
+}
+
+.sip-donut-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.sip-legend-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+}
+
+.sip-legend-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--slate-600);
+  font-weight: 500;
+}
+
+.sip-legend-val {
+  font-weight: 700;
+  color: var(--slate-900);
+  font-variant-numeric: tabular-nums;
+}
+
+/* SIP Scenarios 3-Column Grid */
+.sip-scenarios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 640px) {
+  .sip-scenarios-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sip-scenario-card {
+  padding: 0.95rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.sip-scenario-card.active-scenario {
+  border-color: var(--blue-500);
+  background: var(--blue-50);
+  box-shadow: 0 0 0 1px var(--blue-500);
+}
+
+.sip-scenario-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.35rem;
+}
+
+.sip-scenario-card:nth-child(1) .sip-scenario-badge {
+  background: var(--slate-100);
+  color: var(--slate-700);
+}
+
+.sip-scenario-card:nth-child(2) .sip-scenario-badge {
+  background: var(--blue-100);
+  color: var(--blue-800);
+}
+
+.sip-scenario-card:nth-child(3) .sip-scenario-badge {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.sip-scenario-val {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  margin-bottom: 0.2rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.sip-scenario-returns {
+  font-size: 0.75rem;
+  color: var(--slate-500);
+}
+
+/* Inflation-adjusted Purchasing Power Box */
+.sip-inflation-box {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #fde68a;
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.15rem;
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.sip-inflation-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.sip-inflation-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #92400e;
+  margin-bottom: 0.25rem;
+}
+
+.sip-inflation-desc {
+  font-size: 0.8rem;
+  color: #78350f;
+  line-height: 1.45;
+}
+
+/* SEBI & AMFI Statutory Mutual Fund Disclaimer Card */
+.sebi-disclaimer-card {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-left: 4px solid var(--amber-500);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.15rem;
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  color: var(--slate-600);
+  line-height: 1.55;
+}
+
+.sebi-disclaimer-card strong {
+  color: var(--slate-900);
+}
+
+.sebi-disclaimer-links {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-weight: 600;
+}
+
+.sebi-disclaimer-links a {
+  color: var(--blue-600);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.sebi-disclaimer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Calculate Primary Action Button for Financial Calculators */
+.btn-calculate {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(135deg, var(--blue-600) 0%, var(--blue-700) 100%);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+  transition: all var(--transition-fast);
+  margin-top: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+.btn-calculate:hover {
+  background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-800) 100%);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.38);
+  transform: translateY(-1px);
+}
+
+.btn-calculate:active {
+  transform: translateY(1px);
+}
+
+.results-pulse-effect {
+  animation: resultPulse 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes resultPulse {
+  0% { transform: scale(0.985); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.45); }
+  50% { transform: scale(1.008); box-shadow: 0 0 0 8px rgba(37, 99, 235, 0.15); }
+  100% { transform: scale(1); box-shadow: none; }
+}
+
+/* Tax Impact Info Box (Finance Act 2024 / Sec 112A) */
+.sip-tax-card {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.15rem;
+  margin-top: 1.25rem;
+  font-size: 0.8rem;
+  color: var(--slate-700);
+}
+
+.sip-tax-header {
+  font-weight: 700;
+  color: var(--slate-900);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <defs>
+    <!-- Royal Cobalt Gradient -->
+    <linearGradient id="favBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+
+    <!-- Electric Cyan Bolt -->
+    <linearGradient id="favBolt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Squircle -->
+  <rect width="48" height="48" rx="12" fill="url(#favBg)"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" stroke="#93C5FD" stroke-opacity="0.5"/>
+
+  <!-- Geometric "C" Mathematical Frame -->
+  <path d="M31 13 C32.1 13 33 13.9 33 15 C33 16.1 32.1 17 31 17 H20 C17.8 17 16 18.8 16 21 V27 C16 29.2 17.8 31 20 31 H31 C32.1 31 33 31.9 33 33 C33 34.1 32.1 35 31 35 H20 C15.6 35 12 31.4 12 27 V21 C12 16.6 15.6 13 20 13 H31 Z" fill="#FFFFFF"/>
+
+  <!-- Center Speed-Bolt -->
+  <path d="M28 10 L17 24 H25 L23 38 L35 22 H27 L28 10 Z" fill="url(#favBolt)"/>
+
+  <!-- Precision Sparkle -->
+  <circle cx="34" cy="14" r="1.8" fill="#A5F3FC"/>
+</svg>

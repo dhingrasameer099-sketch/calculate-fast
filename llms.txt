@@ -1,0 +1,90 @@
+# Calculate Fast
+
+> Calculate Fast (https://calculate-fast.com/) is a modern, high-precision, privacy-first online calculation and unit conversion platform. Built for speed, transparency, and accuracy, all calculation algorithms execute 100% client-side inside the user's web browser using JavaScript, ensuring complete data confidentiality with zero server-side storage of user inputs.
+
+## Overview
+
+Calculate Fast provides 27+ verified calculators across personal finance, mathematics, health metrics, date & time, percentages, and unit conversions. Every tool features responsive controls, synchronized slider inputs, live visual donut/schedule charts, formula explanations, and FAQs.
+
+- **Website**: https://calculate-fast.com/
+- **Architecture**: Single Page Application (SPA) with client-side hash routing (`#/calculator/<slug>`), zero external dependencies, and 100% local computation.
+- **Privacy Model**: Zero server logging of calculation variables. All calculations run locally in the browser. Local preferences (history, currency selection) are stored strictly in client-side `localStorage`.
+- **Accuracy Standards**: Compliant with RBI reducing-balance formulas, SEBI/AMFI mutual fund SIP models, Indian Income Tax Section 115BAC provisions, WHO Body Mass Index classifications, and NIST metric conversion factors.
+- **Currencies Supported**: 160+ global currencies (ISO 4217) with live formatting and region filtering.
+
+## Financial Calculators
+
+- [SIP Calculator](https://calculate-fast.com/#/calculator/sip): Calculates mutual fund Systematic Investment Plan (SIP) returns using Annuity Due compounded monthly growth formulas. Features Step-Up annual top-ups, inflation-adjusted purchasing power calculations, live investment donut charts, and year-by-year wealth growth schedules.
+- [Income Tax Calculator](https://calculate-fast.com/#/calculator/income-tax): Side-by-side comparative tax calculator for Indian taxpayers comparing the New Tax Regime (Section 115BAC with ₹75,000 standard deduction for FY 2024-25 & FY 2025-26) against the Old Tax Regime with Chapter VI-A deductions (80C, 80D, 24(b) home loan interest, HRA, 80CCD NPS).
+- [Home Loan & Mortgage EMI Calculator](https://calculate-fast.com/#/calculator/mortgage): Generates monthly EMI payments, total interest payable, loan-to-value (LTV) ratios, and complete month-by-month / year-by-year amortization schedules based on the RBI reducing-balance method.
+- [Personal Loan EMI Calculator](https://calculate-fast.com/#/calculator/loan): Computes monthly loan installments, total interest, and effective borrowing cost across flexible loan tenures.
+- [Compound Interest Calculator](https://calculate-fast.com/#/calculator/compound-interest): Simulates compound interest with customizable compounding frequencies (annually, semi-annually, quarterly, monthly, daily) and regular periodic deposits.
+- [Pension & Retirement Calculator](https://calculate-fast.com/#/calculator/pension): Comprehensive Indian retirement planner combining Employee Provident Fund (EPF at 8.25% statutory interest), Employees' Pension Scheme (EPS-95 statutory pension), and National Pension System (NPS) market-linked annuity corpus.
+- [Global Currency Converter](https://calculate-fast.com/#/calculator/currency): Real-time conversion engine supporting 160+ world currencies (USD, INR, EUR, GBP, AED, CAD, AUD, etc.) with quick conversion pair chips and inverse swaps.
+- [Car Lease vs Buy Calculator](https://calculate-fast.com/#/calculator/lease): Evaluates lease payments (depreciation fee, money factor finance charge, sales tax) versus purchasing cash or financing over the vehicle ownership lifecycle.
+
+## Math Calculators
+
+- [Standard Tape Calculator](https://calculate-fast.com/#/calculator/standard): Modern desktop-style arithmetic calculator featuring a continuous running digital audit paper tape, memory registers (MC, MR, M+, M-), and editable transaction history.
+- [Scientific Calculator](https://calculate-fast.com/#/calculator/scientific): Full-featured scientific calculation suite with trigonometric functions (sin, cos, tan, inverse), hyperbolic functions, radians and degrees toggle, logarithms (log10, natural ln), powers, roots, factorials, and mathematical constants (π, e).
+- [Fraction Reducer & Calculator](https://calculate-fast.com/#/calculator/fractions): Performs fraction arithmetic (addition, subtraction, multiplication, division), converts between improper fractions and mixed numbers, and computes Greatest Common Divisor (GCD) for step-by-step reduction.
+
+## Health & Fitness Calculators
+
+- [Body Mass Index (BMI) Calculator](https://calculate-fast.com/#/calculator/bmi): Evaluates adult body composition using metric (cm/kg) or imperial (ft/in/lbs) units. Provides World Health Organization (WHO) weight classification categories (Underweight, Normal, Overweight, Obese Class I/II/III), healthy target weight ranges, and Prime index metrics.
+- [Calorie & Macro TDEE Calculator](https://calculate-fast.com/#/calculator/calorie): Calculates Basal Metabolic Rate (BMR) via the Mifflin-St Jeor equation and Total Daily Energy Expenditure (TDEE) adjusted for physical activity levels. Provides tailored daily macronutrient splits (protein, carbohydrates, fats) for weight loss, maintenance, or muscle gain.
+
+## Date & Time Calculators
+
+- [Age & Milestone Calculator](https://calculate-fast.com/#/calculator/age): Determines exact age in years, months, weeks, days, hours, and minutes from date of birth. Includes day-of-week birth facts, Western astrological zodiac signs, and real-time countdown to the user's next birthday.
+
+## Percentage & Educational Calculators
+
+- [3-in-1 Percentage Calculator](https://calculate-fast.com/#/calculator/percentage): Solves three primary percentage problem types: percentage of a quantity ("What is X% of Y?"), percentage proportion ("X is what % of Y?"), and percentage change/growth rate ("What is the % increase or decrease from X to Y?").
+- [Sale Discount & Sales Tax Calculator](https://calculate-fast.com/#/calculator/discount): Computes net discounted prices, total savings, stacked promo coupons, and applied local sales tax percentages.
+
+## Unit Converters (Across Metrics)
+
+- [Length & Distance Converter](https://calculate-fast.com/#/calculator/length-converter): Precision metric and imperial conversions across meters (m), kilometers (km), centimeters (cm), millimeters (mm), miles (mi), yards (yd), feet (ft), and inches (in), featuring an interactive multi-metric equivalence matrix.
+- [Volume & Capacity Converter](https://calculate-fast.com/#/calculator/volume-converter): Converts liquid capacity between liters (L), milliliters (mL), US gallons (gal), quarts (qt), pints (pt), cups, fluid ounces (fl oz), and cubic meters (m³).
+- [Weight & Mass Converter](https://calculate-fast.com/#/calculator/weight-converter): Converts avoirdupois and metric weights between kilograms (kg), grams (g), milligrams (mg), pounds (lb), ounces (oz), US short tons, and metric tons (t).
+- [Temperature Scale Converter](https://calculate-fast.com/#/calculator/temperature-converter): Real-time thermodynamic scale transformations across Celsius (°C), Fahrenheit (°F), and absolute Kelvin (K).
+- [Area & Land Measurement Converter](https://calculate-fast.com/#/calculator/area-converter): Surface and land area conversions across square meters (m²), square feet (ft²), acres (ac), hectares (ha), square kilometers (km²), and square yards (yd²).
+- [Speed & Velocity Converter](https://calculate-fast.com/#/calculator/speed-converter): Converts velocity metrics across kilometers per hour (km/h), miles per hour (mph), meters per second (m/s), and nautical knots (kn).
+
+## Other Everyday Productivity Tools
+
+- [Word & Character Counter](https://calculate-fast.com/#/calculator/word-counter): Real-time text analysis tool that counts words, characters (with and without spaces), sentences, and paragraphs, alongside estimated reading time (225 words per minute) and speaking duration (130 words per minute).
+- [Restaurant Tip & Bill Splitter](https://calculate-fast.com/#/calculator/tip): Splits meal costs, applies custom tip percentages, calculates sales tax, and divides totals evenly across dining party members with optional rounding.
+- [Salary & Wage Converter](https://calculate-fast.com/#/calculator/salary): Converts hourly wage rates into equivalent annual gross salary, monthly income, bi-weekly paychecks, and daily wages based on weekly hours worked.
+- [Data Storage & Download Calculator](https://calculate-fast.com/#/calculator/data-storage): Evaluates digital storage units using binary (KiB, MiB, GiB, TiB) and decimal (KB, MB, GB, TB) standards, and computes file download durations across different internet connection bandwidth speeds (Mbps/Gbps).
+
+## Site Architecture & Navigation Links
+
+- [Homepage](https://calculate-fast.com/): Hero search bar with autocomplete, trending calculators, and quick directory access.
+- [All Categories Hub](https://calculate-fast.com/#/categories): Directory of all 7 categories and 27 calculators.
+- [Financial Category](https://calculate-fast.com/#/category/financial): Financial planning and loans hub.
+- [Math Category](https://calculate-fast.com/#/category/math): Mathematics and geometry calculation hub.
+- [Health Category](https://calculate-fast.com/#/category/health): Body metrics and nutritional calculation hub.
+- [Date & Time Category](https://calculate-fast.com/#/category/datetime): Date interval and milestone hub.
+- [Percentage Category](https://calculate-fast.com/#/category/percentage): Percentage ratio and discount hub.
+- [Converters Category](https://calculate-fast.com/#/category/converters): All metric and imperial unit conversion tools.
+- [Other Tools Category](https://calculate-fast.com/#/category/tools): Utility text and productivity tools hub.
+- [Blog & Calculation Guides](https://calculate-fast.com/#/blog): In-depth educational guides, financial investment planning tutorials, tax comparison breakdowns, health calculation methods, and everyday math tricks.
+
+## Policies & Corporate Information
+
+- [About Us](https://calculate-fast.com/#/about): Mission statement, design philosophy, and precision commitments.
+- [Privacy Policy](https://calculate-fast.com/#/privacy): Client-side processing details, local storage policies, and Google AdSense compliance disclosures.
+- [Terms and Conditions](https://calculate-fast.com/#/terms): Permitted usage policies, accuracy disclaimers, and legal liability limits.
+- [Disclaimer](https://calculate-fast.com/#/disclaimer): Financial, medical, and statutory calculation guidance.
+- [Contact Us](https://calculate-fast.com/#/contact): Support, formula verification inquiries, and feedback form.
+
+## Technical Specifications for LLMs & AI Agents
+
+- **URL Structure**: Client-side hash routing: `https://calculate-fast.com/#/calculator/<slug>` or direct HTML entry points (`https://calculate-fast.com/<slug>.html` redirecting to the hash route).
+- **Execution Environment**: Client-side Vanilla JavaScript (ES6+).
+- **External Dependencies**: Zero runtime framework dependencies (no React, Vue, or heavy CDNs). Inter font and SVG icons embedded or linked.
+- **Data Persistence**: HTML5 `localStorage` key `calc_fast_history` and `calc_fast_currency`.
+- **Sitemap**: https://calculate-fast.com/sitemap.xml
+- **Robots.txt**: https://calculate-fast.com/robots.txt

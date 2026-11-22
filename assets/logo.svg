@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48" fill="none">
+  <defs>
+    <!-- Royal Cobalt Brand Gradient -->
+    <linearGradient id="logoMarkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+
+    <!-- Specular Rim Gradient -->
+    <linearGradient id="logoRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1E40AF" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Electric Cyan Bolt -->
+    <linearGradient id="logoBolt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Drop Shadow for Mark -->
+    <filter id="logoShadow" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Left Icon Mark (40x40) -->
+  <g transform="translate(2, 4)">
+    <!-- Squircle Container -->
+    <rect x="0" y="0" width="40" height="40" rx="11" fill="url(#logoMarkBg)" filter="url(#logoShadow)"/>
+    <rect x="0.5" y="0.5" width="39" height="39" rx="10.5" stroke="url(#logoRim)" stroke-width="1"/>
+
+    <!-- Subtle Glass Specular Sheen -->
+    <path d="M1 12 C1 6.5 5.5 1 12 1 H28 C34.5 1 39 6.5 39 12 V16 C28 20 12 20 1 16 Z" fill="#FFFFFF" opacity="0.12"/>
+
+    <!-- Geometric "C" Mathematical Frame -->
+    <path d="M26 11 C27.1 11 28 11.9 28 13 C28 14.1 27.1 15 26 15 H16 C13.8 15 12 16.8 12 19 V21 C12 23.2 13.8 25 16 25 H26 C27.1 25 28 25.9 28 27 C28 28.1 27.1 29 26 29 H16 C11.6 29 8 25.4 8 21 V19 C8 14.6 11.6 11 16 11 H26 Z" fill="#FFFFFF"/>
+
+    <!-- Center Speed-Bolt (Lightning & Calculation Precision) -->
+    <path d="M23 8 L14 21 H21 L19 32 L29 19 H22 L23 8 Z" fill="url(#logoBolt)"/>
+
+    <!-- Tiny Precision Spark Accent -->
+    <circle cx="29" cy="11" r="1.5" fill="#A5F3FC"/>
+  </g>
+
+  <!-- Wordmark Typography -->
+  <g transform="translate(52, 0)">
+    <!-- "Calculate" - Slate 900 Bold -->
+    <text x="0" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20.5" font-weight="700" fill="#0F172A" letter-spacing="-0.035em">Calculate</text>
+
+    <!-- "Fast" - Royal Blue 600 Extra-Bold Italic -->
+    <text x="96" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20.5" font-weight="800" font-style="italic" fill="#2563EB" letter-spacing="-0.02em">Fast</text>
+
+    <!-- Speed Spark Dot -->
+    <circle cx="140" cy="24" r="2.5" fill="#06B6D4"/>
+    <circle cx="140" cy="24" r="1.2" fill="#FFFFFF"/>
+
+    <!-- Subtitle / Tagline -->
+    <text x="1" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="7" font-weight="700" fill="#64748B" letter-spacing="0.22em">INSTANT PRECISION COMPUTATION</text>
+  </g>
+</svg>

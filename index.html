@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculate Fast - Modern, Instant & Free Online Calculators</title>
+  <meta name="description" content="Calculate anything in milliseconds. Fast, accurate, and free online calculators for mortgages, loans, SIP investments, scientific math, health, and conversions.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Inter & JetBrains Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core SaaS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css?v=4.0">
+  <link rel="stylesheet" href="css/calculators.css?v=4.0">
+
+  <!-- Google AdSense SPA Integration -->
+  <!-- Instructions: Replace ca-pub-XXXXXXXXXXXXXXXX with your approved AdSense Publisher ID -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Modern Brand Logo -->
+        <a href="#/" class="brand-logo" title="Calculate Fast - Modern Online Calculators" aria-label="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="38" class="brand-logo-img">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="header-nav" aria-label="Main Navigation">
+          <!-- 1. Home -->
+          <a href="#/" class="nav-link" data-nav-key="home">Home</a>
+
+          <!-- 2. Calculators Mega Menu -->
+          <div class="nav-item-dropdown">
+            <a href="#/categories" class="nav-link nav-link-dropdown" data-nav-key="calculators">
+              <span>Calculators</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+
+            <!-- Mega Menu Organised by Categories -->
+            <div class="mega-menu" aria-label="Calculator Categories Mega Menu">
+              <div class="mega-menu-grid">
+                <!-- Col 1: Financial Calculators -->
+                <div class="mega-menu-col">
+                  <a href="#/category/financial" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <span>Financial</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="#/calculator/sip" class="mega-menu-item-link"><span>SIP Calculator India</span><span class="mega-menu-badge">Popular</span></a></li>
+                    <li><a href="#/calculator/income-tax" class="mega-menu-item-link"><span>Income Tax (New vs Old)</span><span class="mega-menu-badge" style="background:var(--emerald-100); color:var(--emerald-800);">New</span></a></li>
+                    <li><a href="#/calculator/mortgage" class="mega-menu-item-link"><span>Home Loan / Mortgage</span></a></li>
+                    <li><a href="#/calculator/loan" class="mega-menu-item-link"><span>Personal Loan EMI</span></a></li>
+                    <li><a href="#/calculator/compound-interest" class="mega-menu-item-link"><span>Compound Interest</span></a></li>
+                    <li><a href="#/calculator/pension" class="mega-menu-item-link"><span>Pension & NPS/EPF</span><span class="mega-menu-badge" style="background:var(--indigo-100); color:var(--indigo-800);">Govt</span></a></li>
+                    <li><a href="#/calculator/currency" class="mega-menu-item-link"><span>Currency Converter</span><span class="mega-menu-badge">160+</span></a></li>
+                    <li><a href="#/calculator/lease" class="mega-menu-item-link"><span>Car Lease vs Buy</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 2: Math Calculators -->
+                <div class="mega-menu-col">
+                  <a href="#/category/math" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+                    <span>Math</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="#/calculator/standard" class="mega-menu-item-link"><span>Standard Tape</span><span class="mega-menu-badge">Live</span></a></li>
+                    <li><a href="#/calculator/scientific" class="mega-menu-item-link"><span>Scientific Calculator</span><span class="mega-menu-badge">Trig</span></a></li>
+                    <li><a href="#/calculator/fractions" class="mega-menu-item-link"><span>Fraction Reducer</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 3: Health & Fitness -->
+                <div class="mega-menu-col">
+                  <a href="#/category/health" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    <span>Health & Fitness</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="#/calculator/bmi" class="mega-menu-item-link"><span>BMI Body Composition</span><span class="mega-menu-badge">WHO</span></a></li>
+                    <li><a href="#/calculator/calorie" class="mega-menu-item-link"><span>Calorie & TDEE Macro</span><span class="mega-menu-badge">Diet</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 4: Date & Time -->
+                <div class="mega-menu-col">
+                  <a href="#/category/datetime" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Date & Time</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="#/calculator/age" class="mega-menu-item-link"><span>Age & Milestones</span><span class="mega-menu-badge">Exact</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 5: Percentage & Educational -->
+                <div class="mega-menu-col">
+                  <a href="#/category/percentage" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+                    <span>Percentage</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="#/calculator/percentage" class="mega-menu-item-link"><span>Percentage Calc</span><span class="mega-menu-badge">3-in-1</span></a></li>
+                    <li><a href="#/calculator/discount" class="mega-menu-item-link"><span>Sale & Discount</span></a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Mega Menu Footer -->
+              <div class="mega-menu-footer">
+                <div class="mega-footer-text">
+                  <span>⚡ <strong>27+ Verified Calculators</strong> — In-browser computation, distraction-free, 100% free.</span>
+                </div>
+                <a href="#/categories" class="mega-footer-link">Browse All Categories &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Converters Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="#/category/converters" class="nav-link nav-link-dropdown" data-nav-key="converters">
+              <span>Converters</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Converters Dropdown">
+              <a href="#/calculator/length-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📏</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Length Converter</span>
+                  <span class="nav-dropdown-desc">Meters, feet, inches, kilometers, miles</span>
+                </div>
+              </a>
+              <a href="#/calculator/volume-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🧪</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Volume Converter</span>
+                  <span class="nav-dropdown-desc">Liters, gallons, cubic meters, milliliters</span>
+                </div>
+              </a>
+              <a href="#/calculator/weight-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚖️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Weight & Mass</span>
+                  <span class="nav-dropdown-desc">Kilograms, pounds, grams, ounces, stones</span>
+                </div>
+              </a>
+              <a href="#/calculator/temperature-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🌡️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Temperature</span>
+                  <span class="nav-dropdown-desc">Celsius (°C), Fahrenheit (°F), Kelvin (K)</span>
+                </div>
+              </a>
+              <a href="#/calculator/area-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📐</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Area Converter</span>
+                  <span class="nav-dropdown-desc">Square feet, meters, acres, hectares</span>
+                </div>
+              </a>
+              <a href="#/calculator/speed-converter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚡</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Speed Converter</span>
+                  <span class="nav-dropdown-desc">Km/h, mph, m/s, knots, Mach</span>
+                </div>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="#/category/converters" class="nav-dropdown-footer-link">
+                <span>All Unit Converters &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Other Tools Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="#/category/tools" class="nav-link nav-link-dropdown" data-nav-key="tools">
+              <span>Other Tools</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Other Tools Dropdown">
+              <a href="#/calculator/word-counter" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📝</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Word & Character Counter</span>
+                  <span class="nav-dropdown-desc">Words, chars, sentences, reading time</span>
+                </div>
+              </a>
+              <a href="#/calculator/age" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⏱️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Age Calculator</span>
+                  <span class="nav-dropdown-desc">Years, months, days, upcoming milestones</span>
+                </div>
+              </a>
+              <a href="#/calculator/tip" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🍽️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Tip & Bill Splitter</span>
+                  <span class="nav-dropdown-desc">Restaurant bills, gratuity, per-person split</span>
+                </div>
+              </a>
+              <a href="#/calculator/salary" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💼</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Salary Converter</span>
+                  <span class="nav-dropdown-desc">Hourly, daily, weekly, monthly, annual wage</span>
+                </div>
+              </a>
+              <a href="#/calculator/data-storage" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💾</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Data Storage & Download</span>
+                  <span class="nav-dropdown-desc">MB, GB, TB bandwidth & transfer speed</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Blog & Guides -->
+          <a href="#/blog" class="nav-link" data-nav-key="blog">Blog</a>
+
+          <!-- 6. Dedicated About Us -->
+          <a href="#/about" class="nav-link" data-nav-key="about">About Us</a>
+
+          <!-- 7. Dedicated Contact Us -->
+          <a href="#/contact" class="nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+
+        <!-- Clean, Minimal Header Actions -->
+        <div class="header-actions">
+          <!-- Minimal Spotlight Search Trigger Button -->
+          <button type="button" class="btn-icon js-open-search" title="Search Calculators (Ctrl+K)" aria-label="Search calculators">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <!-- Modern Country & Currency Pill Button (160+ World Currencies) -->
+          <div class="currency-selector-wrapper" id="currencySelectorWrapper">
+            <button type="button" class="currency-pill-btn" id="btnOpenCurrencyModal" aria-label="Select Country and Currency" title="Choose from 160+ World Currencies">
+              <span class="currency-pill-flag" id="headerCurrencyFlag">🇮🇳</span>
+              <span class="currency-pill-text" id="headerCurrencyText">₹ INR</span>
+              <span class="currency-pill-badge">160+</span>
+              <svg class="currency-pill-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <select id="currencySelector" class="currency-fallback-select" title="Choose Country Currency">
+              <option value="INR" selected>🇮🇳 INR (₹) - India</option>
+              <option value="USD">🇺🇸 USD ($) - United States</option>
+              <option value="EUR">🇪🇺 EUR (€) - Eurozone</option>
+              <option value="GBP">🇬🇧 GBP (£) - United Kingdom</option>
+              <option value="AED">🇦🇪 AED (د.إ) - UAE</option>
+              <option value="SAR">🇸🇦 SAR (﷼) - Saudi Arabia</option>
+              <option value="CAD">🇨🇦 CAD (C$) - Canada</option>
+              <option value="AUD">🇦🇺 AUD (A$) - Australia</option>
+              <option value="JPY">🇯🇵 JPY (¥) - Japan</option>
+              <option value="SGD">🇸🇬 SGD (S$) - Singapore</option>
+              <option value="CHF">🇨🇭 CHF (CHF) - Switzerland</option>
+              <option value="CNY">🇨🇳 CNY (¥) - China</option>
+            </select>
+          </div>
+
+          <!-- Calculation History Drawer Trigger -->
+          <button type="button" class="btn-icon" id="btnOpenHistory" title="Calculation History" aria-label="Calculation History">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span class="badge-count" id="historyBadge" style="display:none;">0</span>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="history-drawer-backdrop" id="mobileNavDrawer" style="z-index: 1500;">
+    <div class="history-drawer" style="left:0; right:auto; transform: translateX(-100%);">
+      <div class="history-drawer-header">
+        <a href="#/" class="brand-logo" title="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="32" class="brand-logo-img">
+        </a>
+        <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close menu">✕</button>
+      </div>
+      <div class="history-drawer-body">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin-bottom:0.4rem;">Navigation</div>
+        <a href="#/" class="mega-menu-item-link" style="font-weight:600;">🏠 Home</a>
+        <a href="#/blog" class="mega-menu-item-link" style="font-weight:600;">📰 Blog &amp; Guides</a>
+        <a href="#/about" class="mega-menu-item-link" style="font-weight:600;">ℹ️ About Us</a>
+        <a href="#/contact" class="mega-menu-item-link" style="font-weight:600;">✉️ Contact Us</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Calculator Categories</div>
+        <a href="#/category/financial" class="mega-menu-item-link">💰 Financial Calculators</a>
+        <a href="#/category/math" class="mega-menu-item-link">📐 Math Calculators</a>
+        <a href="#/category/health" class="mega-menu-item-link">🏃 Health & Fitness</a>
+        <a href="#/category/datetime" class="mega-menu-item-link">⏱️ Date & Time</a>
+        <a href="#/category/percentage" class="mega-menu-item-link">📊 Percentage & Educational</a>
+        <a href="#/category/converters" class="mega-menu-item-link">🔄 Unit Converters</a>
+        <a href="#/category/tools" class="mega-menu-item-link">🛠️ Other Tools</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Converters</div>
+        <a href="#/calculator/length-converter" class="mega-menu-item-link">📏 Length Converter</a>
+        <a href="#/calculator/volume-converter" class="mega-menu-item-link">🧪 Volume Converter</a>
+        <a href="#/calculator/weight-converter" class="mega-menu-item-link">⚖️ Weight & Mass</a>
+        <a href="#/calculator/temperature-converter" class="mega-menu-item-link">🌡️ Temperature</a>
+        <a href="#/calculator/area-converter" class="mega-menu-item-link">📐 Area Converter</a>
+        <a href="#/calculator/speed-converter" class="mega-menu-item-link">⚡ Speed Converter</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Other Tools</div>
+        <a href="#/calculator/word-counter" class="mega-menu-item-link">📝 Word & Character Counter</a>
+        <a href="#/calculator/age" class="mega-menu-item-link">⏱️ Age Calculator</a>
+        <a href="#/calculator/tip" class="mega-menu-item-link">🍽️ Tip & Bill Splitter</a>
+        <a href="#/calculator/salary" class="mega-menu-item-link">💼 Salary Converter</a>
+        <a href="#/calculator/data-storage" class="mega-menu-item-link">💾 Data Storage & Download</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Top Calculators</div>
+        <a href="#/calculator/sip" class="mega-menu-item-link">SIP Calculator India</a>
+        <a href="#/calculator/income-tax" class="mega-menu-item-link">Income Tax (New vs Old)</a>
+        <a href="#/calculator/pension" class="mega-menu-item-link">Pension Calculator (EPF/EPS/NPS)</a>
+        <a href="#/calculator/mortgage" class="mega-menu-item-link">Home Loan EMI</a>
+        <a href="#/calculator/currency" class="mega-menu-item-link">Global Currency Converter</a>
+        <a href="#/calculator/standard" class="mega-menu-item-link">Standard Tape Calculator</a>
+        <a href="#/calculator/bmi" class="mega-menu-item-link">BMI Body Composition</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Legal & Support</div>
+        <a href="#/disclaimer" class="mega-menu-item-link">⚖️ Legal Disclaimer</a>
+        <a href="#/privacy" class="mega-menu-item-link">🔒 Privacy Statement</a>
+        <a href="#/terms" class="mega-menu-item-link">📄 Terms & Conditions</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Spotlight Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Spotlight Calculator Search">
+      <div class="search-modal-input-wrap">
+        <svg class="search-modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchModalInput" class="search-modal-input" placeholder="Type a calculator name or category..." autocomplete="off">
+        <button type="button" class="search-modal-esc" id="btnSearchEsc">ESC</button>
+      </div>
+
+      <div class="search-modal-filters">
+        <button class="search-filter-pill active" data-cat="all">All</button>
+        <button class="search-filter-pill" data-cat="financial">Financial</button>
+        <button class="search-filter-pill" data-cat="math">Math</button>
+        <button class="search-filter-pill" data-cat="health">Health</button>
+        <button class="search-filter-pill" data-cat="percentage">Percentage</button>
+        <button class="search-filter-pill" data-cat="converters">Converters</button>
+        <button class="search-filter-pill" data-cat="tools">Tools</button>
+      </div>
+
+      <div class="search-modal-results" id="searchModalResults"></div>
+
+      <div class="search-modal-footer">
+        <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+        <span>22+ calculators indexed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comprehensive Searchable World Currency Modal -->
+  <div class="currency-modal-backdrop" id="currencyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="currencyModalTitle">
+    <div class="currency-modal">
+      <div class="currency-modal-header">
+        <div class="currency-modal-title-group">
+          <div class="currency-modal-icon-badge">🌍</div>
+          <div>
+            <h2 class="currency-modal-title" id="currencyModalTitle">Select Country & Currency</h2>
+            <p class="currency-modal-subtitle">Choose from 160+ world currencies to customize calculations</p>
+          </div>
+        </div>
+        <button type="button" class="btn-icon" id="btnCloseCurrencyModal" aria-label="Close currency modal">✕</button>
+      </div>
+
+      <div class="currency-modal-search-wrap">
+        <div class="currency-search-bar">
+          <svg class="currency-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="currencySearchInput" class="currency-search-input" placeholder="Search 160+ countries or currencies (e.g. India, USD, Euro, Yen, Dirham, SAR...)" autocomplete="off">
+        </div>
+        <div class="currency-featured-strip" id="currencyFeaturedStrip">
+          <span class="currency-featured-label">⭐ Quick Pick:</span>
+          <button type="button" class="currency-featured-chip" data-code="INR">🇮🇳 INR (₹)</button>
+          <button type="button" class="currency-featured-chip" data-code="USD">🇺🇸 USD ($)</button>
+          <button type="button" class="currency-featured-chip" data-code="EUR">🇪🇺 EUR (€)</button>
+          <button type="button" class="currency-featured-chip" data-code="GBP">🇬🇧 GBP (£)</button>
+          <button type="button" class="currency-featured-chip" data-code="AED">🇦🇪 AED (د.إ)</button>
+          <button type="button" class="currency-featured-chip" data-code="SAR">🇸🇦 SAR (﷼)</button>
+          <button type="button" class="currency-featured-chip" data-code="CAD">🇨🇦 CAD (C$)</button>
+          <button type="button" class="currency-featured-chip" data-code="AUD">🇦🇺 AUD (A$)</button>
+        </div>
+        <div class="currency-region-tabs" id="currencyRegionTabs">
+          <button type="button" class="currency-region-tab active" data-region="all">🌍 All (160+)</button>
+          <button type="button" class="currency-region-tab" data-region="popular">⭐ Most Popular</button>
+          <button type="button" class="currency-region-tab" data-region="Americas">🌎 Americas</button>
+          <button type="button" class="currency-region-tab" data-region="Europe">🇪🇺 Europe</button>
+          <button type="button" class="currency-region-tab" data-region="Asia & Pacific">🌏 Asia & Pacific</button>
+          <button type="button" class="currency-region-tab" data-region="Middle East">🕌 Middle East</button>
+          <button type="button" class="currency-region-tab" data-region="Africa">🦁 Africa</button>
+        </div>
+      </div>
+
+      <div class="currency-modal-body">
+        <div class="currency-grid" id="currencyModalGrid">
+          <!-- Populated dynamically with 160+ countries by megamenu.js -->
+        </div>
+      </div>
+
+      <div class="currency-modal-footer">
+        <div id="currencyModalCount">130+ Currencies Available</div>
+        <div>Calculators update instantly upon selection.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Calculation History Drawer -->
+  <div class="history-drawer-backdrop" id="historyDrawerBackdrop">
+    <div class="history-drawer" role="dialog" aria-modal="true" aria-label="Calculation History">
+      <div class="history-drawer-header">
+        <span class="history-drawer-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Calculation History
+        </span>
+        <button type="button" class="btn-icon" id="btnCloseHistory" aria-label="Close history">✕</button>
+      </div>
+
+      <div class="history-drawer-body" id="historyDrawerList"></div>
+
+      <div class="history-drawer-footer">
+        <button type="button" class="btn-result-action" id="btnClearHistory" style="color:var(--rose-600); border-color:var(--rose-100); background:var(--rose-50);">
+          Clear All History
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Primary Application Views -->
+  <main id="appMain">
+    <!-- VIEW 1: HOME -->
+    <div id="viewHome">
+      <!-- Hero Section (Tightened & Highly Engaging) -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-inner">
+            <div class="hero-pill">
+              <span class="hero-pill-sparkle">⚡</span>
+              <span>Fast, Accurate Calculations in Milliseconds</span>
+            </div>
+
+            <h1 class="hero-title">
+              Instant, accurate online calculators <br>
+              <span class="hero-title-gradient">fast, free & client-side.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Built for precision and performance, our calculators combine intuitive controls, clean Inter typography, live mathematical insights, and seamless browser-based processing for an effortless calculation experience.
+            </p>
+
+            <!-- Prominent Hero Search Box with Instant Autocomplete -->
+            <div class="hero-search-wrapper" id="heroSearchWrapper">
+              <div class="hero-search-box" id="heroSearchBox">
+                <svg class="hero-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" id="heroSearchInput" class="hero-search-input" placeholder="Search mortgage, SIP, income tax, loan EMI, BMI, percentage, unit converter..." autocomplete="off" spellcheck="false" aria-label="Search all calculators">
+                <button type="button" class="hero-search-clear" id="heroSearchClear" style="display:none;" aria-label="Clear search input">✕</button>
+                <div class="hero-search-kbd-hint"><kbd>Ctrl+K</kbd></div>
+                <button type="button" class="hero-search-btn" id="heroSearchBtn" aria-label="Search calculators">
+                  <span>Search</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+              </div>
+
+              <!-- Hero Autocomplete Dropdown -->
+              <div class="hero-search-dropdown" id="heroSearchDropdown" style="display:none;">
+                <div class="hero-search-filter-row" id="heroSearchFilters">
+                  <button type="button" class="search-filter-tag active" data-cat="all">All (22+)</button>
+                  <button type="button" class="search-filter-tag" data-cat="financial">💰 Financial</button>
+                  <button type="button" class="search-filter-tag" data-cat="math">📐 Math</button>
+                  <button type="button" class="search-filter-tag" data-cat="health">🏃 Health</button>
+                  <button type="button" class="search-filter-tag" data-cat="converters">🔄 Converters</button>
+                  <button type="button" class="search-filter-tag" data-cat="tools">🛠️ Tools</button>
+                </div>
+
+                <!-- Quick Suggestions Strip (shown when query is empty) -->
+                <div class="hero-search-quick-suggestions" id="heroQuickSuggestions">
+                  <div class="hero-suggestion-label">🔥 Popular:</div>
+                  <div class="hero-suggestion-chips">
+                    <button type="button" class="hero-suggestion-chip" data-search="SIP">SIP</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="Income Tax">Income Tax</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="Home Loan">Mortgage EMI</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="Loan EMI">Loan EMI</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="Standard Tape">Tape</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="BMI">BMI</button>
+                    <button type="button" class="hero-suggestion-chip" data-search="Unit Converter">Unit Converter</button>
+                  </div>
+                </div>
+
+                <!-- Live Search Results List -->
+                <div class="hero-search-results-list" id="heroSearchResults"></div>
+
+                <div class="hero-search-dropdown-footer">
+                  <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+                  <span><kbd>ESC</kbd> to close</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Balanced Symmetrical Trending Chips -->
+            <div class="hero-quick-tags">
+              <span class="trending-label">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.556 7.847c-.504-.54-1.218-.847-1.956-.847-1.12 0-2.128.694-2.52 1.736-.392-1.042-1.4-1.736-2.52-1.736-.738 0-1.452.307-1.956.847C7.96 8.536 7.6 9.49 7.6 10.5c0 3.2 4.4 7.5 4.4 7.5s4.4-4.3 4.4-7.5c0-1.01-.36-1.964-1.004-2.653z"/></svg>
+                Trending:
+              </span>
+              <a href="#/calculator/sip" class="hero-tag-link"><span>📈</span> SIP Planner</a>
+              <a href="#/calculator/income-tax" class="hero-tag-link"><span>📋</span> Income Tax</a>
+              <a href="#/calculator/mortgage" class="hero-tag-link"><span>🏠</span> Home Loan</a>
+              <a href="#/calculator/loan" class="hero-tag-link"><span>💳</span> Loan EMI</a>
+              <a href="#/calculator/standard" class="hero-tag-link"><span>🧮</span> Standard Tape</a>
+              <a href="#/calculator/bmi" class="hero-tag-link"><span>⚖️</span> BMI Tracker</a>
+              <a href="#/calculator/length-converter" class="hero-tag-link"><span>📏</span> Length Converter</a>
+            </div>
+
+            <!-- Trust Bar (100% Accurate, Verifiable Indicators) -->
+            <div class="hero-trust-bar">
+              <div class="trust-item">
+                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Runs 100% In Your Browser</span>
+              </div>
+              <div class="trust-item">
+                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Standard Mathematical Formulas</span>
+              </div>
+              <div class="trust-item">
+                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>100% Free Forever</span>
+              </div>
+              <div class="trust-item">
+                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Instant Real-Time Results</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top Responsive Leaderboard Ad Slot (Google AdSense Ready) -->
+      <div class="container">
+        <div class="ad-banner-wrapper compact-top" data-ad-slot="home-top-leaderboard">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-slot-box ad-leaderboard">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                 data-ad-slot="1001001001"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <div class="ad-placeholder-preview">
+              <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <span>Google AdSense Responsive Leaderboard <span class="ad-placeholder-badge">728×90 / 320×100</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Most Popular Online Calculators Section (Elevated Higher for Fast Discovery) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-tag">⚡ Instant Access</div>
+              <h2 class="section-title">Most Popular Online Calculators</h2>
+              <p class="section-subtitle">Real-time personal finance, arithmetic, and health calculations with interactive visual feedback.</p>
+            </div>
+            <a href="#/categories" class="btn-result-action" style="background:var(--white); border-color:var(--slate-200); width:auto;">
+              View All 27+ Calculators
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="calc-grid" id="homePopularGrid"></div>
+        </div>
+      </section>
+
+      <!-- Mid-Content Responsive Display Ad Slot (Google AdSense Ready) -->
+      <div class="container">
+        <div class="ad-banner-wrapper in-content" data-ad-slot="home-mid-banner">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-slot-box ad-leaderboard">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                 data-ad-slot="2002002002"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <div class="ad-placeholder-preview">
+              <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <span>Google AdSense In-Feed Responsive Unit <span class="ad-placeholder-badge">Auto / Fluid</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Directory Showcase Section (Visually Appealing Category Sections) -->
+      <section class="section" style="background:var(--white); border-top:1px solid var(--slate-200); border-bottom:1px solid var(--slate-200);">
+        <div class="container">
+          <div class="section-header" style="text-align:center; display:block; max-width:720px; margin:0 auto 2rem;">
+            <div class="section-tag" style="justify-content:center;">Directory by Domain</div>
+            <h2 class="section-title">Explore Calculators by Category</h2>
+            <p class="section-subtitle">High-precision tools for finance, math, fitness, conversions, computing, and everyday decisions.</p>
+          </div>
+
+          <div id="homeCategoryShowcase"></div>
+          <div class="category-showcase-grid" id="homeCategoryGrid" style="display:none;"></div>
+        </div>
+      </section>
+
+      <!-- Value Props: Calculate Fast vs Calculator.com -->
+      <section class="section value-props-section">
+        <div class="container">
+          <div class="section-header" style="text-align:center; display:block; max-width:680px; margin:0 auto 3rem;">
+            <div class="section-tag" style="justify-content:center;">Built Different</div>
+            <h2 class="section-title">Why Calculate Fast Outperforms Legacy Sites</h2>
+            <p class="section-subtitle">Compare our clean SaaS aesthetic with traditional 1990s table-heavy calculator directories.</p>
+          </div>
+
+          <div class="props-grid">
+            <div class="prop-card">
+              <div class="prop-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <h3 class="prop-title">Non-Intrusive & Fast</h3>
+              <p class="prop-desc">No deceptive popups, no autoplay video overlays, and no aggressive interstitials slowing down your calculations.</p>
+            </div>
+
+            <div class="prop-card">
+              <div class="prop-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              </div>
+              <h3 class="prop-title">Live Dynamic Recalculation</h3>
+              <p class="prop-desc">Drag sliders or type numbers and watch the results, visual progress bars, and charts recalculate in real-time.</p>
+            </div>
+
+            <div class="prop-card">
+              <div class="prop-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+              </div>
+              <h3 class="prop-title">Mobile-First Polish</h3>
+              <p class="prop-desc">Tailored with large touch targets, thumb-friendly numeric keypads, and responsive layouts that fit any smartphone screen.</p>
+            </div>
+
+            <div class="prop-card">
+              <div class="prop-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <h3 class="prop-title">Private & Client-Side</h3>
+              <p class="prop-desc">Your financial salary, loan amounts, and health records remain 100% inside your browser. No data collection.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Responsive Leaderboard Ad Slot (Google AdSense Ready) -->
+      <div class="container">
+        <div class="ad-banner-wrapper footer-top" data-ad-slot="home-bottom-leaderboard">
+          <div class="ad-label">Advertisement</div>
+          <div class="ad-slot-box ad-billboard">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                 data-ad-slot="3003003003"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <div class="ad-placeholder-preview">
+              <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <span>Google AdSense Responsive Unit <span class="ad-placeholder-badge">970×90 / 728×90 / 320×100</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home About Us Section -->
+      <section class="section home-about-section" style="background:var(--slate-50); border-top:1px solid var(--slate-200); padding:3.5rem 0;">
+        <div class="container">
+          <div class="home-about-card">
+            <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.75rem;">
+              <div style="width:32px; height:32px; border-radius:8px; background:var(--blue-50); color:var(--blue-600); display:flex; align-items:center; justify-content:center; font-size:1rem;">
+                ⚡
+              </div>
+              <span style="font-size:0.75rem; font-weight:700; color:var(--blue-600); text-transform:uppercase; letter-spacing:0.05em;">About Calculate Fast</span>
+            </div>
+
+            <h2 style="font-size:1.5rem; font-weight:800; color:var(--slate-900); letter-spacing:-0.02em; margin-bottom:1rem; line-height:1.3;">
+              Precision Computation for Modern Everyday Needs
+            </h2>
+
+            <p style="font-size:0.95rem; color:var(--slate-600); line-height:1.75; margin-bottom:1.15rem;">
+              Calculate Fast is a modern online calculator platform built to make everyday calculations easier, faster, and more accessible. From basic mathematics and financial planning to health measurements and unit conversions, we bring useful calculation tools together in one convenient place.
+            </p>
+
+            <p style="font-size:0.95rem; color:var(--slate-600); line-height:1.75; margin-bottom:1.15rem;">
+              We believe calculating shouldn't be complicated. That's why we focus on creating a clean, user-friendly experience without unnecessary distractions, confusing interfaces, or complicated processes. Whether you are a student solving mathematical problems, a professional managing finances, or an individual planning everyday expenses, our tools are designed to help you get reliable results with ease.
+            </p>
+
+            <p style="font-size:0.95rem; color:var(--slate-600); line-height:1.75; margin-bottom:1.15rem;">
+              From calculating SIP returns, home loan and personal loan EMIs to estimating income tax under India's latest tax rules and checking your Body Mass Index (BMI), Calculate Fast offers practical tools for everyday needs. Our online calculator collection is designed around reliable mathematical formulas, clear results, and easy-to-understand functionality.
+            </p>
+
+            <p style="font-size:0.95rem; color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+              Our goal is simple: to save your time, simplify decision-making, and make accurate calculations accessible to everyone. With a focus on simplicity, transparency, and continuous improvement, Calculate Fast aims to become a dependable destination for quick and convenient calculations.
+            </p>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:1.25rem; border-top:1px solid var(--slate-100);">
+              <div style="display:flex; align-items:center; gap:1.25rem; font-size:0.8rem; color:var(--slate-500); flex-wrap:wrap;">
+                <span>🔒 100% Client-Side Privacy</span>
+                <span>⚡ Instant Execution</span>
+                <span>✨ Clean Modern Layout</span>
+              </div>
+              <a href="#/about" class="nav-link" style="color:var(--blue-600); font-weight:600; font-size:0.85rem; padding:0.4rem 0.75rem; background:var(--blue-50); border-radius:var(--radius-md); display:inline-flex; align-items:center; gap:0.35rem; text-decoration:none;">
+                <span>Read Full About Us</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Homepage Frequently Asked Questions (FAQ) Section -->
+      <section class="section home-faq-section" id="homeFAQ">
+        <div class="container">
+          <div class="faq-header">
+            <div class="section-tag" style="justify-content:center;">Answers &amp; Guidance</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">
+              Learn how Calculate Fast ensures mathematical accuracy, 100% client-side privacy, multi-currency formatting, and verified instant results.
+            </p>
+          </div>
+
+          <div class="faq-container">
+            <!-- FAQ 1 -->
+            <div class="faq-item open">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="true">
+                <span class="faq-question-title">What is Calculate Fast, and how does it compare to other online calculators?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  <strong>Calculate Fast</strong> is a modern, high-precision calculation suite engineered for speed, privacy, and simplicity. Unlike traditional 1990s table-based calculator directories that are bogged down by flashing banner ads, slow auto-playing video popups, and cluttered layouts, Calculate Fast is:
+                </p>
+                <ul>
+                  <li><strong>Clean &amp; Uncluttered Design:</strong> Zero deceptive popups, zero intrusive overlays, and reader-focused layouts.</li>
+                  <li><strong>Instantaneous Sub-10ms Speed:</strong> Computations execute instantly directly on your device without server latency.</li>
+                  <li><strong>Modern SaaS User Interface:</strong> Clean Inter typography, real-time synchronized slider inputs, live visual donut charts, and clear milestone schedules.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">Are the calculations accurate and verified against official regulatory standards?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  Yes, every calculation engine is tested against verified mathematical formulas and recognized statutory standards:
+                </p>
+                <ul>
+                  <li><strong>Home Loan &amp; Personal Loan EMI:</strong> Uses standard Reserve Bank of India (RBI) reducing-balance monthly compounding formulas: <code>E = P &times; r &times; (1+r)^n / ((1+r)^n - 1)</code>.</li>
+                  <li><strong>SIP Mutual Funds:</strong> Complies with SEBI and AMFI mutual fund conventions, supporting Annuity Due (beginning-of-month), Ordinary Annuity (end-of-month), annual step-up increases, and inflation adjustments.</li>
+                  <li><strong>Income Tax Calculator:</strong> Implements the latest Finance Act provisions (Section 115BAC New Tax Regime vs Old Tax Regime) including standard deductions and Section 87A rebate rules.</li>
+                  <li><strong>Pension &amp; Retirement:</strong> Strictly follows statutory EPF rules (8.33% EPS / 3.67% EPF split with statutory ₹15,000 wage limits) and NPS compounding models.</li>
+                  <li><strong>Health &amp; Conversions:</strong> Complies with World Health Organization (WHO) BMI classifications and NIST conversion standards.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">Is my salary, loan, and health data kept private and secure?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  <strong>Yes, 100%.</strong> All calculations execute strictly client-side inside your web browser. Your inputs—such as monthly salary, loan amounts, age, weight, and private financial records—are never transmitted across the network, stored on external databases, or shared with third parties. We do not use invasive tracking cookies or profiling analytics.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">Is Calculate Fast completely free, or are there usage limits?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  Every single tool on Calculate Fast is 100% free with no hidden charges, no daily calculation quotas, no feature paywalls, and no mandatory account sign-ups. You can perform as many calculations as you need for personal, educational, or professional use without restrictions.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">How does the 160+ country currency selector work?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  Calculate Fast includes an international currency selector supporting over 160 world currencies (such as INR ₹, USD $, EUR €, GBP £, AED د.إ, SAR ﷼, CAD C$, and AUD A$). When you switch currencies via the header pill, all financial calculators dynamically adapt input sliders, preset amounts, and result breakdowns with the selected currency symbol and formatting rules. Your currency preference is saved locally on your device for future visits.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">Can I save my calculation history or copy results?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  Yes. Every calculator includes a <strong>Copy Results</strong> button that formats key numbers and summaries directly into your clipboard. Furthermore, our built-in <strong>Calculation History</strong> drawer automatically records your recent calculations locally on your device, allowing you to quickly reference, compare, or clear past calculations anytime.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 7 -->
+            <div class="faq-item">
+              <button type="button" class="faq-question-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+                <span class="faq-question-title">How can I suggest a new calculator or report a calculation issue?</span>
+                <span class="faq-icon-pill">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
+              </button>
+              <div class="faq-answer-panel">
+                <p>
+                  We actively maintain and improve our tools based on user feedback. Visit our dedicated <a href="#/contact" style="color:var(--blue-600); font-weight:600; text-decoration:underline;">Contact Us</a> page to submit inquiries, suggest new calculator formulas, or report discrepancies. All submissions generate an official Reference Ticket (e.g. <code>#CF-XXXXX</code>) and our engineering team will follow up within 24 to 48 business hours.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Help Card -->
+          <div class="faq-help-card">
+            <div class="faq-help-info">
+              <div class="faq-help-icon">💬</div>
+              <div>
+                <div class="faq-help-title">Have more questions or need a specific calculation?</div>
+                <div class="faq-help-desc">Our team is happy to assist with formula verifications, partnership inquiries, and feature suggestions.</div>
+              </div>
+            </div>
+            <a href="#/contact" class="faq-help-btn">
+              <span>Contact Support</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2: CATEGORY DIRECTORY -->
+    <div id="viewCategory" class="view-page-wrap" style="display:none;">
+      <div class="container" id="categoryPageContainer"></div>
+    </div>
+
+    <!-- VIEW 3: INDIVIDUAL CALCULATOR VIEW -->
+    <div id="viewCalculator" class="view-page-wrap" style="display:none;">
+      <div class="container" id="calculatorContainer"></div>
+    </div>
+
+    <!-- VIEW 4: STATIC PAGES (About, Privacy, Terms) -->
+    <div id="viewStatic" class="view-page-wrap" style="display:none;">
+      <div class="container" id="staticPageContainer"></div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#/" class="brand-logo" title="Calculate Fast">
+            <img src="assets/logo.svg" alt="Calculate Fast" height="34" class="brand-logo-img">
+          </a>
+          <p class="footer-desc">
+            Calculate Fast is a modern calculation platform built for speed, accuracy, and simplicity. From everyday mathematics to financial and health calculations, get instant results through a clean, user-friendly experience. Enjoy privacy-focused, browser-based calculations without unnecessary clutter or complexity.
+          </p>
+          <div style="margin-top:1rem; font-size:0.8rem; color:var(--slate-500);">
+            <span>Certified Mathematical Precision &bull; 100% Client-Side Privacy</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Financial Calculators</div>
+          <ul class="footer-links">
+            <li><a href="#/calculator/sip" class="footer-link">SIP Calculator India</a></li>
+            <li><a href="#/calculator/income-tax" class="footer-link">Income Tax (New vs Old)</a></li>
+            <li><a href="#/calculator/pension" class="footer-link">Pension & Retirement (EPF/NPS)</a></li>
+            <li><a href="#/calculator/mortgage" class="footer-link">Home Loan / Mortgage EMI</a></li>
+            <li><a href="#/calculator/loan" class="footer-link">Personal & Car Loan EMI</a></li>
+            <li><a href="#/calculator/compound-interest" class="footer-link">Compound Interest</a></li>
+            <li><a href="#/calculator/currency" class="footer-link">Currency Converter (160+)</a></li>
+            <li><a href="#/calculator/lease" class="footer-link">Car Lease vs Buy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Math & Educational</div>
+          <ul class="footer-links">
+            <li><a href="#/calculator/standard" class="footer-link">Standard Paper Tape</a></li>
+            <li><a href="#/calculator/scientific" class="footer-link">Scientific Calculator</a></li>
+            <li><a href="#/calculator/percentage" class="footer-link">Percentage Calculator</a></li>
+            <li><a href="#/calculator/fractions" class="footer-link">Fraction Reducer</a></li>
+            <li><a href="#/calculator/discount" class="footer-link">Discount & Sale Calculator</a></li>
+            <li><a href="#/category/math" class="footer-link">All Math Calculators &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Converters & Other Tools</div>
+          <ul class="footer-links">
+            <li><a href="#/category/converters" class="footer-link">All Unit Converters</a></li>
+            <li><a href="#/calculator/word-counter" class="footer-link">Word & Character Counter</a></li>
+            <li><a href="#/calculator/age" class="footer-link">Age & Milestone Calculator</a></li>
+            <li><a href="#/calculator/bmi" class="footer-link">BMI Body Composition</a></li>
+            <li><a href="#/calculator/calorie" class="footer-link">Calorie & Macro TDEE</a></li>
+            <li><a href="#/calculator/tip" class="footer-link">Tip & Bill Splitter</a></li>
+            <li><a href="#/calculator/salary" class="footer-link">Salary Wage Converter</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Calculate Fast. All rights reserved. Precision-engineered calculation suite.
+        </div>
+        <div class="footer-legal-links">
+          <a href="#/blog" class="footer-link">Blog</a>
+          <a href="#/about" class="footer-link">About Us</a>
+          <a href="#homeFAQ" class="footer-link">FAQ</a>
+          <a href="#/contact" class="footer-link">Contact Us</a>
+          <a href="#/disclaimer" class="footer-link">Disclaimer</a>
+          <a href="#/privacy" class="footer-link">Privacy Policy</a>
+          <a href="#/terms" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Application Scripts -->
+  <script src="js/data.js?v=4.0"></script>
+  <script src="js/engine.js?v=4.0"></script>
+  <script src="js/history.js?v=4.0"></script>
+  <script src="js/search.js?v=4.0"></script>
+  <script src="js/megamenu.js?v=4.0"></script>
+  <script src="js/ui.js?v=4.0"></script>
+  <script src="js/router.js?v=4.0"></script>
+
+  <!-- Initialization Bootstrap -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      HistoryManager.init();
+      SearchModal.init();
+      Navigation.init();
+      AppRouter.init();
+    });
+  </script>
+</body>
+</html>

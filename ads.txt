@@ -1,0 +1,7 @@
+# Google AdSense Authorized Digital Sellers (ads.txt)
+# Domain: calculate-fast.com
+# Instructions:
+# 1. Replace pub-XXXXXXXXXXXXXXXX with your approved Google AdSense Publisher ID.
+#    You can find this in your AdSense Console: Account -> Settings -> Account information.
+# 2. Upload/deploy this file to the root directory of calculate-fast.com (e.g. calculate-fast.com/ads.txt).
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
