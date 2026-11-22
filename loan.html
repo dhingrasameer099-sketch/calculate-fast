@@ -630,12 +630,13 @@
       if (window.HistoryManager) HistoryManager.init();
 
       // 2. Resolve Calculator Metadata from Data Registry
-      const calcMeta = (window.CALCULATORS || []).find(c => c.slug === 'loan') || {
-        id: 'loan',
+      const rawMeta = (window.CALCULATORS || []).find(c => c.slug === 'loan') || {};
+      const calcMeta = Object.assign({}, rawMeta, {
+        id: rawMeta.id || 'loan',
         slug: 'loan',
         title: 'Loan EMI Calculator (Monthly Reducing Balance Method)',
         category: 'financial'
-      };
+      });
 
       // 3. Define Modular Mount & Render Function with Input Preservation
       const renderAndBindLoan = (preserveCurrentInputs = false) => {
@@ -689,8 +690,15 @@
           window.CalculatorUI.activeCalcSlug = 'loan';
         }
 
-        // Mount fresh template strictly denominated in ₹ INR
-        container.innerHTML = window.CalculatorUI.getLoanTemplate(calcMeta);
+        // Mount fresh template strictly denominated in ₹ INR and sanitized of RBI wording
+        let templateHtml = window.CalculatorUI.getLoanTemplate(calcMeta);
+        templateHtml = templateHtml
+          .replace(/<!-- RBI Standard Banner -->/g, '<!-- Standard Reducing Balance Formula Banner -->')
+          .replace(/<span><strong>RBI Standard:<\/strong>[\s\S]*?<\/span>/g,
+            '<span><strong>Standard Formula:</strong> The calculator uses the standard monthly reducing-balance EMI formula. Actual loan terms, interest calculation practices, and repayment schedules may vary by lender.</span>')
+          .replace(/Calculate Loan EMI \(RBI Method\)/g, 'Calculate Loan EMI (Monthly Reducing Balance)')
+          .replace(/Loan Amortization Milestone Schedule \(RBI Reducing Balance Method\)/g, 'Loan Amortization Milestone Schedule (Monthly Reducing Balance Method)');
+        container.innerHTML = templateHtml;
 
         // Apply preserved/URL values and align input attributes
         const inputAmount = document.getElementById('loanAmount');
