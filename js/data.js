@@ -685,10 +685,51 @@ const OTHER_TOOLS = [
   { slug: 'data-storage', name: 'Data Storage', sub: 'Bytes, GB, TB & download bandwidth', icon: '💾' }
 ];
 
+// Central mapping for upgraded standalone calculator pages
+const STANDALONE_CALCULATOR_PAGES = {
+  'income-tax': 'income-tax.html',
+  'sip': 'sip.html',
+  'pension': 'pension.html',
+  'loan': 'loan.html',
+  'mortgage': 'mortgage.html',
+  'compound-interest': 'compound-interest.html',
+  'lease': 'lease.html',
+  'salary': 'salary.html',
+  'currency': 'currency.html',
+  'standard': 'standard.html',
+  'scientific': 'scientific.html',
+  'percentage': 'percentage.html',
+  'fractions': 'fractions.html',
+  'discount': 'discount.html',
+  'calorie': 'calorie.html',
+  'age': 'age.html',
+  'length-converter': 'length-converter.html',
+  'volume-converter': 'volume-converter.html',
+  'weight-converter': 'weight-converter.html',
+  'temperature-converter': 'temperature-converter.html',
+  'area-converter': 'area-converter.html',
+  'speed-converter': 'speed-converter.html',
+  'data-storage': 'data-storage-converter.html',
+  'data-storage-converter': 'data-storage-converter.html',
+  'tip': 'tip.html',
+  'word-counter': 'word-counter.html'
+};
+
+function getCalculatorHref(slug, queryString = '') {
+  const base = STANDALONE_CALCULATOR_PAGES[slug];
+  const cleanQuery = queryString ? queryString.replace(/^\?/, '') : '';
+  if (base) {
+    return cleanQuery ? `${base}?${cleanQuery}` : base;
+  }
+  return `#/calculator/${slug}${cleanQuery ? `?${cleanQuery}` : ''}`;
+}
+
 if (typeof window !== 'undefined') {
   window.CATEGORIES = CATEGORIES;
   window.WORLD_CURRENCIES = WORLD_CURRENCIES;
   window.CALCULATORS = CALCULATORS;
   window.CONVERTER_UNITS = CONVERTER_UNITS;
   window.OTHER_TOOLS = OTHER_TOOLS;
+  window.STANDALONE_CALCULATOR_PAGES = STANDALONE_CALCULATOR_PAGES;
+  window.getCalculatorHref = getCalculatorHref;
 }

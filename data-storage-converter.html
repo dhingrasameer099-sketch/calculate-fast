@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Storage Converter — Bits, Bytes, KB, KiB, MB, MiB, GB, GiB, TB &amp; TiB | Calculate Fast</title>
+  <meta name="description" content="Free Data Storage Converter by Calculate Fast. Convert bits, bytes, KB, KiB, MB, MiB, GB, GiB, TB, TiB, PB, PiB, EB, and EiB with exact SI (1000) and IEC (1024) precision.">
+  <meta name="keywords" content="data storage converter, bytes to bits, gb to gib, mb to mib, kb to kib, tb to tib, si vs iec storage, digital storage calculator">
+  <link rel="canonical" href="https://calculate-fast.com/data-storage-converter.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:site_name" content="Calculate Fast">
+  <meta property="og:title" content="Data Storage Converter – SI (1000) &amp; IEC (1024) Units | Calculate Fast">
+  <meta property="og:description" content="Convert digital storage accurately across 22 Decimal (SI) and Binary (IEC) units using bits as the exact base unit (1 Byte = 8 bits).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calculate-fast.com/data-storage-converter.html">
+  <meta property="og:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Data Storage Converter – SI (1000) &amp; IEC (1024) Units | Calculate Fast">
+  <meta name="twitter:description" content="Convert digital storage accurately across 22 Decimal (SI) and Binary (IEC) units using bits as the exact base unit (1 Byte = 8 bits).">
+  <meta name="twitter:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://calculate-fast.com/data-storage-converter.html#webpage",
+        "url": "https://calculate-fast.com/data-storage-converter.html",
+        "name": "Data Storage Converter",
+        "description": "Convert digital storage accurately across 22 Decimal (SI) and Binary (IEC) units using bits as the exact base unit (1 Byte = 8 bits).",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://calculate-fast.com/#website",
+          "url": "https://calculate-fast.com/",
+          "name": "Calculate Fast"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://calculate-fast.com/data-storage-converter.html#software",
+        "name": "Data Storage Converter",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://calculate-fast.com/data-storage-converter.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://calculate-fast.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Math & Percentage",
+            "item": "https://calculate-fast.com/category-health.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Data Storage Converter"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://calculate-fast.com/data-storage-converter.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What temperature is the same in Celsius and Fahrenheit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "-40 degrees is the unique intersection point where -40 °C equals -40 °F."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What precision does the Temperature Converter use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolute zero is 0 K, -273.15 °C, -459.67 °F, 0 °R, and -218.52 °Ré."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css?v=27.0">
+  <link rel="stylesheet" href="css/calculators.css?v=27.0">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Modern Brand Logo -->
+        <a href="index.html" class="brand-logo" title="Calculate Fast - Modern Online Calculators" aria-label="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="38" class="brand-logo-img">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="header-nav" aria-label="Main Navigation">
+          <!-- 1. Home -->
+          <a href="index.html" class="nav-link" data-nav-key="home">Home</a>
+
+          <!-- 2. Calculators Mega Menu -->
+          <div class="nav-item-dropdown">
+            <a href="categories.html" class="nav-link nav-link-dropdown" data-nav-key="calculators">
+              <span>Calculators</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+
+            <!-- Mega Menu Organised by Categories -->
+            <div class="mega-menu" aria-label="Calculator Categories Mega Menu">
+              <div class="mega-menu-grid">
+                <!-- Col 1: Financial Calculators -->
+                <div class="mega-menu-col">
+                  <a href="category-financial.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <span>Financial</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="sip.html" class="mega-menu-item-link"><span>SIP Calculator India</span><span class="mega-menu-badge">Popular</span></a></li>
+                    <li><a href="income-tax.html" class="mega-menu-item-link"><span>Income Tax (New vs Old)</span><span class="mega-menu-badge" style="background:var(--emerald-100); color:var(--emerald-800);">New</span></a></li>
+                    <li><a href="mortgage.html" class="mega-menu-item-link"><span>Home Loan / Mortgage</span></a></li>
+                    <li><a href="loan.html" class="mega-menu-item-link"><span>Personal Loan EMI</span></a></li>
+                    <li><a href="compound-interest.html" class="mega-menu-item-link"><span>Compound Interest</span></a></li>
+                    <li><a href="pension.html" class="mega-menu-item-link"><span>Pension & NPS/EPF</span><span class="mega-menu-badge" style="background:var(--indigo-100); color:var(--indigo-800);">Govt</span></a></li>
+                    <li><a href="currency.html" class="mega-menu-item-link"><span>Currency Converter</span><span class="mega-menu-badge">160+</span></a></li>
+                    <li><a href="lease.html" class="mega-menu-item-link"><span>Car Lease vs Buy</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 2: Health Calculators -->
+                <div class="mega-menu-col">
+                  <a href="category-health.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+                    <span>Math</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="standard.html" class="mega-menu-item-link"><span>Standard Tape</span><span class="mega-menu-badge">Live</span></a></li>
+                    <li><a href="scientific.html" class="mega-menu-item-link"><span>Temperature Converter</span><span class="mega-menu-badge">Trig</span></a></li>
+                    <li><a href="fractions.html" class="mega-menu-item-link"><span>Fraction Reducer</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 3: Health & Fitness -->
+                <div class="mega-menu-col">
+                  <a href="category-health.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    <span>Health & Fitness</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="index.html#/calculator/bmi" class="mega-menu-item-link"><span>BMI Body Composition</span><span class="mega-menu-badge">WHO</span></a></li>
+                    <li><a href="calorie.html" class="mega-menu-item-link"><span>Calorie & TDEE Macro</span><span class="mega-menu-badge">Diet</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 4: Date & Time -->
+                <div class="mega-menu-col">
+                  <a href="category-tools.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Date & Time</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="age.html" class="mega-menu-item-link"><span>Age & Milestones</span><span class="mega-menu-badge">Exact</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 5: Percentage & Educational -->
+                <div class="mega-menu-col">
+                  <a href="category-health.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+                    <span>Percentage</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="percentage.html" class="mega-menu-item-link"><span>Percentage Calc</span><span class="mega-menu-badge">3-in-1</span></a></li>
+                    <li><a href="discount.html" class="mega-menu-item-link"><span>Sale & Discount</span></a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Mega Menu Footer -->
+              <div class="mega-menu-footer">
+                <div class="mega-footer-text">
+                  <span>⚡ <strong>27+ Verified Calculators</strong> — In-browser computation, distraction-free, 100% free.</span>
+                </div>
+                <a href="categories.html" class="mega-footer-link">Browse All Categories &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Converters Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-converters.html" class="nav-link nav-link-dropdown" data-nav-key="converters">
+              <span>Converters</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Converters Dropdown">
+              <a href="length-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📏</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Length Converter</span>
+                  <span class="nav-dropdown-desc">Meters, feet, inches, kilometers, miles</span>
+                </div>
+              </a>
+              <a href="volume-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🧪</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Volume Converter</span>
+                  <span class="nav-dropdown-desc">Liters, gallons, cubic meters, milliliters</span>
+                </div>
+              </a>
+              <a href="weight-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚖️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Weight & Mass</span>
+                  <span class="nav-dropdown-desc">Kilograms, pounds, grams, ounces, stones</span>
+                </div>
+              </a>
+              <a href="temperature-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🌡️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Temperature</span>
+                  <span class="nav-dropdown-desc">Celsius (°C), Fahrenheit (°F), Kelvin (K)</span>
+                </div>
+              </a>
+              <a href="area-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📐</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Area Converter</span>
+                  <span class="nav-dropdown-desc">Square feet, meters, acres, hectares</span>
+                </div>
+              </a>
+              <a href="speed-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚡</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Speed Converter</span>
+                  <span class="nav-dropdown-desc">Km/h, mph, m/s, knots, Mach</span>
+                </div>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="category-converters.html" class="nav-dropdown-footer-link">
+                <span>All Unit Converters &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Other Tools Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-tools.html" class="nav-link nav-link-dropdown" data-nav-key="tools">
+              <span>Other Tools</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Other Tools Dropdown">
+              <a href="word-counter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📝</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Word & Character Counter</span>
+                  <span class="nav-dropdown-desc">Words, chars, sentences, reading time</span>
+                </div>
+              </a>
+              <a href="age.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⏱️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Age Calculator</span>
+                  <span class="nav-dropdown-desc">Years, months, days, upcoming milestones</span>
+                </div>
+              </a>
+              <a href="tip.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🍽️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Tip & Bill Splitter</span>
+                  <span class="nav-dropdown-desc">Restaurant bills, gratuity, per-person split</span>
+                </div>
+              </a>
+              <a href="salary.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💼</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Salary Converter</span>
+                  <span class="nav-dropdown-desc">Hourly, daily, weekly, monthly, annual wage</span>
+                </div>
+              </a>
+              <a href="data-storage-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💾</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Data Storage & Download</span>
+                  <span class="nav-dropdown-desc">MB, GB, TB bandwidth & transfer speed</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Blog & Guides -->
+          <a href="blog.html" class="nav-link" data-nav-key="blog">Blog</a>
+
+          <!-- 6. Dedicated About Us -->
+          <a href="about.html" class="nav-link" data-nav-key="about">About Us</a>
+
+          <!-- 7. Dedicated Contact Us -->
+          <a href="contact.html" class="nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+
+        <!-- Clean, Minimal Header Actions -->
+        <div class="header-actions">
+          <!-- Minimal Spotlight Search Trigger Button -->
+          <button type="button" class="btn-icon js-open-search" title="Search Calculators (Ctrl+K)" aria-label="Search calculators">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <!-- Modern Country & Currency Pill Button (160+ World Currencies) -->
+          <div class="currency-selector-wrapper" id="currencySelectorWrapper">
+            <button type="button" class="currency-pill-btn" id="btnOpenCurrencyModal" aria-label="Select Country and Currency" title="Choose from 160+ World Currencies">
+              <span class="currency-pill-flag" id="headerCurrencyFlag">🇮🇳</span>
+              <span class="currency-pill-text" id="headerCurrencyText">₹ INR</span>
+              <span class="currency-pill-badge">160+</span>
+              <svg class="currency-pill-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <select id="currencySelector" class="currency-fallback-select" title="Choose Country Currency">
+              <option value="INR" selected>🇮🇳 INR (₹) - India</option>
+              <option value="USD">🇺🇸 USD ($) - United States</option>
+              <option value="EUR">🇪🇺 EUR (€) - Eurozone</option>
+              <option value="GBP">🇬🇧 GBP (£) - United Kingdom</option>
+              <option value="AED">🇦🇪 AED (د.إ) - UAE</option>
+              <option value="SAR">🇸🇦 SAR (﷼) - Saudi Arabia</option>
+              <option value="CAD">🇨🇦 CAD (C$) - Canada</option>
+              <option value="AUD">🇦🇺 AUD (A$) - Australia</option>
+              <option value="JPY">🇯🇵 JPY (¥) - Japan</option>
+              <option value="SGD">🇸🇬 SGD (S$) - Singapore</option>
+              <option value="CHF">🇨🇭 CHF (CHF) - Switzerland</option>
+              <option value="CNY">🇨🇳 CNY (¥) - China</option>
+            </select>
+          </div>
+
+          <!-- Calculation History Drawer Trigger -->
+          <button type="button" class="btn-icon" id="btnOpenHistory" title="Calculation History" aria-label="Calculation History">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span class="badge-count" id="historyBadge" style="display:none;">0</span>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-controls="mobileNavDrawer" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="history-drawer-backdrop" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="history-drawer">
+      <div class="history-drawer-header">
+        <a href="index.html" class="brand-logo" title="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="32" class="brand-logo-img">
+        </a>
+        <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close navigation menu">✕</button>
+      </div>
+      <div class="history-drawer-body">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin-bottom:0.4rem;">Navigation</div>
+        <a href="index.html" class="mega-menu-item-link" style="font-weight:600;">🏠 Home</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🧮 All Calculators</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🗂️ Categories</a>
+        <a href="blog.html" class="mega-menu-item-link" style="font-weight:600;">📰 Blog &amp; Guides</a>
+        <a href="about.html" class="mega-menu-item-link" style="font-weight:600;">ℹ️ About Us</a>
+        <a href="contact.html" class="mega-menu-item-link" style="font-weight:600;">✉️ Contact Us</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Calculator Categories</div>
+        <a href="category-financial.html" class="mega-menu-item-link">💰 Financial Calculators</a>
+        <a href="category-math.html" class="mega-menu-item-link">📐 Math Calculators</a>
+        <a href="category-health.html" class="mega-menu-item-link">🏃 Health Calculators</a>
+        <a href="category-tools.html" class="mega-menu-item-link">⏱️ Date &amp; Time Calculators</a>
+        <a href="category-converters.html" class="mega-menu-item-link">🔄 Converters</a>
+        <a href="category-tools.html" class="mega-menu-item-link">🛠️ Other Tools &amp; Utilities</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Popular Calculators</div>
+        <a href="sip.html" class="mega-menu-item-link">SIP Calculator India</a>
+        <a href="income-tax.html" class="mega-menu-item-link">Income Tax (New vs Old)</a>
+        <a href="pension.html" class="mega-menu-item-link">Pension Calculator (EPF/EPS/NPS)</a>
+        <a href="mortgage.html" class="mega-menu-item-link">Home Loan / Mortgage EMI</a>
+        <a href="loan.html" class="mega-menu-item-link">Personal &amp; Car Loan EMI</a>
+        <a href="compound-interest.html" class="mega-menu-item-link">Compound Interest</a>
+        <a href="lease.html" class="mega-menu-item-link">Car Lease vs Buy</a>
+        <a href="salary.html" class="mega-menu-item-link">Salary Converter</a>
+        <a href="currency.html" class="mega-menu-item-link">Global Currency Converter</a>
+        <a href="standard.html" class="mega-menu-item-link">Standard Tape Calculator</a>
+        <a href="scientific.html" class="mega-menu-item-link">Scientific Calculator</a>
+        <a href="index.html#/calculator/bmi" class="mega-menu-item-link">BMI Body Composition</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Legal &amp; Support</div>
+        <a href="disclaimer.html" class="mega-menu-item-link">⚖️ Legal Disclaimer</a>
+        <a href="privacy.html" class="mega-menu-item-link">🔒 Privacy Policy</a>
+        <a href="terms.html" class="mega-menu-item-link">📄 Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Spotlight Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Spotlight Calculator Search">
+      <div class="search-modal-input-wrap">
+        <svg class="search-modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchModalInput" class="search-modal-input" placeholder="Type a calculator name or category..." autocomplete="off">
+        <button type="button" class="search-modal-esc" id="btnSearchEsc">ESC</button>
+      </div>
+      <div class="search-modal-filters">
+        <button class="search-filter-pill active" data-cat="all">All</button>
+        <button class="search-filter-pill" data-cat="financial">Financial</button>
+        <button class="search-filter-pill" data-cat="math">Math</button>
+        <button class="search-filter-pill" data-cat="health">Health</button>
+        <button class="search-filter-pill" data-cat="converters">Converters</button>
+        <button class="search-filter-pill" data-cat="tools">Tools</button>
+      </div>
+      <div class="search-modal-results" id="searchModalResults"></div>
+      <div class="search-modal-footer">
+        <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+        <span>26 calculators indexed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- World Currency Modal (160+ Currencies) -->
+  <div class="currency-modal-backdrop" id="currencyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="currencyModalTitle">
+    <div class="currency-modal">
+      <div class="currency-modal-header">
+        <div class="currency-modal-title-group">
+          <div class="currency-modal-icon-badge">🌍</div>
+          <div>
+            <h2 class="currency-modal-title" id="currencyModalTitle">Select Country &amp; Currency</h2>
+            <p class="currency-modal-subtitle">Choose from 145+ world currencies to customize calculations</p>
+          </div>
+        </div>
+        <button type="button" class="btn-icon" id="btnCloseCurrencyModal" aria-label="Close currency modal">✕</button>
+      </div>
+      <div class="currency-modal-search-wrap">
+        <div class="currency-search-bar">
+          <svg class="currency-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="currencySearchInput" class="currency-search-input" placeholder="Search 145+ currencies (e.g. India, USD, Euro, Yen, Dirham...)" autocomplete="off">
+        </div>
+        <div class="currency-featured-strip" id="currencyFeaturedStrip">
+          <span class="currency-featured-label">⭐ Quick Pick:</span>
+          <button type="button" class="currency-featured-chip" data-code="INR">🇮🇳 INR (₹)</button>
+          <button type="button" class="currency-featured-chip" data-code="USD">🇺🇸 USD ($)</button>
+          <button type="button" class="currency-featured-chip" data-code="EUR">🇪🇺 EUR (€)</button>
+          <button type="button" class="currency-featured-chip" data-code="GBP">🇬🇧 GBP (£)</button>
+          <button type="button" class="currency-featured-chip" data-code="AED">🇦🇪 AED (د.إ)</button>
+          <button type="button" class="currency-featured-chip" data-code="SAR">🇸🇦 SAR (﷼)</button>
+          <button type="button" class="currency-featured-chip" data-code="CAD">🇨🇦 CAD (C$)</button>
+          <button type="button" class="currency-featured-chip" data-code="AUD">🇦🇺 AUD (A$)</button>
+        </div>
+      </div>
+      <div class="currency-modal-body">
+        <div class="currency-grid" id="currencyModalGrid"></div>
+      </div>
+      <div class="currency-modal-footer">
+        <div id="currencyModalCount">145+ Currencies Available</div>
+        <div>Calculations update instantly upon selection.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- History Drawer -->
+  <div class="history-drawer-backdrop" id="historyDrawerBackdrop">
+    <div class="history-drawer" role="dialog" aria-modal="true" aria-label="Calculation History">
+      <div class="history-drawer-header">
+        <span class="history-drawer-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Calculation History
+        </span>
+        <button type="button" class="btn-icon" id="btnCloseHistory" aria-label="Close history">✕</button>
+      </div>
+      <div class="history-drawer-body" id="historyDrawerList"></div>
+      <div class="history-drawer-footer">
+        <button type="button" class="btn-clear-history" id="btnClearHistory">Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Calculator Page Container -->
+  <main class="page-main">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb Navigation">
+        <a href="index.html" class="breadcrumb-link">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="category-converters.html" class="breadcrumb-link">Converters</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Data Storage Converter</span>
+      </nav>
+
+      <!-- Calculator Page Header -->
+      <div class="calc-page-header">
+        <span class="calc-page-badge">Unit Converter</span>
+        <h1 class="calc-page-title">Data Storage Converter</h1>
+        <p class="calc-page-desc">
+          Convert digital data sizes across 22 Decimal (SI, base-1000) and Binary (IEC, base-1024) units—from bits and bytes to KB, KiB, MB, MiB, GB, GiB, TB, TiB, PB, PiB, EB, and EiB.
+        </p>
+      </div>
+
+      <!-- Mount Target for Verified Calculator UI -->
+      <div id="calculatorContainer" class="calculator-mount-area">
+        <noscript>
+          <div style="padding: 2rem; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; color: #92400e; text-align: center;">
+            <h2 style="margin-bottom: 0.5rem;">JavaScript Required</h2>
+            <p>Please enable JavaScript in your browser to use the interactive Data Storage Converter.</p>
+          </div>
+        </noscript>
+      </div>
+
+      <!-- In-Content AdSense Slot -->
+      <div class="ad-banner-wrapper in-content" data-ad-slot="calculator-in-article" style="margin: 2.5rem 0;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-slot-box ad-in-article">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+               data-ad-slot="5005005005"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <div class="ad-placeholder-preview">
+            <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <span>Google AdSense In-Article Responsive Banner <span class="ad-placeholder-badge">Auto / Fluid</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Value Educational & Data Storage Guide -->
+      <section class="calc-educational-content" style="background:#ffffff; border:1px solid var(--slate-200); border-radius:16px; padding:2.5rem; margin-top:2rem; box-shadow:0 4px 14px rgba(0,0,0,0.04);">
+        <h2 style="font-size:1.6rem; color:var(--slate-900); margin-bottom:1rem; font-weight:800;">
+          How to Use the Data Storage Converter (SI vs. IEC)
+        </h2>
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.25rem;">
+          Enter your storage size, choose the source unit from either the <strong>Decimal (SI)</strong> or <strong>Binary (IEC)</strong> group, and select your target unit. Every conversion uses <strong>bits (b)</strong> as the canonical base unit with <code>1 Byte (B) = 8 bits</code>: <code>result = input &times; sourceFactor &divide; targetFactor</code>.
+        </p>
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+          <strong>Decimal (SI)</strong> prefixes use powers of <code>1,000</code> (<code>1 KB = 1,000 B</code>, <code>1 MB = 1,000,000 B</code>, <code>1 GB = 1,000,000,000 B</code>), which is the standard used by drive manufacturers and networking. <strong>Binary (IEC)</strong> prefixes use powers of <code>1,024</code> (<code>1 KiB = 1,024 B</code>, <code>1 MiB = 1,048,576 B</code>, <code>1 GiB = 1,073,741,824 B</code>), which is how operating systems like Windows and Linux report memory and file sizes.
+        </p>
+
+        <h3 style="font-size:1.15rem; color:var(--slate-900); margin-bottom:0.75rem; font-weight:700;">Common Storage Conversion Examples</h3>
+        <ul style="color:var(--slate-600); line-height:1.85; margin-left:1.5rem; margin-bottom:2rem;">
+          <li><strong>1 Byte to Bits:</strong> <code>1 B = 8 bits (b)</code>.</li>
+          <li><strong>1 KB vs. 1 KiB:</strong> <code>1 KB = 1,000 B</code> whereas <code>1 KiB = 1,024 B</code>.</li>
+          <li><strong>1 MB vs. 1 MiB:</strong> <code>1 MB = 1,000,000 B</code> whereas <code>1 MiB = 1,048,576 B</code>.</li>
+          <li><strong>1 GB to GiB:</strong> <code>1 GB = 1,000,000,000 B &approx; 0.93132257 GiB</code> (why a 1,000 GB / 1 TB drive displays as ~931 GiB in an OS).</li>
+          <li><strong>1 TB vs. 1 TiB:</strong> <code>1 TB = 1,000 GB</code> whereas <code>1 TiB = 1,024 GiB</code>.</li>
+        </ul>
+
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+          Explore related Converters: <a href="length-converter.html" style="color:var(--blue-600); font-weight:600;">Length Converter</a>, <a href="volume-converter.html" style="color:var(--blue-600); font-weight:600;">Volume Converter</a>, <a href="weight-converter.html" style="color:var(--blue-600); font-weight:600;">Weight Converter</a>, <a href="temperature-converter.html" style="color:var(--blue-600); font-weight:600;">Temperature Converter</a>, <a href="area-converter.html" style="color:var(--blue-600); font-weight:600;">Area Converter</a>, and <a href="speed-converter.html" style="color:var(--blue-600); font-weight:600;">Speed Converter</a>.
+        </p>
+
+        <h2 style="font-size:1.4rem; color:var(--slate-900); margin-top:2rem; margin-bottom:1rem; font-weight:800;">
+          Frequently Asked Questions (FAQ)
+        </h2>
+        <div class="faq-container" style="margin-top:1.25rem;">
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">What is the difference between KB and KiB?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">A kilobyte (<code>KB</code>) is a decimal SI unit equal to <code>1,000 bytes</code>, while a kibibyte (<code>KiB</code>) is a binary IEC unit equal to <code>1,024 bytes</code> (2<sup>10</sup>).</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">What is the difference between MB and MiB?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">A megabyte (<code>MB</code>) equals <code>1,000,000 bytes</code> (10<sup>6</sup>), whereas a mebibyte (<code>MiB</code>) equals <code>1,048,576 bytes</code> (2<sup>20</sup>)—nearly 4.86% larger.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">Why is 1 GB not equal to 1 GiB?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;"><code>1 GB</code> is <code>1,000,000,000 bytes</code> (10<sup>9</sup>), while <code>1 GiB</code> is <code>1,073,741,824 bytes</code> (2<sup>30</sup>). As a result, <code>1 GB &approx; 0.9313 GiB</code>, which explains why storage drives show slightly less capacity in operating systems that use binary units.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">What is the difference between bits (b) and bytes (B)?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">A bit (lowercase <code>b</code>) is a single binary digit (0 or 1), while a byte (uppercase <code>B</code>) equals exactly <code>8 bits</code>. Network speeds are usually measured in megabits per second (Mbps), while file sizes are measured in megabytes (MB or MiB).</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">When should I use decimal (SI) vs. binary (IEC) storage measurement?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">Use decimal SI units (KB, MB, GB, TB) for SSD/HDD marketing specs, macOS Finder file sizes, and network transfer rates; use binary IEC units (KiB, MiB, GiB, TiB) for RAM, Windows Explorer capacity reporting, and low-level system memory.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" title="Calculate Fast">
+            <img src="assets/logo.svg" alt="Calculate Fast" height="34" class="brand-logo-img">
+          </a>
+          <p class="footer-desc">
+            Calculate Fast is a modern calculation platform built for speed, accuracy, and simplicity. From everyday mathematics to financial and health calculations, get instant results through a clean, user-friendly experience. Enjoy privacy-focused, browser-based calculations without unnecessary clutter or complexity.
+          </p>
+          <div style="margin-top:1rem; font-size:0.8rem; color:var(--slate-500);">
+            <span>Certified Mathematical Precision &bull; 100% Client-Side Privacy</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Financial Calculators</div>
+          <ul class="footer-links">
+            <li><a href="sip.html" class="footer-link">SIP Calculator India</a></li>
+            <li><a href="income-tax.html" class="footer-link">Income Tax (New vs Old)</a></li>
+            <li><a href="pension.html" class="footer-link">Pension & Retirement (EPF/NPS)</a></li>
+            <li><a href="mortgage.html" class="footer-link">Home Loan / Mortgage EMI</a></li>
+            <li><a href="loan.html" class="footer-link">Personal & Car Loan EMI</a></li>
+            <li><a href="compound-interest.html" class="footer-link">Compound Interest</a></li>
+            <li><a href="currency.html" class="footer-link">Currency Converter (160+)</a></li>
+            <li><a href="lease.html" class="footer-link">Car Lease vs Buy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Math & Educational</div>
+          <ul class="footer-links">
+            <li><a href="standard.html" class="footer-link">Standard Paper Tape</a></li>
+            <li><a href="scientific.html" class="footer-link">Scientific Calculator</a></li>
+            <li><a href="percentage.html" class="footer-link">Percentage Calculator</a></li>
+            <li><a href="fractions.html" class="footer-link">Fraction Reducer</a></li>
+            <li><a href="discount.html" class="footer-link">Discount & Sale Calculator</a></li>
+            <li><a href="category-health.html" class="footer-link">All Health Calculators &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Converters & Other Tools</div>
+          <ul class="footer-links">
+            <li><a href="category-converters.html" class="footer-link">All Unit Converters</a></li>
+            <li><a href="word-counter.html" class="footer-link">Word & Character Counter</a></li>
+            <li><a href="age.html" class="footer-link">Age & Milestone Calculator</a></li>
+            <li><a href="index.html#/calculator/bmi" class="footer-link">BMI Body Composition</a></li>
+            <li><a href="calorie.html" class="footer-link">Calorie & Macro TDEE</a></li>
+            <li><a href="tip.html" class="footer-link">Tip & Bill Splitter</a></li>
+            <li><a href="salary.html" class="footer-link">Salary Wage Converter</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Calculate Fast. All rights reserved. Precision-engineered calculation suite.
+        </div>
+        <div class="footer-legal-links">
+          <a href="categories.html" class="footer-link">All Categories</a>
+          <a href="blog.html" class="footer-link">Blog</a>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="index.html#homeFAQ" class="footer-link">FAQ</a>
+          <a href="contact.html" class="footer-link">Contact Us</a>
+          <a href="disclaimer.html" class="footer-link">Disclaimer</a>
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sourced Dependencies (Unmodified Shared Layers) -->
+  <script src="js/data.js?v=27.0"></script>
+  <script src="js/engine.js?v=27.0"></script>
+  <script src="js/history.js?v=27.0"></script>
+  <script src="js/ui.js?v=27.0"></script>
+  <script src="js/search.js?v=27.0"></script>
+  <script src="js/megamenu.js?v=27.0"></script>
+  <script src="js/cookie-consent.js?v=27.0"></script>
+
+  <!-- Standalone Mount Reusing Shared Data Storage Converter UI -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.SearchModal) SearchModal.init();
+      if (window.Navigation) {
+        Navigation.initScrollListener();
+        Navigation.initMegaMenu();
+        Navigation.initMobileDrawer();
+        Navigation.initCurrencyPreference();
+      }
+      if (window.HistoryManager) HistoryManager.init();
+
+      const rawMeta = (window.CALCULATORS || []).find(c => c.slug === 'data-storage') || {};
+      const calcMeta = Object.assign({}, rawMeta, {
+        id: rawMeta.id || 'data-storage',
+        slug: 'data-storage',
+        title: rawMeta.title || 'Temperature Converter',
+        category: 'converters'
+      });
+
+      const container = document.getElementById('calculatorContainer');
+      if (!container || !window.CalculatorUI || typeof window.CalculatorUI.getUnitConverterTemplate !== 'function') return;
+
+      window.CalculatorUI.activeCalcSlug = 'data-storage';
+      container.innerHTML = window.CalculatorUI.getUnitConverterTemplate(calcMeta, 'data-storage');
+      if (typeof window.CalculatorUI.bindUnitConverter === 'function') {
+        window.CalculatorUI.bindUnitConverter('data-storage');
+      }
+
+      if (window.CalculatorUI) {
+        window.CalculatorUI.updateCurrencyAcrossDom = function() {};
+      }
+    });
+  </script>
+</body>
+</html>

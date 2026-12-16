@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard — Calculate Fast CMS</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="cf-admin-body">
+  <div id="adminBackdrop" class="cf-backdrop" hidden></div>
+
+  <aside id="adminSidebar" class="cf-sidebar" aria-label="Admin Navigation">
+    <div class="cf-sidebar-head">
+      <div class="cf-brand-mark" aria-hidden="true">CF</div>
+      <div>
+        <strong>Calculate Fast</strong>
+        <span>CMS Admin</span>
+      </div>
+    </div>
+    <nav class="cf-nav">
+      <button type="button" class="cf-nav-item is-active" data-section="dashboard">Dashboard</button>
+      <button type="button" class="cf-nav-item" data-section="posts">Posts &amp; Guides</button>
+      <button type="button" class="cf-nav-item" data-section="categories">Categories</button>
+      <button type="button" class="cf-nav-item" data-section="seo">Calculator &amp; Page SEO</button>
+      <button type="button" class="cf-nav-item" data-section="media">Media Library</button>
+      <button type="button" class="cf-nav-item" data-section="users">Users &amp; Roles</button>
+      <button type="button" class="cf-nav-item" data-section="settings">Site Settings</button>
+    </nav>
+    <div class="cf-sidebar-foot">
+      <a href="../index.html" target="_blank" rel="noopener">View Site &#8599;</a>
+      <button type="button" id="logoutBtn" class="cf-btn cf-btn-ghost cf-btn-sm">Sign Out</button>
+    </div>
+  </aside>
+
+  <div class="cf-main-wrap">
+    <header class="cf-topbar">
+      <div class="cf-topbar-left">
+        <button type="button" id="sidebarToggleBtn" class="cf-btn cf-btn-ghost cf-btn-sm cf-mobile-only" aria-label="Toggle Menu">&#9776;</button>
+        <h1 id="sectionHeading">Dashboard</h1>
+      </div>
+      <div class="cf-topbar-right">
+        <span id="currentUserLabel" class="cf-user-pill">Administrator</span>
+      </div>
+    </header>
+
+    <div id="passwordNoticeBanner" class="cf-banner-warn" hidden>
+      <span>You are using a local bootstrap password. Please update your password under <strong>Users &amp; Roles</strong>.</span>
+      <button type="button" class="cf-btn cf-btn-sm cf-btn-primary" data-jump="users">Change Password</button>
+    </div>
+
+    <div id="globalToast" class="cf-toast" role="status" aria-live="polite" hidden></div>
+
+    <main class="cf-content">
+      <!-- Dashboard -->
+      <section id="sec-dashboard" class="cf-section is-active">
+        <div class="cf-stats-grid">
+          <article class="cf-stat-card"><span>Published Posts</span><strong id="statPostsPub">0</strong><small id="statPostsTotal">0 total</small></article>
+          <article class="cf-stat-card"><span>Categories</span><strong id="statCategories">0</strong><small>Blog taxonomy</small></article>
+          <article class="cf-stat-card"><span>SEO Entries</span><strong id="statSeo">0</strong><small>Calculators &amp; pages</small></article>
+          <article class="cf-stat-card"><span>Media Assets</span><strong id="statMedia">0</strong><small>Uploaded images</small></article>
+        </div>
+
+        <div class="cf-two-col">
+          <div class="cf-panel">
+            <div class="cf-panel-head">
+              <h2>Recent Posts</h2>
+              <button type="button" class="cf-btn cf-btn-sm cf-btn-primary" data-jump="posts">Manage Posts</button>
+            </div>
+            <div id="dashRecentPosts" class="cf-list"></div>
+          </div>
+          <div class="cf-panel">
+            <div class="cf-panel-head"><h2>Recent Activity</h2></div>
+            <div id="dashRecentActivity" class="cf-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Posts -->
+      <section id="sec-posts" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head">
+            <h2>Write / Edit Post</h2>
+            <button type="button" id="resetPostBtn" class="cf-btn cf-btn-ghost cf-btn-sm">New Post</button>
+          </div>
+          <form id="postForm" class="cf-form-grid">
+            <input type="hidden" id="postId">
+            <div class="cf-field"><label for="postTitle">Title</label><input id="postTitle" required placeholder="Article title"></div>
+            <div class="cf-field"><label for="postSlug">Slug</label><input id="postSlug" placeholder="auto-generated-from-title"></div>
+            <div class="cf-field"><label for="postCategory">Category</label><select id="postCategory"><option value="">Uncategorized</option></select></div>
+            <div class="cf-field"><label for="postStatus">Status</label><select id="postStatus"><option value="draft">Draft</option><option value="published">Published (generates /blog/&lt;slug&gt;.html)</option></select></div>
+            <div class="cf-field cf-col-2"><label for="postExcerpt">Excerpt</label><input id="postExcerpt" placeholder="Short summary for blog cards and meta description"></div>
+            <div class="cf-field cf-col-2"><label for="postContent">Content (HTML or Plain Text)</label><textarea id="postContent" rows="6" required placeholder="<p>Write your calculator guide here...</p>"></textarea></div>
+            <div class="cf-field"><label for="postSeoTitle">SEO Title</label><input id="postSeoTitle" placeholder="Optional custom SEO title"></div>
+            <div class="cf-field"><label for="postSeoDesc">SEO Description</label><input id="postSeoDesc" placeholder="Optional custom meta description"></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Save Post</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>All Posts</h2></div>
+          <div class="cf-table-wrap">
+            <table class="cf-table"><thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Updated</th><th>Actions</th></tr></thead><tbody id="postsTableBody"></tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section id="sec-categories" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Add Category</h2></div>
+          <form id="categoryForm" class="cf-form-grid">
+            <div class="cf-field"><label for="catName">Name</label><input id="catName" required placeholder="e.g. Retirement Guides"></div>
+            <div class="cf-field"><label for="catSlug">Slug</label><input id="catSlug" placeholder="optional-slug"></div>
+            <div class="cf-field cf-col-2"><label for="catDesc">Description</label><input id="catDesc" placeholder="Short category description"></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Create Category</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Categories</h2></div>
+          <div class="cf-table-wrap">
+            <table class="cf-table"><thead><tr><th>Name</th><th>Slug</th><th>Posts</th><th>Actions</th></tr></thead><tbody id="categoriesTableBody"></tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEO -->
+      <section id="sec-seo" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Save Calculator / Page SEO Metadata</h2></div>
+          <form id="seoForm" class="cf-form-grid">
+            <div class="cf-field"><label for="seoPath">Page Path</label><input id="seoPath" required placeholder="/sip.html or /income-tax.html"></div>
+            <div class="cf-field"><label for="seoRobots">Robots</label><input id="seoRobots" value="index, follow"></div>
+            <div class="cf-field cf-col-2"><label for="seoTitle">Meta Title</label><input id="seoTitle" required placeholder="Page title (50-60 chars)"></div>
+            <div class="cf-field cf-col-2"><label for="seoDesc">Meta Description</label><textarea id="seoDesc" rows="2" placeholder="Page meta description (140-160 chars)"></textarea></div>
+            <div class="cf-field cf-col-2"><label for="seoCanonical">Canonical URL</label><input id="seoCanonical" placeholder="https://calculate-fast.com/..."></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Save SEO Metadata</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Configured SEO Entries</h2></div>
+          <div class="cf-table-wrap">
+            <table class="cf-table"><thead><tr><th>Path</th><th>Meta Title</th><th>Robots</th><th>Actions</th></tr></thead><tbody id="seoTableBody"></tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Media -->
+      <section id="sec-media" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Upload Image</h2></div>
+          <form id="mediaForm" class="cf-form-grid">
+            <div class="cf-field"><label for="mediaFile">Image File (PNG, JPG, WebP, GIF, max 5 MB)</label><input id="mediaFile" type="file" accept="image/*" required></div>
+            <div class="cf-field"><label for="mediaAlt">Alt Text</label><input id="mediaAlt" placeholder="Descriptive alt text"></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Upload Media</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Media Library</h2></div>
+          <div id="mediaGrid" class="cf-media-grid"></div>
+        </div>
+      </section>
+
+      <!-- Users & Roles -->
+      <section id="sec-users" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Change Your Password</h2></div>
+          <form id="changePasswordForm" class="cf-form-grid">
+            <div class="cf-field"><label for="currPass">Current Password</label><input id="currPass" type="password" required></div>
+            <div class="cf-field"><label for="newPass">New Password (min 8 chars)</label><input id="newPass" type="password" minlength="8" required></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Update Password</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Create User</h2></div>
+          <form id="userForm" class="cf-form-grid">
+            <div class="cf-field"><label for="usrName">Username</label><input id="usrName" required></div>
+            <div class="cf-field"><label for="usrEmail">Email</label><input id="usrEmail" type="email" required></div>
+            <div class="cf-field"><label for="usrDisplay">Display Name</label><input id="usrDisplay"></div>
+            <div class="cf-field"><label for="usrRole">Role</label><select id="usrRole"><option value="editor">Editor</option><option value="administrator">Administrator</option></select></div>
+            <div class="cf-field cf-col-2"><label for="usrPass">Password (min 8 chars)</label><input id="usrPass" type="password" minlength="8" required></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Add User</button></div>
+          </form>
+        </div>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>CMS Users</h2></div>
+          <div class="cf-table-wrap">
+            <table class="cf-table"><thead><tr><th>Username</th><th>Email</th><th>Role</th><th>Last Login</th><th>Actions</th></tr></thead><tbody id="usersTableBody"></tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Site Settings -->
+      <section id="sec-settings" class="cf-section" hidden>
+        <div class="cf-panel">
+          <div class="cf-panel-head"><h2>Site Settings</h2></div>
+          <form id="settingsForm" class="cf-form-grid">
+            <div class="cf-field"><label for="setSiteTitle">Site Title</label><input id="setSiteTitle"></div>
+            <div class="cf-field"><label for="setSiteUrl">Site URL</label><input id="setSiteUrl"></div>
+            <div class="cf-field cf-col-2"><label for="setTagline">Tagline</label><input id="setTagline"></div>
+            <div class="cf-field"><label for="setEmail">Support Email</label><input id="setEmail" type="email"></div>
+            <div class="cf-field"><label for="setPhone">Support Phone</label><input id="setPhone"></div>
+            <div class="cf-field cf-col-2"><label for="setAddress">Business Address</label><input id="setAddress"></div>
+            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Save Settings</button></div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

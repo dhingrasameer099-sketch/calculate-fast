@@ -2,6 +2,21 @@
    Calculate Fast - Dedicated Calculator Layouts & Component Styles
    ========================================================================== */
 
+/* Page Main Container Spacing */
+.page-main {
+  display: block;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  min-height: calc(100vh - var(--header-height) - 250px);
+}
+
+@media (max-width: 639px) {
+  .page-main {
+    padding-top: 1.15rem;
+    padding-bottom: 2rem;
+  }
+}
+
 /* Breadcrumbs */
 .breadcrumbs {
   display: flex;
@@ -9,8 +24,10 @@
   gap: 0.5rem;
   font-size: 0.85rem;
   color: var(--slate-400);
+  margin-top: 0;
   margin-bottom: 1.25rem;
   flex-wrap: wrap;
+  line-height: 1.4;
 }
 
 .breadcrumb-link {
@@ -89,6 +106,7 @@
   border-radius: var(--radius-xl);
   padding: 2rem;
   box-shadow: var(--shadow-sm);
+  min-width: 0;
 }
 
 @media (max-width: 768px) {
@@ -862,6 +880,11 @@
   grid-template-columns: 1fr;
   gap: 1.25rem;
   align-items: center;
+  min-width: 0;
+}
+
+.unit-converter-box > .calc-form-group {
+  min-width: 0;
 }
 
 @media (min-width: 640px) {
@@ -896,6 +919,8 @@
   display: flex;
   gap: 0.5rem;
   overflow-x: auto;
+  max-width: 100%;
+  min-width: 0;
   padding-bottom: 0.5rem;
   margin-bottom: 1.5rem;
   -webkit-overflow-scrolling: touch;

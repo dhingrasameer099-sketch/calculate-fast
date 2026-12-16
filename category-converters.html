@@ -121,122 +121,226 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css?v=4.0">
-  <link rel="stylesheet" href="css/calculators.css?v=4.0">
-
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/main.css?v=27.0">
+  <link rel="stylesheet" href="css/calculators.css?v=27.0">
 </head>
 <body>
 
   <!-- Site Header -->
-  <header class="site-header">
+    <header class="site-header">
     <div class="container">
       <div class="header-inner">
+        <!-- Modern Brand Logo -->
         <a href="index.html" class="brand-logo" title="Calculate Fast - Modern Online Calculators" aria-label="Calculate Fast">
           <img src="assets/logo.svg" alt="Calculate Fast" height="38" class="brand-logo-img">
         </a>
 
+        <!-- Desktop Navigation -->
         <nav class="header-nav" aria-label="Main Navigation">
+          <!-- 1. Home -->
           <a href="index.html" class="nav-link" data-nav-key="home">Home</a>
 
+          <!-- 2. Calculators Mega Menu -->
           <div class="nav-item-dropdown">
-            <a href="categories.html" class="nav-link nav-link-dropdown active" data-nav-key="calculators">
+            <a href="categories.html" class="nav-link nav-link-dropdown" data-nav-key="calculators">
               <span>Calculators</span>
               <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </a>
 
+            <!-- Mega Menu Organised by Categories -->
             <div class="mega-menu" aria-label="Calculator Categories Mega Menu">
               <div class="mega-menu-grid">
+                <!-- Col 1: Financial Calculators -->
                 <div class="mega-menu-col">
                   <a href="category-financial.html" class="mega-col-title">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-                    <span>Financial (8)</span>
+                    <span>Financial</span>
                   </a>
                   <ul class="mega-menu-list">
-                    <li><a href="sip.html" class="mega-menu-item-link"><span>SIP Calculator India</span></a></li>
-                    <li><a href="income-tax.html" class="mega-menu-item-link"><span>Income Tax (New vs Old)</span></a></li>
+                    <li><a href="sip.html" class="mega-menu-item-link"><span>SIP Calculator India</span><span class="mega-menu-badge">Popular</span></a></li>
+                    <li><a href="income-tax.html" class="mega-menu-item-link"><span>Income Tax (New vs Old)</span><span class="mega-menu-badge" style="background:var(--emerald-100); color:var(--emerald-800);">New</span></a></li>
                     <li><a href="mortgage.html" class="mega-menu-item-link"><span>Home Loan / Mortgage</span></a></li>
                     <li><a href="loan.html" class="mega-menu-item-link"><span>Personal Loan EMI</span></a></li>
-                    <li><a href="compound-interest.html" class="mega-menu-item-link"><span>Compound Interest &amp; FD</span></a></li>
-                    <li><a href="pension.html" class="mega-menu-item-link"><span>Pension &amp; NPS/EPF</span></a></li>
-                    <li><a href="currency.html" class="mega-menu-item-link"><span>Currency Converter</span></a></li>
+                    <li><a href="compound-interest.html" class="mega-menu-item-link"><span>Compound Interest</span></a></li>
+                    <li><a href="pension.html" class="mega-menu-item-link"><span>Pension & NPS/EPF</span><span class="mega-menu-badge" style="background:var(--indigo-100); color:var(--indigo-800);">Govt</span></a></li>
+                    <li><a href="currency.html" class="mega-menu-item-link"><span>Currency Converter</span><span class="mega-menu-badge">160+</span></a></li>
                     <li><a href="lease.html" class="mega-menu-item-link"><span>Car Lease vs Buy</span></a></li>
                   </ul>
                 </div>
 
+                <!-- Col 2: Math Calculators -->
                 <div class="mega-menu-col">
                   <a href="category-math.html" class="mega-col-title">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
-                    <span>Math &amp; Percent (5)</span>
+                    <span>Math</span>
                   </a>
                   <ul class="mega-menu-list">
-                    <li><a href="standard.html" class="mega-menu-item-link"><span>Standard Tape</span></a></li>
-                    <li><a href="scientific.html" class="mega-menu-item-link"><span>Scientific Calculator</span></a></li>
+                    <li><a href="standard.html" class="mega-menu-item-link"><span>Standard Tape</span><span class="mega-menu-badge">Live</span></a></li>
+                    <li><a href="scientific.html" class="mega-menu-item-link"><span>Scientific Calculator</span><span class="mega-menu-badge">Trig</span></a></li>
                     <li><a href="fractions.html" class="mega-menu-item-link"><span>Fraction Reducer</span></a></li>
-                    <li><a href="percentage.html" class="mega-menu-item-link"><span>Percentage Calculator</span></a></li>
-                    <li><a href="discount.html" class="mega-menu-item-link"><span>Sale &amp; Discount</span></a></li>
                   </ul>
                 </div>
 
+                <!-- Col 3: Health & Fitness -->
                 <div class="mega-menu-col">
                   <a href="category-health.html" class="mega-col-title">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                    <span>Health (2)</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    <span>Health & Fitness</span>
                   </a>
                   <ul class="mega-menu-list">
-                    <li><a href="bmi.html" class="mega-menu-item-link"><span>BMI Body Composition</span></a></li>
-                    <li><a href="calorie.html" class="mega-menu-item-link"><span>Calorie &amp; TDEE Macro</span></a></li>
+                    <li><a href="index.html#/calculator/bmi" class="mega-menu-item-link"><span>BMI Body Composition</span><span class="mega-menu-badge">WHO</span></a></li>
+                    <li><a href="calorie.html" class="mega-menu-item-link"><span>Calorie & TDEE Macro</span><span class="mega-menu-badge">Diet</span></a></li>
                   </ul>
                 </div>
 
-                <div class="mega-menu-col">
-                  <a href="category-converters.html" class="mega-col-title">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
-                    <span>Converters (6)</span>
-                  </a>
-                  <ul class="mega-menu-list">
-                    <li><a href="length-converter.html" class="mega-menu-item-link"><span>Length &amp; Distance</span></a></li>
-                    <li><a href="volume-converter.html" class="mega-menu-item-link"><span>Volume &amp; Capacity</span></a></li>
-                    <li><a href="weight-converter.html" class="mega-menu-item-link"><span>Weight &amp; Mass</span></a></li>
-                    <li><a href="temperature-converter.html" class="mega-menu-item-link"><span>Temperature</span></a></li>
-                    <li><a href="area-converter.html" class="mega-menu-item-link"><span>Area &amp; Land</span></a></li>
-                    <li><a href="speed-converter.html" class="mega-menu-item-link"><span>Speed &amp; Velocity</span></a></li>
-                  </ul>
-                </div>
-
+                <!-- Col 4: Date & Time -->
                 <div class="mega-menu-col">
                   <a href="category-tools.html" class="mega-col-title">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                    <span>Everyday Tools (5)</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Date & Time</span>
                   </a>
                   <ul class="mega-menu-list">
-                    <li><a href="age.html" class="mega-menu-item-link"><span>Age &amp; Milestone</span></a></li>
-                    <li><a href="word-counter.html" class="mega-menu-item-link"><span>Word &amp; Character Counter</span></a></li>
-                    <li><a href="tip.html" class="mega-menu-item-link"><span>Tip &amp; Bill Splitter</span></a></li>
-                    <li><a href="salary.html" class="mega-menu-item-link"><span>Salary &amp; Wage</span></a></li>
-                    <li><a href="data-storage.html" class="mega-menu-item-link"><span>Data Storage &amp; Bandwidth</span></a></li>
+                    <li><a href="age.html" class="mega-menu-item-link"><span>Age & Milestones</span><span class="mega-menu-badge">Exact</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 5: Percentage & Educational -->
+                <div class="mega-menu-col">
+                  <a href="category-math.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+                    <span>Percentage</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="percentage.html" class="mega-menu-item-link"><span>Percentage Calc</span><span class="mega-menu-badge">3-in-1</span></a></li>
+                    <li><a href="discount.html" class="mega-menu-item-link"><span>Sale & Discount</span></a></li>
                   </ul>
                 </div>
               </div>
 
+              <!-- Mega Menu Footer -->
               <div class="mega-menu-footer">
                 <div class="mega-footer-text">
-                  <span>⚡ <strong>26 Precision Calculators</strong> — Client-side privacy, instant formulas, zero clutter.</span>
+                  <span>⚡ <strong>27+ Verified Calculators</strong> — In-browser computation, distraction-free, 100% free.</span>
                 </div>
-                <a href="categories.html" class="mega-footer-link">Browse All 5 Categories &rarr;</a>
+                <a href="categories.html" class="mega-footer-link">Browse All Categories &rarr;</a>
               </div>
             </div>
           </div>
 
-          <a href="category-converters.html" class="nav-link active" data-nav-key="converters">Converters</a>
-          <a href="category-tools.html" class="nav-link" data-nav-key="tools">Tools</a>
+          <!-- 3. Converters Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-converters.html" class="nav-link nav-link-dropdown" data-nav-key="converters">
+              <span>Converters</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Converters Dropdown">
+              <a href="length-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📏</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Length Converter</span>
+                  <span class="nav-dropdown-desc">Meters, feet, inches, kilometers, miles</span>
+                </div>
+              </a>
+              <a href="volume-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🧪</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Volume Converter</span>
+                  <span class="nav-dropdown-desc">Liters, gallons, cubic meters, milliliters</span>
+                </div>
+              </a>
+              <a href="weight-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚖️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Weight & Mass</span>
+                  <span class="nav-dropdown-desc">Kilograms, pounds, grams, ounces, stones</span>
+                </div>
+              </a>
+              <a href="temperature-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🌡️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Temperature</span>
+                  <span class="nav-dropdown-desc">Celsius (°C), Fahrenheit (°F), Kelvin (K)</span>
+                </div>
+              </a>
+              <a href="area-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📐</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Area Converter</span>
+                  <span class="nav-dropdown-desc">Square feet, meters, acres, hectares</span>
+                </div>
+              </a>
+              <a href="speed-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚡</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Speed Converter</span>
+                  <span class="nav-dropdown-desc">Km/h, mph, m/s, knots, Mach</span>
+                </div>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="category-converters.html" class="nav-dropdown-footer-link">
+                <span>All Unit Converters &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Other Tools Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-tools.html" class="nav-link nav-link-dropdown" data-nav-key="tools">
+              <span>Other Tools</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Other Tools Dropdown">
+              <a href="word-counter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📝</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Word & Character Counter</span>
+                  <span class="nav-dropdown-desc">Words, chars, sentences, reading time</span>
+                </div>
+              </a>
+              <a href="age.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⏱️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Age Calculator</span>
+                  <span class="nav-dropdown-desc">Years, months, days, upcoming milestones</span>
+                </div>
+              </a>
+              <a href="tip.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🍽️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Tip & Bill Splitter</span>
+                  <span class="nav-dropdown-desc">Restaurant bills, gratuity, per-person split</span>
+                </div>
+              </a>
+              <a href="salary.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💼</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Salary Converter</span>
+                  <span class="nav-dropdown-desc">Hourly, daily, weekly, monthly, annual wage</span>
+                </div>
+              </a>
+              <a href="data-storage-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💾</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Data Storage & Download</span>
+                  <span class="nav-dropdown-desc">MB, GB, TB bandwidth & transfer speed</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Blog & Guides -->
           <a href="blog.html" class="nav-link" data-nav-key="blog">Blog</a>
+
+          <!-- 6. Dedicated About Us -->
           <a href="about.html" class="nav-link" data-nav-key="about">About Us</a>
+
+          <!-- 7. Dedicated Contact Us -->
           <a href="contact.html" class="nav-link" data-nav-key="contact">Contact Us</a>
         </nav>
 
+        <!-- Clean, Minimal Header Actions -->
         <div class="header-actions">
+          <!-- Minimal Spotlight Search Trigger Button -->
           <button type="button" class="btn-icon js-open-search" title="Search Calculators (Ctrl+K)" aria-label="Search calculators">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="11" cy="11" r="8"></circle>
@@ -244,6 +348,7 @@
             </svg>
           </button>
 
+          <!-- Modern Country & Currency Pill Button (160+ World Currencies) -->
           <div class="currency-selector-wrapper" id="currencySelectorWrapper">
             <button type="button" class="currency-pill-btn" id="btnOpenCurrencyModal" aria-label="Select Country and Currency" title="Choose from 160+ World Currencies">
               <span class="currency-pill-flag" id="headerCurrencyFlag">🇮🇳</span>
@@ -251,42 +356,85 @@
               <span class="currency-pill-badge">160+</span>
               <svg class="currency-pill-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
+            <select id="currencySelector" class="currency-fallback-select" title="Choose Country Currency">
+              <option value="INR" selected>🇮🇳 INR (₹) - India</option>
+              <option value="USD">🇺🇸 USD ($) - United States</option>
+              <option value="EUR">🇪🇺 EUR (€) - Eurozone</option>
+              <option value="GBP">🇬🇧 GBP (£) - United Kingdom</option>
+              <option value="AED">🇦🇪 AED (د.إ) - UAE</option>
+              <option value="SAR">🇸🇦 SAR (﷼) - Saudi Arabia</option>
+              <option value="CAD">🇨🇦 CAD (C$) - Canada</option>
+              <option value="AUD">🇦🇺 AUD (A$) - Australia</option>
+              <option value="JPY">🇯🇵 JPY (¥) - Japan</option>
+              <option value="SGD">🇸🇬 SGD (S$) - Singapore</option>
+              <option value="CHF">🇨🇭 CHF (CHF) - Switzerland</option>
+              <option value="CNY">🇨🇳 CNY (¥) - China</option>
+            </select>
           </div>
 
-          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <!-- Calculation History Drawer Trigger -->
+          <button type="button" class="btn-icon" id="btnOpenHistory" title="Calculation History" aria-label="Calculation History">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span class="badge-count" id="historyBadge" style="display:none;">0</span>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-controls="mobileNavDrawer" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
           </button>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
-    <div class="mobile-nav-header">
-      <a href="index.html" class="brand-logo">
-        <img src="assets/logo.svg" alt="Calculate Fast" height="32">
-      </a>
-      <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close menu">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-      </button>
-    </div>
-    <div class="mobile-nav-body">
-      <div class="mobile-nav-section-title">Categories</div>
-      <a href="categories.html" class="mobile-nav-link">All Categories (26 Tools)</a>
-      <a href="category-financial.html" class="mobile-nav-link">Financial Calculators (8)</a>
-      <a href="category-math.html" class="mobile-nav-link">Math &amp; Percentage (5)</a>
-      <a href="category-health.html" class="mobile-nav-link">Health &amp; Fitness (2)</a>
-      <a href="category-converters.html" class="mobile-nav-link active">Unit Converters (6)</a>
-      <a href="category-tools.html" class="mobile-nav-link">Everyday Tools (5)</a>
-      <div class="mobile-nav-section-title" style="margin-top:1.5rem;">Information</div>
-      <a href="blog.html" class="mobile-nav-link">Blog &amp; Calculation Guides</a>
-      <a href="about.html" class="mobile-nav-link">About Us</a>
-      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="history-drawer-backdrop" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="history-drawer">
+      <div class="history-drawer-header">
+        <a href="index.html" class="brand-logo" title="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="32" class="brand-logo-img">
+        </a>
+        <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close navigation menu">✕</button>
+      </div>
+      <div class="history-drawer-body">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin-bottom:0.4rem;">Navigation</div>
+        <a href="index.html" class="mega-menu-item-link" style="font-weight:600;">🏠 Home</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🧮 All Calculators</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🗂️ Categories</a>
+        <a href="blog.html" class="mega-menu-item-link" style="font-weight:600;">📰 Blog &amp; Guides</a>
+        <a href="about.html" class="mega-menu-item-link" style="font-weight:600;">ℹ️ About Us</a>
+        <a href="contact.html" class="mega-menu-item-link" style="font-weight:600;">✉️ Contact Us</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Calculator Categories</div>
+        <a href="category-financial.html" class="mega-menu-item-link">💰 Financial Calculators</a>
+        <a href="category-math.html" class="mega-menu-item-link">📐 Math Calculators</a>
+        <a href="category-health.html" class="mega-menu-item-link">🏃 Health Calculators</a>
+        <a href="category-tools.html" class="mega-menu-item-link">⏱️ Date &amp; Time Calculators</a>
+        <a href="category-converters.html" class="mega-menu-item-link">🔄 Converters</a>
+        <a href="category-tools.html" class="mega-menu-item-link">🛠️ Other Tools &amp; Utilities</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Popular Calculators</div>
+        <a href="sip.html" class="mega-menu-item-link">SIP Calculator India</a>
+        <a href="income-tax.html" class="mega-menu-item-link">Income Tax (New vs Old)</a>
+        <a href="pension.html" class="mega-menu-item-link">Pension Calculator (EPF/EPS/NPS)</a>
+        <a href="mortgage.html" class="mega-menu-item-link">Home Loan / Mortgage EMI</a>
+        <a href="loan.html" class="mega-menu-item-link">Personal &amp; Car Loan EMI</a>
+        <a href="compound-interest.html" class="mega-menu-item-link">Compound Interest</a>
+        <a href="lease.html" class="mega-menu-item-link">Car Lease vs Buy</a>
+        <a href="salary.html" class="mega-menu-item-link">Salary Converter</a>
+        <a href="currency.html" class="mega-menu-item-link">Global Currency Converter</a>
+        <a href="standard.html" class="mega-menu-item-link">Standard Tape Calculator</a>
+        <a href="scientific.html" class="mega-menu-item-link">Scientific Calculator</a>
+        <a href="index.html#/calculator/bmi" class="mega-menu-item-link">BMI Body Composition</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Legal &amp; Support</div>
+        <a href="disclaimer.html" class="mega-menu-item-link">⚖️ Legal Disclaimer</a>
+        <a href="privacy.html" class="mega-menu-item-link">🔒 Privacy Policy</a>
+        <a href="terms.html" class="mega-menu-item-link">📄 Terms &amp; Conditions</a>
+      </div>
     </div>
   </div>
 
-  <!-- Main Content -->
   <main class="page-container" style="padding-top:2rem; padding-bottom:4rem;">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -499,7 +647,7 @@
   </main>
 
   <!-- Site Footer -->
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand-col">
@@ -507,40 +655,49 @@
             <img src="assets/logo.svg" alt="Calculate Fast" height="34" class="brand-logo-img">
           </a>
           <p class="footer-desc">
-            Calculate Fast offers instant, reliable physical unit converters compliant with international NIST scientific standards. Zero ads, zero tracking, pure speed.
+            Calculate Fast is a modern calculation platform built for speed, accuracy, and simplicity. From everyday mathematics to financial and health calculations, get instant results through a clean, user-friendly experience. Enjoy privacy-focused, browser-based calculations without unnecessary clutter or complexity.
           </p>
+          <div style="margin-top:1rem; font-size:0.8rem; color:var(--slate-500);">
+            <span>Certified Mathematical Precision &bull; 100% Client-Side Privacy</span>
+          </div>
         </div>
 
         <div>
-          <div class="footer-col-title">Unit Converters</div>
-          <ul class="footer-link-list">
-            <li><a href="length-converter.html" class="footer-link">Length Converter</a></li>
-            <li><a href="weight-converter.html" class="footer-link">Weight &amp; Mass</a></li>
-            <li><a href="volume-converter.html" class="footer-link">Volume &amp; Capacity</a></li>
-            <li><a href="temperature-converter.html" class="footer-link">Temperature Scale</a></li>
-            <li><a href="area-converter.html" class="footer-link">Area &amp; Land</a></li>
+          <div class="footer-col-title">Financial Calculators</div>
+          <ul class="footer-links">
+            <li><a href="sip.html" class="footer-link">SIP Calculator India</a></li>
+            <li><a href="income-tax.html" class="footer-link">Income Tax (New vs Old)</a></li>
+            <li><a href="pension.html" class="footer-link">Pension & Retirement (EPF/NPS)</a></li>
+            <li><a href="mortgage.html" class="footer-link">Home Loan / Mortgage EMI</a></li>
+            <li><a href="loan.html" class="footer-link">Personal & Car Loan EMI</a></li>
+            <li><a href="compound-interest.html" class="footer-link">Compound Interest</a></li>
+            <li><a href="currency.html" class="footer-link">Currency Converter (160+)</a></li>
+            <li><a href="lease.html" class="footer-link">Car Lease vs Buy</a></li>
           </ul>
         </div>
 
         <div>
-          <div class="footer-col-title">Other Categories</div>
-          <ul class="footer-link-list">
-            <li><a href="category-financial.html" class="footer-link">Financial Calculators (8)</a></li>
-            <li><a href="category-math.html" class="footer-link">Math &amp; Percentage (5)</a></li>
-            <li><a href="category-health.html" class="footer-link">Health &amp; Fitness (2)</a></li>
-            <li><a href="category-tools.html" class="footer-link">Everyday Tools (5)</a></li>
-            <li><a href="categories.html" class="footer-link">All Categories (26)</a></li>
+          <div class="footer-col-title">Math & Educational</div>
+          <ul class="footer-links">
+            <li><a href="standard.html" class="footer-link">Standard Paper Tape</a></li>
+            <li><a href="scientific.html" class="footer-link">Scientific Calculator</a></li>
+            <li><a href="percentage.html" class="footer-link">Percentage Calculator</a></li>
+            <li><a href="fractions.html" class="footer-link">Fraction Reducer</a></li>
+            <li><a href="discount.html" class="footer-link">Discount & Sale Calculator</a></li>
+            <li><a href="category-math.html" class="footer-link">All Math Calculators &rarr;</a></li>
           </ul>
         </div>
 
         <div>
-          <div class="footer-col-title">Company &amp; Legal</div>
-          <ul class="footer-link-list">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
-            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
-            <li><a href="blog.html" class="footer-link">Blog &amp; Guides</a></li>
-            <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
-            <li><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></li>
+          <div class="footer-col-title">Converters & Other Tools</div>
+          <ul class="footer-links">
+            <li><a href="category-converters.html" class="footer-link">All Unit Converters</a></li>
+            <li><a href="word-counter.html" class="footer-link">Word & Character Counter</a></li>
+            <li><a href="age.html" class="footer-link">Age & Milestone Calculator</a></li>
+            <li><a href="index.html#/calculator/bmi" class="footer-link">BMI Body Composition</a></li>
+            <li><a href="calorie.html" class="footer-link">Calorie & Macro TDEE</a></li>
+            <li><a href="tip.html" class="footer-link">Tip & Bill Splitter</a></li>
+            <li><a href="salary.html" class="footer-link">Salary Wage Converter</a></li>
           </ul>
         </div>
       </div>
@@ -553,18 +710,20 @@
           <a href="categories.html" class="footer-link">All Categories</a>
           <a href="blog.html" class="footer-link">Blog</a>
           <a href="about.html" class="footer-link">About Us</a>
+          <a href="index.html#homeFAQ" class="footer-link">FAQ</a>
           <a href="contact.html" class="footer-link">Contact Us</a>
           <a href="disclaimer.html" class="footer-link">Disclaimer</a>
           <a href="privacy.html" class="footer-link">Privacy Policy</a>
-          <a href="terms.html" class="footer-link">Terms &amp; Conditions</a>
+          <a href="terms.html" class="footer-link">Terms & Conditions</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="js/data.js?v=4.0"></script>
-  <script src="js/search.js?v=4.0"></script>
-  <script src="js/megamenu.js?v=4.0"></script>
+  <script src="js/data.js?v=27.0"></script>
+  <script src="js/search.js?v=27.0"></script>
+  <script src="js/megamenu.js?v=27.0"></script>
+  <script src="js/cookie-consent.js?v=27.0"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       SearchModal.init();

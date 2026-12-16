@@ -11,3 +11,8 @@ desktop.ini
 
 # Log files
 *.log
+
+# Node.js CMS SQLite database & uploaded media
+server/data/*.sqlite*
+uploads/media/*
+!uploads/media/.gitkeep

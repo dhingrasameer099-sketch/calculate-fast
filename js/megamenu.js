@@ -79,25 +79,98 @@ const Navigation = {
     const mobileDrawer = document.getElementById('mobileNavDrawer');
     const closeBtn = document.getElementById('btnCloseMobileNav');
 
-    if (mobileBtn && mobileDrawer) {
-      mobileBtn.addEventListener('click', () => {
-        mobileDrawer.classList.toggle('open');
-      });
-    }
+    if (!mobileBtn || !mobileDrawer) return;
+    if (mobileDrawer.dataset.drawerBound === '1') return;
+    mobileDrawer.dataset.drawerBound = '1';
 
-    if (closeBtn && mobileDrawer) {
+    let savedBodyOverflow = '';
+    let savedHtmlOverflow = '';
+
+    mobileBtn.setAttribute('aria-controls', 'mobileNavDrawer');
+    mobileBtn.setAttribute('aria-expanded', 'false');
+    mobileDrawer.setAttribute('role', 'dialog');
+    mobileDrawer.setAttribute('aria-modal', 'true');
+    if (!mobileDrawer.getAttribute('aria-label')) {
+      mobileDrawer.setAttribute('aria-label', 'Mobile Navigation');
+    }
+    mobileDrawer.setAttribute('aria-hidden', 'true');
+    mobileDrawer.inert = true;
+
+    const openDrawer = () => {
+      if (mobileDrawer.classList.contains('open')) return;
+      savedBodyOverflow = document.body.style.overflow || '';
+      savedHtmlOverflow = document.documentElement.style.overflow || '';
+      mobileDrawer.classList.add('open');
+      mobileDrawer.setAttribute('aria-hidden', 'false');
+      mobileDrawer.inert = false;
+      mobileBtn.setAttribute('aria-expanded', 'true');
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+
+      const focusTarget = closeBtn || mobileDrawer.querySelector('a, button, [tabindex]:not([tabindex="-1"])');
+      if (focusTarget) {
+        setTimeout(() => focusTarget.focus(), 50);
+      }
+    };
+
+    const closeDrawer = (restoreFocus = true) => {
+      if (!mobileDrawer.classList.contains('open')) return;
+      mobileDrawer.classList.remove('open');
+      mobileDrawer.setAttribute('aria-hidden', 'true');
+      mobileDrawer.inert = true;
+      mobileBtn.setAttribute('aria-expanded', 'false');
+      document.documentElement.style.overflow = savedHtmlOverflow;
+      document.body.style.overflow = savedBodyOverflow;
+
+      if (restoreFocus && typeof mobileBtn.focus === 'function') {
+        mobileBtn.focus();
+      }
+    };
+
+    mobileBtn.addEventListener('click', () => {
+      if (mobileDrawer.classList.contains('open')) {
+        closeDrawer(true);
+      } else {
+        openDrawer();
+      }
+    });
+
+    if (closeBtn) {
       closeBtn.addEventListener('click', () => {
-        mobileDrawer.classList.remove('open');
+        closeDrawer(true);
       });
     }
 
-    if (mobileDrawer) {
-      mobileDrawer.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileDrawer.classList.remove('open');
-        });
+    mobileDrawer.addEventListener('click', (e) => {
+      if (e.target === mobileDrawer) {
+        closeDrawer(true);
+      }
+    });
+
+    mobileDrawer.addEventListener('wheel', (e) => {
+      if (mobileDrawer.classList.contains('open') && !e.target.closest('.history-drawer')) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+
+    mobileDrawer.addEventListener('touchmove', (e) => {
+      if (mobileDrawer.classList.contains('open') && !e.target.closest('.history-drawer')) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) {
+        e.preventDefault();
+        closeDrawer(true);
+      }
+    });
+
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        closeDrawer(false);
       });
-    }
+    });
   },
 
   initCurrencyPreference() {

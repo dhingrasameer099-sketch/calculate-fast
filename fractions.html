@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fractions Calculator Online — Add, Subtract, Multiply, Divide, Simplify &amp; Convert | Calculate Fast</title>
+  <meta name="description" content="Free 10-in-1 Fractions Calculator by Calculate Fast. Add, subtract, multiply, divide, simplify, compare fractions, and convert between decimals and mixed numbers with step-by-step solutions.">
+  <meta name="keywords" content="Fractions Calculator, paper tape calculator, adding machine online, arithmetic calculator with history, memory store calculator">
+  <link rel="canonical" href="https://calculate-fast.com/fractions.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:site_name" content="Calculate Fast">
+  <meta property="og:title" content="Fractions Calculator – Arithmetic &amp; Paper Roll | Calculate Fast">
+  <meta property="og:description" content="Modern tape arithmetic calculator with memory store, continuous paper roll history, and keyboard hotkeys.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calculate-fast.com/fractions.html">
+  <meta property="og:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fractions Calculator – Arithmetic &amp; Paper Roll | Calculate Fast">
+  <meta name="twitter:description" content="Modern tape arithmetic calculator with memory store, continuous paper roll history, and keyboard hotkeys.">
+  <meta name="twitter:image" content="https://calculate-fast.com/assets/logo.svg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://calculate-fast.com/fractions.html#webpage",
+        "url": "https://calculate-fast.com/fractions.html",
+        "name": "Fractions Calculator",
+        "description": "Modern tape arithmetic calculator with memory store, continuous paper roll history, and keyboard hotkeys.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://calculate-fast.com/#website",
+          "url": "https://calculate-fast.com/",
+          "name": "Calculate Fast"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://calculate-fast.com/fractions.html#software",
+        "name": "Fractions Calculator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://calculate-fast.com/fractions.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://calculate-fast.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Math & Percentage",
+            "item": "https://calculate-fast.com/category-math.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fractions Calculator"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://calculate-fast.com/fractions.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does this calculator reduce fractions automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! Every result is reduced to lowest terms using exact Greatest Common Divisor (GCD) integer arithmetic, along with mixed-number and decimal equivalents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What precision does the Fractions Calculator use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Division by zero is caught safely with a clear message instead of Infinity or NaN, and negative or decimal values are supported across all seven modes."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css?v=27.0">
+  <link rel="stylesheet" href="css/calculators.css?v=27.0">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Modern Brand Logo -->
+        <a href="index.html" class="brand-logo" title="Calculate Fast - Modern Online Calculators" aria-label="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="38" class="brand-logo-img">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="header-nav" aria-label="Main Navigation">
+          <!-- 1. Home -->
+          <a href="index.html" class="nav-link" data-nav-key="home">Home</a>
+
+          <!-- 2. Calculators Mega Menu -->
+          <div class="nav-item-dropdown">
+            <a href="categories.html" class="nav-link nav-link-dropdown" data-nav-key="calculators">
+              <span>Calculators</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+
+            <!-- Mega Menu Organised by Categories -->
+            <div class="mega-menu" aria-label="Calculator Categories Mega Menu">
+              <div class="mega-menu-grid">
+                <!-- Col 1: Financial Calculators -->
+                <div class="mega-menu-col">
+                  <a href="category-financial.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <span>Financial</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="sip.html" class="mega-menu-item-link"><span>SIP Calculator India</span><span class="mega-menu-badge">Popular</span></a></li>
+                    <li><a href="income-tax.html" class="mega-menu-item-link"><span>Income Tax (New vs Old)</span><span class="mega-menu-badge" style="background:var(--emerald-100); color:var(--emerald-800);">New</span></a></li>
+                    <li><a href="mortgage.html" class="mega-menu-item-link"><span>Home Loan / Mortgage</span></a></li>
+                    <li><a href="loan.html" class="mega-menu-item-link"><span>Personal Loan EMI</span></a></li>
+                    <li><a href="compound-interest.html" class="mega-menu-item-link"><span>Compound Interest</span></a></li>
+                    <li><a href="pension.html" class="mega-menu-item-link"><span>Pension & NPS/EPF</span><span class="mega-menu-badge" style="background:var(--indigo-100); color:var(--indigo-800);">Govt</span></a></li>
+                    <li><a href="currency.html" class="mega-menu-item-link"><span>Currency Converter</span><span class="mega-menu-badge">160+</span></a></li>
+                    <li><a href="lease.html" class="mega-menu-item-link"><span>Car Lease vs Buy</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 2: Math Calculators -->
+                <div class="mega-menu-col">
+                  <a href="category-math.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+                    <span>Math</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="standard.html" class="mega-menu-item-link"><span>Standard Tape</span><span class="mega-menu-badge">Live</span></a></li>
+                    <li><a href="scientific.html" class="mega-menu-item-link"><span>Fractions Calculator</span><span class="mega-menu-badge">Trig</span></a></li>
+                    <li><a href="fractions.html" class="mega-menu-item-link"><span>Fraction Reducer</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 3: Health & Fitness -->
+                <div class="mega-menu-col">
+                  <a href="category-health.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    <span>Health & Fitness</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="index.html#/calculator/bmi" class="mega-menu-item-link"><span>BMI Body Composition</span><span class="mega-menu-badge">WHO</span></a></li>
+                    <li><a href="calorie.html" class="mega-menu-item-link"><span>Calorie & TDEE Macro</span><span class="mega-menu-badge">Diet</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 4: Date & Time -->
+                <div class="mega-menu-col">
+                  <a href="category-tools.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Date & Time</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="age.html" class="mega-menu-item-link"><span>Age & Milestones</span><span class="mega-menu-badge">Exact</span></a></li>
+                  </ul>
+                </div>
+
+                <!-- Col 5: Percentage & Educational -->
+                <div class="mega-menu-col">
+                  <a href="category-math.html" class="mega-col-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>
+                    <span>Percentage</span>
+                  </a>
+                  <ul class="mega-menu-list">
+                    <li><a href="percentage.html" class="mega-menu-item-link"><span>Percentage Calc</span><span class="mega-menu-badge">3-in-1</span></a></li>
+                    <li><a href="discount.html" class="mega-menu-item-link"><span>Sale & Discount</span></a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Mega Menu Footer -->
+              <div class="mega-menu-footer">
+                <div class="mega-footer-text">
+                  <span>⚡ <strong>27+ Verified Calculators</strong> — In-browser computation, distraction-free, 100% free.</span>
+                </div>
+                <a href="categories.html" class="mega-footer-link">Browse All Categories &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Converters Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-converters.html" class="nav-link nav-link-dropdown" data-nav-key="converters">
+              <span>Converters</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Converters Dropdown">
+              <a href="length-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📏</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Length Converter</span>
+                  <span class="nav-dropdown-desc">Meters, feet, inches, kilometers, miles</span>
+                </div>
+              </a>
+              <a href="volume-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🧪</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Volume Converter</span>
+                  <span class="nav-dropdown-desc">Liters, gallons, cubic meters, milliliters</span>
+                </div>
+              </a>
+              <a href="weight-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚖️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Weight & Mass</span>
+                  <span class="nav-dropdown-desc">Kilograms, pounds, grams, ounces, stones</span>
+                </div>
+              </a>
+              <a href="temperature-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🌡️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Temperature</span>
+                  <span class="nav-dropdown-desc">Celsius (°C), Fahrenheit (°F), Kelvin (K)</span>
+                </div>
+              </a>
+              <a href="area-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📐</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Area Converter</span>
+                  <span class="nav-dropdown-desc">Square feet, meters, acres, hectares</span>
+                </div>
+              </a>
+              <a href="speed-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⚡</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Speed Converter</span>
+                  <span class="nav-dropdown-desc">Km/h, mph, m/s, knots, Mach</span>
+                </div>
+              </a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="category-converters.html" class="nav-dropdown-footer-link">
+                <span>All Unit Converters &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Other Tools Dropdown -->
+          <div class="nav-item-dropdown">
+            <a href="category-tools.html" class="nav-link nav-link-dropdown" data-nav-key="tools">
+              <span>Other Tools</span>
+              <svg class="nav-link-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Other Tools Dropdown">
+              <a href="word-counter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">📝</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Word & Character Counter</span>
+                  <span class="nav-dropdown-desc">Words, chars, sentences, reading time</span>
+                </div>
+              </a>
+              <a href="age.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">⏱️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Age Calculator</span>
+                  <span class="nav-dropdown-desc">Years, months, days, upcoming milestones</span>
+                </div>
+              </a>
+              <a href="tip.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">🍽️</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Tip & Bill Splitter</span>
+                  <span class="nav-dropdown-desc">Restaurant bills, gratuity, per-person split</span>
+                </div>
+              </a>
+              <a href="salary.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💼</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Salary Converter</span>
+                  <span class="nav-dropdown-desc">Hourly, daily, weekly, monthly, annual wage</span>
+                </div>
+              </a>
+              <a href="data-storage-converter.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon">💾</div>
+                <div class="nav-dropdown-content">
+                  <span class="nav-dropdown-title">Data Storage & Download</span>
+                  <span class="nav-dropdown-desc">MB, GB, TB bandwidth & transfer speed</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Blog & Guides -->
+          <a href="blog.html" class="nav-link" data-nav-key="blog">Blog</a>
+
+          <!-- 6. Dedicated About Us -->
+          <a href="about.html" class="nav-link" data-nav-key="about">About Us</a>
+
+          <!-- 7. Dedicated Contact Us -->
+          <a href="contact.html" class="nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+
+        <!-- Clean, Minimal Header Actions -->
+        <div class="header-actions">
+          <!-- Minimal Spotlight Search Trigger Button -->
+          <button type="button" class="btn-icon js-open-search" title="Search Calculators (Ctrl+K)" aria-label="Search calculators">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <!-- Modern Country & Currency Pill Button (160+ World Currencies) -->
+          <div class="currency-selector-wrapper" id="currencySelectorWrapper">
+            <button type="button" class="currency-pill-btn" id="btnOpenCurrencyModal" aria-label="Select Country and Currency" title="Choose from 160+ World Currencies">
+              <span class="currency-pill-flag" id="headerCurrencyFlag">🇮🇳</span>
+              <span class="currency-pill-text" id="headerCurrencyText">₹ INR</span>
+              <span class="currency-pill-badge">160+</span>
+              <svg class="currency-pill-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <select id="currencySelector" class="currency-fallback-select" title="Choose Country Currency">
+              <option value="INR" selected>🇮🇳 INR (₹) - India</option>
+              <option value="USD">🇺🇸 USD ($) - United States</option>
+              <option value="EUR">🇪🇺 EUR (€) - Eurozone</option>
+              <option value="GBP">🇬🇧 GBP (£) - United Kingdom</option>
+              <option value="AED">🇦🇪 AED (د.إ) - UAE</option>
+              <option value="SAR">🇸🇦 SAR (﷼) - Saudi Arabia</option>
+              <option value="CAD">🇨🇦 CAD (C$) - Canada</option>
+              <option value="AUD">🇦🇺 AUD (A$) - Australia</option>
+              <option value="JPY">🇯🇵 JPY (¥) - Japan</option>
+              <option value="SGD">🇸🇬 SGD (S$) - Singapore</option>
+              <option value="CHF">🇨🇭 CHF (CHF) - Switzerland</option>
+              <option value="CNY">🇨🇳 CNY (¥) - China</option>
+            </select>
+          </div>
+
+          <!-- Calculation History Drawer Trigger -->
+          <button type="button" class="btn-icon" id="btnOpenHistory" title="Calculation History" aria-label="Calculation History">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span class="badge-count" id="historyBadge" style="display:none;">0</span>
+          </button>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-controls="mobileNavDrawer" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="history-drawer-backdrop" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="history-drawer">
+      <div class="history-drawer-header">
+        <a href="index.html" class="brand-logo" title="Calculate Fast">
+          <img src="assets/logo.svg" alt="Calculate Fast" height="32" class="brand-logo-img">
+        </a>
+        <button type="button" class="btn-icon" id="btnCloseMobileNav" aria-label="Close navigation menu">✕</button>
+      </div>
+      <div class="history-drawer-body">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin-bottom:0.4rem;">Navigation</div>
+        <a href="index.html" class="mega-menu-item-link" style="font-weight:600;">🏠 Home</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🧮 All Calculators</a>
+        <a href="categories.html" class="mega-menu-item-link" style="font-weight:600;">🗂️ Categories</a>
+        <a href="blog.html" class="mega-menu-item-link" style="font-weight:600;">📰 Blog &amp; Guides</a>
+        <a href="about.html" class="mega-menu-item-link" style="font-weight:600;">ℹ️ About Us</a>
+        <a href="contact.html" class="mega-menu-item-link" style="font-weight:600;">✉️ Contact Us</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Calculator Categories</div>
+        <a href="category-financial.html" class="mega-menu-item-link">💰 Financial Calculators</a>
+        <a href="category-math.html" class="mega-menu-item-link">📐 Math Calculators</a>
+        <a href="category-health.html" class="mega-menu-item-link">🏃 Health Calculators</a>
+        <a href="category-tools.html" class="mega-menu-item-link">⏱️ Date &amp; Time Calculators</a>
+        <a href="category-converters.html" class="mega-menu-item-link">🔄 Converters</a>
+        <a href="category-tools.html" class="mega-menu-item-link">🛠️ Other Tools &amp; Utilities</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Popular Calculators</div>
+        <a href="sip.html" class="mega-menu-item-link">SIP Calculator India</a>
+        <a href="income-tax.html" class="mega-menu-item-link">Income Tax (New vs Old)</a>
+        <a href="pension.html" class="mega-menu-item-link">Pension Calculator (EPF/EPS/NPS)</a>
+        <a href="mortgage.html" class="mega-menu-item-link">Home Loan / Mortgage EMI</a>
+        <a href="loan.html" class="mega-menu-item-link">Personal &amp; Car Loan EMI</a>
+        <a href="compound-interest.html" class="mega-menu-item-link">Compound Interest</a>
+        <a href="lease.html" class="mega-menu-item-link">Car Lease vs Buy</a>
+        <a href="salary.html" class="mega-menu-item-link">Salary Converter</a>
+        <a href="currency.html" class="mega-menu-item-link">Global Currency Converter</a>
+        <a href="standard.html" class="mega-menu-item-link">Standard Tape Calculator</a>
+        <a href="scientific.html" class="mega-menu-item-link">Scientific Calculator</a>
+        <a href="index.html#/calculator/bmi" class="mega-menu-item-link">BMI Body Composition</a>
+
+        <div style="font-size:0.75rem; font-weight:700; color:var(--slate-400); text-transform:uppercase; margin:1.25rem 0 0.4rem;">Legal &amp; Support</div>
+        <a href="disclaimer.html" class="mega-menu-item-link">⚖️ Legal Disclaimer</a>
+        <a href="privacy.html" class="mega-menu-item-link">🔒 Privacy Policy</a>
+        <a href="terms.html" class="mega-menu-item-link">📄 Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Spotlight Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Spotlight Calculator Search">
+      <div class="search-modal-input-wrap">
+        <svg class="search-modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchModalInput" class="search-modal-input" placeholder="Type a calculator name or category..." autocomplete="off">
+        <button type="button" class="search-modal-esc" id="btnSearchEsc">ESC</button>
+      </div>
+      <div class="search-modal-filters">
+        <button class="search-filter-pill active" data-cat="all">All</button>
+        <button class="search-filter-pill" data-cat="financial">Financial</button>
+        <button class="search-filter-pill" data-cat="math">Math</button>
+        <button class="search-filter-pill" data-cat="health">Health</button>
+        <button class="search-filter-pill" data-cat="converters">Converters</button>
+        <button class="search-filter-pill" data-cat="tools">Tools</button>
+      </div>
+      <div class="search-modal-results" id="searchModalResults"></div>
+      <div class="search-modal-footer">
+        <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+        <span>26 calculators indexed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- World Currency Modal (160+ Currencies) -->
+  <div class="currency-modal-backdrop" id="currencyModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="currencyModalTitle">
+    <div class="currency-modal">
+      <div class="currency-modal-header">
+        <div class="currency-modal-title-group">
+          <div class="currency-modal-icon-badge">🌍</div>
+          <div>
+            <h2 class="currency-modal-title" id="currencyModalTitle">Select Country &amp; Currency</h2>
+            <p class="currency-modal-subtitle">Choose from 145+ world currencies to customize calculations</p>
+          </div>
+        </div>
+        <button type="button" class="btn-icon" id="btnCloseCurrencyModal" aria-label="Close currency modal">✕</button>
+      </div>
+      <div class="currency-modal-search-wrap">
+        <div class="currency-search-bar">
+          <svg class="currency-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="currencySearchInput" class="currency-search-input" placeholder="Search 145+ currencies (e.g. India, USD, Euro, Yen, Dirham...)" autocomplete="off">
+        </div>
+        <div class="currency-featured-strip" id="currencyFeaturedStrip">
+          <span class="currency-featured-label">⭐ Quick Pick:</span>
+          <button type="button" class="currency-featured-chip" data-code="INR">🇮🇳 INR (₹)</button>
+          <button type="button" class="currency-featured-chip" data-code="USD">🇺🇸 USD ($)</button>
+          <button type="button" class="currency-featured-chip" data-code="EUR">🇪🇺 EUR (€)</button>
+          <button type="button" class="currency-featured-chip" data-code="GBP">🇬🇧 GBP (£)</button>
+          <button type="button" class="currency-featured-chip" data-code="AED">🇦🇪 AED (د.إ)</button>
+          <button type="button" class="currency-featured-chip" data-code="SAR">🇸🇦 SAR (﷼)</button>
+          <button type="button" class="currency-featured-chip" data-code="CAD">🇨🇦 CAD (C$)</button>
+          <button type="button" class="currency-featured-chip" data-code="AUD">🇦🇺 AUD (A$)</button>
+        </div>
+      </div>
+      <div class="currency-modal-body">
+        <div class="currency-grid" id="currencyModalGrid"></div>
+      </div>
+      <div class="currency-modal-footer">
+        <div id="currencyModalCount">145+ Currencies Available</div>
+        <div>Calculations update instantly upon selection.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- History Drawer -->
+  <div class="history-drawer-backdrop" id="historyDrawerBackdrop">
+    <div class="history-drawer" role="dialog" aria-modal="true" aria-label="Calculation History">
+      <div class="history-drawer-header">
+        <span class="history-drawer-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Calculation History
+        </span>
+        <button type="button" class="btn-icon" id="btnCloseHistory" aria-label="Close history">✕</button>
+      </div>
+      <div class="history-drawer-body" id="historyDrawerList"></div>
+      <div class="history-drawer-footer">
+        <button type="button" class="btn-clear-history" id="btnClearHistory">Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Calculator Page Container -->
+  <main class="page-main">
+    <div class="container">
+
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb Navigation">
+        <a href="index.html" class="breadcrumb-link">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="category-math.html" class="breadcrumb-link">Math &amp; Percentage</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Fractions Calculator</span>
+      </nav>
+
+      <!-- Calculator Page Header -->
+      <div class="calc-page-header">
+        <span class="calc-page-badge">Math Calculator</span>
+        <h1 class="calc-page-title">Fractions Calculator</h1>
+        <p class="calc-page-desc">
+          10-in-1 fraction solver: add, subtract, multiply, divide, simplify, compare fractions, and convert between decimals, improper fractions, and mixed numbers with exact GCD steps.
+        </p>
+      </div>
+
+      <!-- Mount Target for Verified Calculator UI -->
+      <div id="calculatorContainer" class="calculator-mount-area">
+        <noscript>
+          <div style="padding: 2rem; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; color: #92400e; text-align: center;">
+            <h2 style="margin-bottom: 0.5rem;">JavaScript Required</h2>
+            <p>Please enable JavaScript in your browser to use the interactive Fractions Calculator.</p>
+          </div>
+        </noscript>
+      </div>
+
+      <!-- In-Content AdSense Slot -->
+      <div class="ad-banner-wrapper in-content" data-ad-slot="calculator-in-article" style="margin: 2.5rem 0;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-slot-box ad-in-article">
+          <ins class="adsbygoogle"
+               style="display:block"
+               data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+               data-ad-slot="5005005005"
+               data-ad-format="auto"
+               data-full-width-responsive="true"></ins>
+          <div class="ad-placeholder-preview">
+            <svg class="ad-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <span>Google AdSense In-Article Responsive Banner <span class="ad-placeholder-badge">Auto / Fluid</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Value Educational & Fraction Rules Guide -->
+      <section class="calc-educational-content" style="background:#ffffff; border:1px solid var(--slate-200); border-radius:16px; padding:2.5rem; margin-top:2rem; box-shadow:0 4px 14px rgba(0,0,0,0.04);">
+        <h2 style="font-size:1.6rem; color:var(--slate-900); margin-bottom:1rem; font-weight:800;">
+          How to Use the 10-in-1 Fractions Calculator
+        </h2>
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+          Choose any of the ten fraction modes above, enter whole-integer numerators and denominators (or a decimal/mixed number for conversions), and view the simplified result, intermediate steps, formula, and decimal equivalent instantly. All fraction arithmetic uses exact integer Greatest Common Divisor (GCD) reduction to avoid floating-point rounding drift.
+        </p>
+
+        <h3 style="font-size:1.15rem; color:var(--slate-900); margin-bottom:0.75rem; font-weight:700;">All 10 Supported Fraction Modes</h3>
+        <ul style="color:var(--slate-600); line-height:1.85; margin-left:1.5rem; margin-bottom:2rem;">
+          <li><strong>Addition (<code>a/b + c/d</code>):</strong> Cross-multiplies to common denominator: <code>(ad + bc) / bd</code>, then divides by <code>GCD</code>.</li>
+          <li><strong>Subtraction (<code>a/b &minus; c/d</code>):</strong> Computes <code>(ad &minus; bc) / bd</code> and simplifies to lowest terms.</li>
+          <li><strong>Multiplication (<code>a/b &times; c/d</code>):</strong> Multiplies numerators and denominators <code>(ac) / (bd)</code> and reduces.</li>
+          <li><strong>Division (<code>a/b &divide; c/d</code>):</strong> Multiplies by the reciprocal <code>(ad) / (bc)</code> (requires <code>c &ne; 0</code>).</li>
+          <li><strong>Simplify Fraction:</strong> Divides numerator and denominator by <code>GCD(|a|, |b|)</code>.</li>
+          <li><strong>Fraction &rarr; Decimal:</strong> Evaluates <code>a &divide; b</code> as a decimal number.</li>
+          <li><strong>Decimal &rarr; Fraction:</strong> Converts an exact decimal into a power-of-10 fraction and reduces by <code>GCD</code>.</li>
+          <li><strong>Improper &rarr; Mixed Number:</strong> Splits <code>a/b</code> into whole quotient <code>q</code> and remainder <code>r/b</code>.</li>
+          <li><strong>Mixed Number &rarr; Improper:</strong> Converts <code>w n/d</code> into <code>&plusmn;(|w|&middot;d + n)/d</code> and reduces.</li>
+          <li><strong>Compare Fractions:</strong> Compares <code>a/b</code> and <code>c/d</code> via exact cross-products <code>ad</code> vs <code>bc</code>.</li>
+        </ul>
+
+        <p style="color:var(--slate-600); line-height:1.75; margin-bottom:1.5rem;">
+          Explore related Math tools: <a href="standard.html" style="color:var(--blue-600); font-weight:600;">Standard Paper Tape</a>, <a href="scientific.html" style="color:var(--blue-600); font-weight:600;">Scientific Calculator</a>, <a href="percentage.html" style="color:var(--blue-600); font-weight:600;">Percentage Calculator</a>, and <a href="compound-interest.html" style="color:var(--blue-600); font-weight:600;">Compound Interest</a>.
+        </p>
+
+        <h2 style="font-size:1.4rem; color:var(--slate-900); margin-top:2rem; margin-bottom:1rem; font-weight:800;">
+          Frequently Asked Questions (FAQ)
+        </h2>
+        <div class="faq-container" style="margin-top:1.25rem;">
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">Does this calculator reduce fractions automatically?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">Yes! Every result is reduced to lowest terms using exact Greatest Common Divisor (GCD) integer arithmetic, along with mixed-number and decimal equivalents.</p>
+          </div>
+          <div style="border-bottom:1px solid var(--slate-100); padding:1rem 0;">
+            <h3 style="font-size:1.05rem; font-weight:700; color:var(--slate-900); margin-bottom:0.4rem;">How are negative fractions and zero denominators handled?</h3>
+            <p style="color:var(--slate-600); line-height:1.7;">Zero denominators and division by zero fractions are rejected with clear validation messages, while negative fractions keep the sign normalized in the numerator.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" title="Calculate Fast">
+            <img src="assets/logo.svg" alt="Calculate Fast" height="34" class="brand-logo-img">
+          </a>
+          <p class="footer-desc">
+            Calculate Fast is a modern calculation platform built for speed, accuracy, and simplicity. From everyday mathematics to financial and health calculations, get instant results through a clean, user-friendly experience. Enjoy privacy-focused, browser-based calculations without unnecessary clutter or complexity.
+          </p>
+          <div style="margin-top:1rem; font-size:0.8rem; color:var(--slate-500);">
+            <span>Certified Mathematical Precision &bull; 100% Client-Side Privacy</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Financial Calculators</div>
+          <ul class="footer-links">
+            <li><a href="sip.html" class="footer-link">SIP Calculator India</a></li>
+            <li><a href="income-tax.html" class="footer-link">Income Tax (New vs Old)</a></li>
+            <li><a href="pension.html" class="footer-link">Pension & Retirement (EPF/NPS)</a></li>
+            <li><a href="mortgage.html" class="footer-link">Home Loan / Mortgage EMI</a></li>
+            <li><a href="loan.html" class="footer-link">Personal & Car Loan EMI</a></li>
+            <li><a href="compound-interest.html" class="footer-link">Compound Interest</a></li>
+            <li><a href="currency.html" class="footer-link">Currency Converter (160+)</a></li>
+            <li><a href="lease.html" class="footer-link">Car Lease vs Buy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Math & Educational</div>
+          <ul class="footer-links">
+            <li><a href="standard.html" class="footer-link">Standard Paper Tape</a></li>
+            <li><a href="scientific.html" class="footer-link">Scientific Calculator</a></li>
+            <li><a href="percentage.html" class="footer-link">Percentage Calculator</a></li>
+            <li><a href="fractions.html" class="footer-link">Fraction Reducer</a></li>
+            <li><a href="discount.html" class="footer-link">Discount & Sale Calculator</a></li>
+            <li><a href="category-math.html" class="footer-link">All Math Calculators &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Converters & Other Tools</div>
+          <ul class="footer-links">
+            <li><a href="category-converters.html" class="footer-link">All Unit Converters</a></li>
+            <li><a href="word-counter.html" class="footer-link">Word & Character Counter</a></li>
+            <li><a href="age.html" class="footer-link">Age & Milestone Calculator</a></li>
+            <li><a href="index.html#/calculator/bmi" class="footer-link">BMI Body Composition</a></li>
+            <li><a href="calorie.html" class="footer-link">Calorie & Macro TDEE</a></li>
+            <li><a href="tip.html" class="footer-link">Tip & Bill Splitter</a></li>
+            <li><a href="salary.html" class="footer-link">Salary Wage Converter</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Calculate Fast. All rights reserved. Precision-engineered calculation suite.
+        </div>
+        <div class="footer-legal-links">
+          <a href="categories.html" class="footer-link">All Categories</a>
+          <a href="blog.html" class="footer-link">Blog</a>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="index.html#homeFAQ" class="footer-link">FAQ</a>
+          <a href="contact.html" class="footer-link">Contact Us</a>
+          <a href="disclaimer.html" class="footer-link">Disclaimer</a>
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sourced Dependencies (Unmodified Shared Layers) -->
+  <script src="js/data.js?v=27.0"></script>
+  <script src="js/engine.js?v=27.0"></script>
+  <script src="js/history.js?v=27.0"></script>
+  <script src="js/ui.js?v=27.0"></script>
+  <script src="js/search.js?v=27.0"></script>
+  <script src="js/megamenu.js?v=27.0"></script>
+  <script src="js/cookie-consent.js?v=27.0"></script>
+
+  <!-- Standalone 10-Mode Fractions Controller -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.SearchModal) SearchModal.init();
+      if (window.Navigation) {
+        Navigation.initScrollListener();
+        Navigation.initMegaMenu();
+        Navigation.initMobileDrawer();
+        Navigation.initCurrencyPreference();
+      }
+      if (window.HistoryManager) HistoryManager.init();
+
+      const container = document.getElementById('calculatorContainer');
+      if (!container) return;
+
+      const MODES = [
+        { id: 'add', pill: 'Addition (+)', op: '+', formula: 'a/b + c/d = (ad + bc) / bd', def: { n1: '1', d1: '2', n2: '1', d2: '3' } },
+        { id: 'sub', pill: 'Subtraction (−)', op: '−', formula: 'a/b − c/d = (ad − bc) / bd', def: { n1: '3', d1: '4', n2: '1', d2: '4' } },
+        { id: 'mul', pill: 'Multiplication (×)', op: '×', formula: 'a/b × c/d = (ac) / (bd)', def: { n1: '2', d1: '3', n2: '3', d2: '4' } },
+        { id: 'div', pill: 'Division (÷)', op: '÷', formula: 'a/b ÷ c/d = (ad) / (bc)', def: { n1: '2', d1: '3', n2: '4', d2: '5' } },
+        { id: 'simplify', pill: 'Simplify Fraction', formula: '(a ÷ GCD) / (b ÷ GCD)', def: { sn: '12', sd: '18' } },
+        { id: 'frac-to-dec', pill: 'Fraction → Decimal', formula: 'Decimal = a ÷ b', def: { sn: '1', sd: '4' } },
+        { id: 'dec-to-frac', pill: 'Decimal → Fraction', formula: 'Decimal = (int / 10^k) reduced by GCD', def: { dec: '0.75' } },
+        { id: 'improper-to-mixed', pill: 'Improper → Mixed', formula: 'a/b = q r/b where q = trunc(a/b)', def: { sn: '7', sd: '3' } },
+        { id: 'mixed-to-improper', pill: 'Mixed → Improper', formula: 'w n/d = ±(|w|·d + n) / d', def: { mw: '2', mn: '1', md: '3' } },
+        { id: 'compare', pill: 'Compare Fractions', op: 'vs', formula: 'Compare cross-products ad and bc', def: { n1: '2', d1: '3', n2: '3', d2: '4' } }
+      ];
+
+      container.innerHTML = `
+        <div class="calculator-view-grid">
+          <div class="calc-inputs-card">
+            <div class="calc-inputs-header">
+              <span class="inputs-header-title">Fraction Operation Mode</span>
+            </div>
+
+            <div class="preset-pills" id="fracModePills" style="margin-bottom:1.5rem; flex-wrap:wrap;">
+              ${MODES.map((m, idx) => `<button type="button" class="preset-pill-btn${idx === 0 ? ' active' : ''}" data-fracmode="${m.id}">${m.pill}</button>`).join('')}
+            </div>
+
+            <div id="fracPanelBinary">
+              <div class="fraction-row" style="flex-wrap:wrap; gap:1rem; justify-content:center;">
+                <div class="fraction-box">
+                  <label class="calc-label" for="fracNum1" style="font-size:0.78rem; margin-bottom:0.25rem;">Numerator 1</label>
+                  <input type="text" inputmode="numeric" id="fracNum1" class="calc-input" value="1" aria-label="Numerator 1" style="text-align:center;">
+                  <div class="fraction-bar"></div>
+                  <input type="text" inputmode="numeric" id="fracDen1" class="calc-input" value="2" aria-label="Denominator 1" style="text-align:center;">
+                  <label class="calc-label" for="fracDen1" style="font-size:0.78rem; margin-top:0.25rem;">Denominator 1</label>
+                </div>
+
+                <div id="fracOpBadge" style="font-size:1.5rem; font-weight:800; color:var(--blue-600); min-width:2.2rem; text-align:center;">+</div>
+
+                <div class="fraction-box">
+                  <label class="calc-label" for="fracNum2" style="font-size:0.78rem; margin-bottom:0.25rem;">Numerator 2</label>
+                  <input type="text" inputmode="numeric" id="fracNum2" class="calc-input" value="1" aria-label="Numerator 2" style="text-align:center;">
+                  <div class="fraction-bar"></div>
+                  <input type="text" inputmode="numeric" id="fracDen2" class="calc-input" value="3" aria-label="Denominator 2" style="text-align:center;">
+                  <label class="calc-label" for="fracDen2" style="font-size:0.78rem; margin-top:0.25rem;">Denominator 2</label>
+                </div>
+              </div>
+            </div>
+
+            <div id="fracPanelSingle" style="display:none;">
+              <div class="fraction-row" style="justify-content:center;">
+                <div class="fraction-box">
+                  <label class="calc-label" for="fracSingleNum" style="font-size:0.78rem; margin-bottom:0.25rem;">Numerator</label>
+                  <input type="text" inputmode="numeric" id="fracSingleNum" class="calc-input" value="12" aria-label="Numerator" style="text-align:center;">
+                  <div class="fraction-bar"></div>
+                  <input type="text" inputmode="numeric" id="fracSingleDen" class="calc-input" value="18" aria-label="Denominator" style="text-align:center;">
+                  <label class="calc-label" for="fracSingleDen" style="font-size:0.78rem; margin-top:0.25rem;">Denominator</label>
+                </div>
+              </div>
+            </div>
+
+            <div id="fracPanelDecimal" style="display:none;">
+              <div class="calc-form-group">
+                <label class="calc-label" for="fracDecInput">Decimal Value</label>
+                <div class="calc-input-wrapper">
+                  <input type="text" inputmode="decimal" id="fracDecInput" class="calc-input" value="0.75" placeholder="e.g. 0.75 or -1.25">
+                </div>
+              </div>
+            </div>
+
+            <div id="fracPanelMixed" style="display:none;">
+              <div class="fraction-row" style="justify-content:center; align-items:center; gap:0.85rem; flex-wrap:wrap;">
+                <div style="width:90px;">
+                  <label class="calc-label" for="fracMixedWhole" style="font-size:0.78rem; margin-bottom:0.25rem;">Whole</label>
+                  <input type="text" inputmode="numeric" id="fracMixedWhole" class="calc-input" value="2" aria-label="Whole number" style="text-align:center;">
+                </div>
+                <div class="fraction-box">
+                  <label class="calc-label" for="fracMixedNum" style="font-size:0.78rem; margin-bottom:0.25rem;">Numerator</label>
+                  <input type="text" inputmode="numeric" id="fracMixedNum" class="calc-input" value="1" aria-label="Mixed numerator" style="text-align:center;">
+                  <div class="fraction-bar"></div>
+                  <input type="text" inputmode="numeric" id="fracMixedDen" class="calc-input" value="3" aria-label="Mixed denominator" style="text-align:center;">
+                  <label class="calc-label" for="fracMixedDen" style="font-size:0.78rem; margin-top:0.25rem;">Denominator</label>
+                </div>
+              </div>
+            </div>
+
+            <div id="fracValidationMsg" role="alert" style="display:none; margin-top:1rem; padding:0.75rem 1rem; border-radius:10px; background:#fef2f2; border:1px solid #fecaca; color:#b91c1c; font-size:0.88rem; font-weight:600;"></div>
+          </div>
+
+          <div class="calc-results-card">
+            <div class="results-card-header">
+              <span style="font-size:0.95rem; font-weight:700; color:var(--slate-900);">Exact Fraction Result</span>
+              <span class="results-badge-live"><span class="live-pulse"></span>Live Recalculation</span>
+            </div>
+
+            <div class="primary-result-box">
+              <div class="primary-result-label" id="resFracLabel">1/2 + 1/3</div>
+              <div class="primary-result-value" id="resFracValue">5/6</div>
+              <div class="primary-result-sub" id="resFracSub">Simplified proper fraction</div>
+            </div>
+
+            <div style="margin:1rem 0; padding:0.85rem 1rem; border-radius:12px; background:var(--slate-50); border:1px solid var(--slate-200);">
+              <div style="font-size:0.75rem; font-weight:700; color:var(--slate-500); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:0.25rem;">Formula &amp; Steps</div>
+              <div id="resFracFormula" style="font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.85rem; color:var(--slate-800); margin-bottom:0.35rem; word-break:break-word;">a/b + c/d = (ad + bc) / bd</div>
+              <div id="resFracSteps" style="font-size:0.84rem; color:var(--slate-600); line-height:1.5; word-break:break-word;">(1×3 + 1×2) / (2×3) = 5/6</div>
+            </div>
+
+            <div class="secondary-metrics-grid">
+              <div class="metric-stat-box">
+                <div class="metric-stat-label" id="resFracSec1Label">Mixed / Whole</div>
+                <div class="metric-stat-val" id="resFracSec1">5/6</div>
+              </div>
+              <div class="metric-stat-box">
+                <div class="metric-stat-label" id="resFracSec2Label">Decimal Value</div>
+                <div class="metric-stat-val" id="resFracSec2">0.833333</div>
+              </div>
+            </div>
+
+            <div class="results-actions-row">
+              <button type="button" class="btn-result-action primary" id="btnCopyFrac">Copy Result</button>
+              <button type="button" class="btn-result-action" id="btnSaveFrac">Save to History</button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const bigAbs = (n) => (n < 0n ? -n : n);
+      const bigGcd = (a, b) => {
+        let x = bigAbs(a);
+        let y = bigAbs(b);
+        while (y !== 0n) {
+          const t = y;
+          y = x % y;
+          x = t;
+        }
+        return x === 0n ? 1n : x;
+      };
+      const normalizeFrac = (num, den) => {
+        if (den < 0n) {
+          num = -num;
+          den = -den;
+        }
+        if (num === 0n) return { num: 0n, den: 1n, gcd: bigAbs(den) };
+        const g = bigGcd(num, den);
+        return { num: num / g, den: den / g, gcd: g };
+      };
+      const formatFracStr = (num, den) => (den === 1n ? `${num}` : `${num}/${den}`);
+      const formatMixedStr = (num, den) => {
+        if (num === 0n) return '0';
+        const q = num / den;
+        const r = bigAbs(num % den);
+        if (r === 0n) return `${q}`;
+        if (q === 0n) return `${num}/${den}`;
+        return `${q} ${r}/${den}`;
+      };
+      const formatDec = (num, den) => {
+        const val = Number(num) / Number(den);
+        if (!Number.isFinite(val)) return 'Precision limit';
+        const rounded = Number(val.toFixed(6));
+        return String(rounded);
+      };
+      const parseStrictInt = (raw) => {
+        const s = raw.trim();
+        if (s === '') return { empty: true };
+        if (!/^[+-]?\d+$/.test(s)) return { invalid: true };
+        return { value: BigInt(s) };
+      };
+
+      let activeMode = MODES[0];
+      const panelBinary = document.getElementById('fracPanelBinary');
+      const panelSingle = document.getElementById('fracPanelSingle');
+      const panelDecimal = document.getElementById('fracPanelDecimal');
+      const panelMixed = document.getElementById('fracPanelMixed');
+      const opBadge = document.getElementById('fracOpBadge');
+
+      const n1El = document.getElementById('fracNum1');
+      const d1El = document.getElementById('fracDen1');
+      const n2El = document.getElementById('fracNum2');
+      const d2El = document.getElementById('fracDen2');
+      const snEl = document.getElementById('fracSingleNum');
+      const sdEl = document.getElementById('fracSingleDen');
+      const decEl = document.getElementById('fracDecInput');
+      const mwEl = document.getElementById('fracMixedWhole');
+      const mnEl = document.getElementById('fracMixedNum');
+      const mdEl = document.getElementById('fracMixedDen');
+
+      const valMsg = document.getElementById('fracValidationMsg');
+      const resLabel = document.getElementById('resFracLabel');
+      const resValue = document.getElementById('resFracValue');
+      const resSub = document.getElementById('resFracSub');
+      const resFormula = document.getElementById('resFracFormula');
+      const resSteps = document.getElementById('resFracSteps');
+      const resSec1Label = document.getElementById('resFracSec1Label');
+      const resSec1 = document.getElementById('resFracSec1');
+      const resSec2Label = document.getElementById('resFracSec2Label');
+      const resSec2 = document.getElementById('resFracSec2');
+
+      const showError = (msg) => {
+        valMsg.textContent = msg;
+        valMsg.style.display = 'block';
+        resLabel.textContent = activeMode.pill;
+        resValue.textContent = '—';
+        resSub.textContent = msg;
+        resFormula.textContent = activeMode.formula;
+        resSteps.textContent = 'Fix the highlighted input to compute.';
+        resSec1.textContent = '—';
+        resSec2.textContent = '—';
+      };
+
+      const clearError = () => {
+        valMsg.style.display = 'none';
+        valMsg.textContent = '';
+      };
+
+      const switchPanels = () => {
+        panelBinary.style.display = 'none';
+        panelSingle.style.display = 'none';
+        panelDecimal.style.display = 'none';
+        panelMixed.style.display = 'none';
+
+        if (['add', 'sub', 'mul', 'div', 'compare'].includes(activeMode.id)) {
+          panelBinary.style.display = 'block';
+          opBadge.textContent = activeMode.op;
+        } else if (['simplify', 'frac-to-dec', 'improper-to-mixed'].includes(activeMode.id)) {
+          panelSingle.style.display = 'block';
+        } else if (activeMode.id === 'dec-to-frac') {
+          panelDecimal.style.display = 'block';
+        } else if (activeMode.id === 'mixed-to-improper') {
+          panelMixed.style.display = 'block';
+        }
+      };
+
+      const evaluate = () => {
+        clearError();
+        resSec1Label.textContent = 'Mixed / Whole';
+        resSec2Label.textContent = 'Decimal Value';
+
+        if (['add', 'sub', 'mul', 'div', 'compare'].includes(activeMode.id)) {
+          const pN1 = parseStrictInt(n1El.value);
+          const pD1 = parseStrictInt(d1El.value);
+          const pN2 = parseStrictInt(n2El.value);
+          const pD2 = parseStrictInt(d2El.value);
+          if (pN1.empty || pD1.empty || pN2.empty || pD2.empty) {
+            return showError('Please enter all numerators and denominators.');
+          }
+          if (pN1.invalid || pD1.invalid || pN2.invalid || pD2.invalid) {
+            return showError('Numerators and denominators must be valid whole integers.');
+          }
+          const a = pN1.value, b = pD1.value, c = pN2.value, d = pD2.value;
+          if (b === 0n || d === 0n) {
+            return showError('Denominator cannot be zero.');
+          }
+
+          if (activeMode.id === 'compare') {
+            const norm1 = normalizeFrac(a, b);
+            const norm2 = normalizeFrac(c, d);
+            const left = norm1.num * norm2.den;
+            const right = norm2.num * norm1.den;
+            const f1Str = `${a}/${b}`;
+            const f2Str = `${c}/${d}`;
+            let cmpText = `${f1Str} is equal to ${f2Str}`;
+            let symbol = '=';
+            if (left < right) {
+              cmpText = `${f1Str} is less than ${f2Str}`;
+              symbol = '<';
+            } else if (left > right) {
+              cmpText = `${f1Str} is greater than ${f2Str}`;
+              symbol = '>';
+            }
+            resLabel.textContent = `Compare ${f1Str} and ${f2Str}`;
+            resValue.textContent = `${f1Str} ${symbol} ${f2Str}`;
+            resSub.textContent = cmpText;
+            resFormula.textContent = activeMode.formula;
+            resSteps.textContent = `${norm1.num}×${norm2.den} = ${left} ${symbol} ${norm2.num}×${norm1.den} = ${right}`;
+            resSec1Label.textContent = `${f1Str} Decimal`;
+            resSec1.textContent = formatDec(norm1.num, norm1.den);
+            resSec2Label.textContent = `${f2Str} Decimal`;
+            resSec2.textContent = formatDec(norm2.num, norm2.den);
+            return;
+          }
+
+          if (activeMode.id === 'div' && c === 0n) {
+            return showError('Cannot divide by a zero fraction (numerator 2 is 0).');
+          }
+
+          let rawNum = 0n, rawDen = 1n, stepText = '';
+          if (activeMode.id === 'add') {
+            rawNum = a * d + c * b;
+            rawDen = b * d;
+            stepText = `(${a}×${d} + ${c}×${b}) / (${b}×${d}) = ${rawNum}/${rawDen}`;
+          } else if (activeMode.id === 'sub') {
+            rawNum = a * d - c * b;
+            rawDen = b * d;
+            stepText = `(${a}×${d} − ${c}×${b}) / (${b}×${d}) = ${rawNum}/${rawDen}`;
+          } else if (activeMode.id === 'mul') {
+            rawNum = a * c;
+            rawDen = b * d;
+            stepText = `(${a}×${c}) / (${b}×${d}) = ${rawNum}/${rawDen}`;
+          } else if (activeMode.id === 'div') {
+            rawNum = a * d;
+            rawDen = b * c;
+            stepText = `(${a}×${d}) / (${b}×${c}) = ${rawNum}/${rawDen}`;
+          }
+
+          const s = normalizeFrac(rawNum, rawDen);
+          const simpStr = formatFracStr(s.num, s.den);
+          const mixedStr = formatMixedStr(s.num, s.den);
+
+          if (window.MathEngine && bigAbs(a) <= 1000000n && bigAbs(b) <= 1000000n && bigAbs(c) <= 1000000n && bigAbs(d) <= 1000000n) {
+            const opMap = { add: '+', sub: '-', mul: '*', div: '/' };
+            MathEngine.calculateFractions({ num1: Number(a), den1: Number(b), num2: Number(c), den2: Number(d), op: opMap[activeMode.id] });
+          }
+
+          resLabel.textContent = `${a}/${b} ${activeMode.op} ${c}/${d}`;
+          resValue.textContent = simpStr;
+          resSub.textContent = s.den === 1n ? `Exact whole number: ${simpStr}` : `Mixed form: ${mixedStr}`;
+          resFormula.textContent = activeMode.formula;
+          resSteps.textContent = s.gcd > 1n ? `${stepText} → ÷ GCD(${s.gcd}) = ${simpStr}` : `${stepText} (already in lowest terms)`;
+          resSec1.textContent = mixedStr;
+          resSec2.textContent = formatDec(s.num, s.den);
+          return;
+        }
+
+        if (['simplify', 'frac-to-dec', 'improper-to-mixed'].includes(activeMode.id)) {
+          const pN = parseStrictInt(snEl.value);
+          const pD = parseStrictInt(sdEl.value);
+          if (pN.empty || pD.empty) return showError('Please enter both numerator and denominator.');
+          if (pN.invalid || pD.invalid) return showError('Numerator and denominator must be valid whole integers.');
+          const a = pN.value, b = pD.value;
+          if (b === 0n) return showError('Denominator cannot be zero.');
+
+          const s = normalizeFrac(a, b);
+          const simpStr = formatFracStr(s.num, s.den);
+          const mixedStr = formatMixedStr(s.num, s.den);
+          const decStr = formatDec(s.num, s.den);
+
+          if (activeMode.id === 'simplify') {
+            resLabel.textContent = `Simplify ${a}/${b}`;
+            resValue.textContent = simpStr;
+            resSub.textContent = s.gcd > 1n ? `Reduced by GCD = ${s.gcd}` : 'Fraction is already in lowest terms';
+            resFormula.textContent = activeMode.formula;
+            resSteps.textContent = `GCD(|${a}|, |${b}|) = ${s.gcd} → ${simpStr}`;
+            resSec1.textContent = mixedStr;
+            resSec2.textContent = decStr;
+          } else if (activeMode.id === 'frac-to-dec') {
+            resLabel.textContent = `${a}/${b} as Decimal`;
+            resValue.textContent = decStr;
+            resSub.textContent = `Simplified fraction: ${simpStr}`;
+            resFormula.textContent = activeMode.formula;
+            resSteps.textContent = `${a} ÷ ${b} = ${decStr}`;
+            resSec1Label.textContent = 'Simplified';
+            resSec1.textContent = simpStr;
+            resSec2Label.textContent = 'Mixed Form';
+            resSec2.textContent = mixedStr;
+          } else {
+            resLabel.textContent = `${a}/${b} as Mixed Number`;
+            resValue.textContent = mixedStr;
+            resSub.textContent = `Simplified improper fraction: ${simpStr}`;
+            resFormula.textContent = activeMode.formula;
+            const q = s.num / s.den;
+            const r = bigAbs(s.num % s.den);
+            resSteps.textContent = `${s.num} ÷ ${s.den} = ${q} remainder ${r} → ${mixedStr}`;
+            resSec1Label.textContent = 'Improper Form';
+            resSec1.textContent = simpStr;
+            resSec2.textContent = decStr;
+          }
+          return;
+        }
+
+        if (activeMode.id === 'dec-to-frac') {
+          const raw = decEl.value.trim();
+          if (raw === '') return showError('Please enter a decimal number.');
+          if (!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(raw)) {
+            return showError('Please enter a valid finite decimal (e.g. 0.75 or -1.25).');
+          }
+          const neg = raw.startsWith('-');
+          const clean = raw.replace(/^[+-]/, '');
+          const parts = clean.split('.');
+          const intPart = parts[0] || '0';
+          const fracPart = parts[1] || '';
+          const scale = 10n ** BigInt(fracPart.length);
+          let rawNum = BigInt(intPart + fracPart);
+          if (neg) rawNum = -rawNum;
+
+          const s = normalizeFrac(rawNum, scale);
+          const simpStr = formatFracStr(s.num, s.den);
+          const mixedStr = formatMixedStr(s.num, s.den);
+
+          resLabel.textContent = `${raw} as Fraction`;
+          resValue.textContent = simpStr;
+          resSub.textContent = `Mixed form: ${mixedStr}`;
+          resFormula.textContent = activeMode.formula;
+          resSteps.textContent = `${rawNum}/${scale} ÷ GCD(${s.gcd}) = ${simpStr}`;
+          resSec1.textContent = mixedStr;
+          resSec2.textContent = raw;
+          return;
+        }
+
+        if (activeMode.id === 'mixed-to-improper') {
+          const pW = parseStrictInt(mwEl.value);
+          const pN = parseStrictInt(mnEl.value);
+          const pD = parseStrictInt(mdEl.value);
+          if (pW.empty || pN.empty || pD.empty) return showError('Please enter whole, numerator, and denominator.');
+          if (pW.invalid || pN.invalid || pD.invalid) return showError('All mixed-number parts must be whole integers.');
+          const w = pW.value, n = pN.value, d = pD.value;
+          if (d === 0n) return showError('Denominator cannot be zero.');
+          if (w !== 0n && n < 0n) return showError('Keep the negative sign on the whole number part.');
+
+          const sign = w < 0n ? -1n : 1n;
+          const rawNum = w === 0n ? n : sign * (bigAbs(w) * bigAbs(d) + n);
+          const rawDen = d < 0n ? -d : d;
+          const s = normalizeFrac(rawNum, rawDen);
+          const simpStr = formatFracStr(s.num, s.den);
+
+          resLabel.textContent = `${w} ${n}/${d} as Improper Fraction`;
+          resValue.textContent = simpStr;
+          resSub.textContent = `Decimal equivalent: ${formatDec(s.num, s.den)}`;
+          resFormula.textContent = activeMode.formula;
+          resSteps.textContent = `${w < 0n ? '−' : ''}(|${w}|×${rawDen} + ${n})/${rawDen} = ${rawNum}/${rawDen} → ${simpStr}`;
+          resSec1Label.textContent = 'Unreduced';
+          resSec1.textContent = `${rawNum}/${rawDen}`;
+          resSec2.textContent = formatDec(s.num, s.den);
+        }
+      };
+
+      document.querySelectorAll('[data-fracmode]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-fracmode]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const id = btn.getAttribute('data-fracmode');
+          activeMode = MODES.find(m => m.id === id) || MODES[0];
+
+          if (activeMode.def.n1 !== undefined) {
+            n1El.value = activeMode.def.n1;
+            d1El.value = activeMode.def.d1;
+            n2El.value = activeMode.def.n2;
+            d2El.value = activeMode.def.d2;
+          } else if (activeMode.def.sn !== undefined) {
+            snEl.value = activeMode.def.sn;
+            sdEl.value = activeMode.def.sd;
+          } else if (activeMode.def.dec !== undefined) {
+            decEl.value = activeMode.def.dec;
+          } else if (activeMode.def.mw !== undefined) {
+            mwEl.value = activeMode.def.mw;
+            mnEl.value = activeMode.def.mn;
+            mdEl.value = activeMode.def.md;
+          }
+
+          switchPanels();
+          evaluate();
+        });
+      });
+
+      [n1El, d1El, n2El, d2El, snEl, sdEl, decEl, mwEl, mnEl, mdEl].forEach(el => {
+        el.addEventListener('input', evaluate);
+      });
+
+      document.getElementById('btnCopyFrac').addEventListener('click', () => {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(`${resLabel.textContent}: ${resValue.textContent}`);
+        }
+        if (window.Toast) Toast.show('Fraction result copied!');
+      });
+
+      document.getElementById('btnSaveFrac').addEventListener('click', () => {
+        if (window.HistoryManager) {
+          HistoryManager.add({
+            calculatorTitle: 'Fractions Calculator',
+            resultText: resValue.textContent,
+            inputsSummary: resLabel.textContent
+          });
+        }
+      });
+
+      if (window.CalculatorUI) {
+        window.CalculatorUI.activeCalcSlug = 'fractions';
+        window.CalculatorUI.updateCurrencyAcrossDom = function() {};
+      }
+
+      switchPanels();
+      evaluate();
+    });
+  </script>
+</body>
+</html>

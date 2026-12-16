@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#047857"/><stop offset="100%" stop-color="#064e3b"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="320" cy="195" r="82" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="18"/>
+  <circle cx="320" cy="195" r="82" fill="none" stroke="#34d399" stroke-width="18" stroke-dasharray="360 515" stroke-linecap="round"/>
+  <text x="320" y="203" text-anchor="middle" fill="#ecfdf5" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800">TDEE</text>
+  <text x="48" y="64" fill="#a7f3d0" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">HEALTH &amp; CALORIES</text>
+</svg>

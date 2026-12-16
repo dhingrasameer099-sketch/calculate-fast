@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Sign In — Calculate Fast CMS</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="cf-auth-body">
+  <main class="cf-auth-shell">
+    <section class="cf-auth-card" aria-labelledby="authTitle">
+      <div class="cf-auth-brand">
+        <div class="cf-brand-mark" aria-hidden="true">CF</div>
+        <div>
+          <h1 id="authTitle">Calculate Fast CMS</h1>
+          <p>Administrator Sign In</p>
+        </div>
+      </div>
+
+      <div id="loginAlert" class="cf-alert cf-alert-error" role="alert" hidden></div>
+
+      <form id="loginForm" class="cf-form" novalidate>
+        <div class="cf-field">
+          <label for="loginUsername">Username or Email</label>
+          <input id="loginUsername" name="username" type="text" autocomplete="username" required placeholder="Enter username">
+        </div>
+        <div class="cf-field">
+          <label for="loginPassword">Password</label>
+          <div class="cf-password-wrap">
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Enter password">
+            <button type="button" id="togglePassBtn" class="cf-btn cf-btn-ghost cf-btn-sm" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <button type="submit" id="loginSubmitBtn" class="cf-btn cf-btn-primary cf-btn-block">Sign In to Dashboard</button>
+      </form>
+
+      <div class="cf-auth-footer">
+        <a href="../index.html">&larr; Back to Calculate Fast</a>
+        <span class="cf-muted">Node.js + SQLite CMS</span>
+      </div>
+    </section>
+  </main>
+  <script src="js/admin.js"></script>
+</body>
+</html>

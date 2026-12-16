@@ -957,8 +957,10 @@ const MathEngine = {
     };
   },
 
-  // 17. Indian Income Tax Engine (New Regime u/s 115BAC vs Old Regime)
+  // 17. Indian Income Tax Engine (New Regime vs Old Regime)
   calculateIncomeTax({
+    financialYear = '2025-26', // '2025-26' (current, FA 2025), '2024-25' (FA No. 2 2024), '2026-27' (Income-tax Act 2025)
+    taxYear,
     grossAnnualIncome,
     grossIncome,
     isSalaried,
@@ -983,66 +985,159 @@ const MathEngine = {
       ? Boolean(isSalaried)
       : (employmentType === undefined || employmentType === 'salaried' || employmentType === true);
 
-    // --- 1. NEW TAX REGIME (Section 115BAC - FY 2024-25 / FY 2025-26) ---
+    const yearKey = String(taxYear || financialYear || '2025-26').trim();
+    const isFY2425 = yearKey === '2024-25';
+    const isTY2627 = yearKey === '2026-27';
+
+    let statutoryTitle = 'Income-tax Act, 1961 (as amended by Finance Act, 2025)';
+    let regimeTitleNew = 'New Tax Regime (Section 115BAC)';
+    let stdDedStatute = 'Section 16(ia)';
+    let rebateStatute = 'Section 87A';
+
+    if (isFY2425) {
+      statutoryTitle = 'Income-tax Act, 1961 (as amended by Finance (No. 2) Act, 2024)';
+      regimeTitleNew = 'New Tax Regime (Section 115BAC)';
+      stdDedStatute = 'Section 16(ia)';
+      rebateStatute = 'Section 87A';
+    } else if (isTY2627) {
+      statutoryTitle = 'Income-tax Act, 2025 (in force 1 April 2026, as amended by Finance Act, 2026)';
+      regimeTitleNew = 'Standard Tax Schedule (Schedule II, Section 13)';
+      stdDedStatute = 'Section 19 (Income-tax Act, 2025)';
+      rebateStatute = 'Chapter III (Income-tax Act, 2025)';
+    }
+
+    // --- 1. NEW TAX REGIME ---
     const stdDedNew = salaried ? 75000 : 0;
     const totalDedNew = stdDedNew + Math.max(0, Number(employerNPS) || 0);
     const taxableIncomeNew = Math.max(0, gross - totalDedNew);
 
     let taxBeforeRebateNew = 0;
     const slabBreakdownNew = [];
-
-    if (taxableIncomeNew > 1500000) {
-      const taxable = taxableIncomeNew - 1500000;
-      const slabTax = taxable * 0.30;
-      taxBeforeRebateNew += slabTax;
-      slabBreakdownNew.unshift({ slab: 'Above ₹15,00,000', rate: '30%', amount: taxable, tax: slabTax });
-    }
-    if (taxableIncomeNew > 1200000) {
-      const taxable = Math.min(taxableIncomeNew - 1200000, 300000);
-      const slabTax = taxable * 0.20;
-      taxBeforeRebateNew += slabTax;
-      slabBreakdownNew.unshift({ slab: '₹12,00,001 - ₹15,00,000', rate: '20%', amount: taxable, tax: slabTax });
-    }
-    if (taxableIncomeNew > 1000000) {
-      const taxable = Math.min(taxableIncomeNew - 1000000, 200000);
-      const slabTax = taxable * 0.15;
-      taxBeforeRebateNew += slabTax;
-      slabBreakdownNew.unshift({ slab: '₹10,00,001 - ₹12,00,000', rate: '15%', amount: taxable, tax: slabTax });
-    }
-    if (taxableIncomeNew > 700000) {
-      const taxable = Math.min(taxableIncomeNew - 700000, 300000);
-      const slabTax = taxable * 0.10;
-      taxBeforeRebateNew += slabTax;
-      slabBreakdownNew.unshift({ slab: '₹7,00,001 - ₹10,00,000', rate: '10%', amount: taxable, tax: slabTax });
-    }
-    if (taxableIncomeNew > 300000) {
-      const taxable = Math.min(taxableIncomeNew - 300000, 400000);
-      const slabTax = taxable * 0.05;
-      taxBeforeRebateNew += slabTax;
-      slabBreakdownNew.unshift({ slab: '₹3,00,001 - ₹7,00,000', rate: '5%', amount: taxable, tax: slabTax });
-    }
-    slabBreakdownNew.unshift({ slab: 'Up to ₹3,00,000', rate: '0%', amount: Math.min(taxableIncomeNew, 300000), tax: 0 });
-
-    // Section 87A Rebate New Regime
     let rebate87ANew = 0;
-    if (taxableIncomeNew <= 700000) {
-      rebate87ANew = taxBeforeRebateNew;
+
+    if (isFY2425) {
+      // FY 2024-25 / AY 2025-26 Slabs (Finance (No. 2) Act, 2024)
+      if (taxableIncomeNew > 1500000) {
+        const taxable = taxableIncomeNew - 1500000;
+        const slabTax = taxable * 0.30;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: 'Above ₹15,00,000', rate: '30%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 1200000) {
+        const taxable = Math.min(taxableIncomeNew - 1200000, 300000);
+        const slabTax = taxable * 0.20;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹12,00,001 - ₹15,00,000', rate: '20%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 1000000) {
+        const taxable = Math.min(taxableIncomeNew - 1000000, 200000);
+        const slabTax = taxable * 0.15;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹10,00,001 - ₹12,00,000', rate: '15%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 700000) {
+        const taxable = Math.min(taxableIncomeNew - 700000, 300000);
+        const slabTax = taxable * 0.10;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹7,00,001 - ₹10,00,000', rate: '10%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 300000) {
+        const taxable = Math.min(taxableIncomeNew - 300000, 400000);
+        const slabTax = taxable * 0.05;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹3,00,001 - ₹7,00,000', rate: '5%', amount: taxable, tax: slabTax });
+      }
+      slabBreakdownNew.unshift({ slab: 'Up to ₹3,00,000', rate: '0%', amount: Math.min(taxableIncomeNew, 300000), tax: 0 });
+
+      // Section 87A Rebate New Regime (FY 2024-25: Limit ₹7 Lakhs, max ₹25,000)
+      if (taxableIncomeNew <= 700000) {
+        rebate87ANew = taxBeforeRebateNew;
+      } else {
+        const excessIncome = taxableIncomeNew - 700000;
+        if (taxBeforeRebateNew > excessIncome) {
+          rebate87ANew = taxBeforeRebateNew - excessIncome;
+        }
+      }
     } else {
-      // Marginal relief under Section 87A for New Regime
-      const excessIncome = taxableIncomeNew - 700000;
-      if (taxBeforeRebateNew > excessIncome) {
-        rebate87ANew = taxBeforeRebateNew - excessIncome;
+      // FY 2025-26 (AY 2026-27) & Tax Year 2026-27 (Finance Act 2025 / Schedule II Income-tax Act 2025)
+      if (taxableIncomeNew > 2400000) {
+        const taxable = taxableIncomeNew - 2400000;
+        const slabTax = taxable * 0.30;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: 'Above ₹24,00,000', rate: '30%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 2000000) {
+        const taxable = Math.min(taxableIncomeNew - 2000000, 400000);
+        const slabTax = taxable * 0.25;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹20,00,001 - ₹24,00,000', rate: '25%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 1600000) {
+        const taxable = Math.min(taxableIncomeNew - 1600000, 400000);
+        const slabTax = taxable * 0.20;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹16,00,001 - ₹20,00,000', rate: '20%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 1200000) {
+        const taxable = Math.min(taxableIncomeNew - 1200000, 400000);
+        const slabTax = taxable * 0.15;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹12,00,001 - ₹16,00,000', rate: '15%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 800000) {
+        const taxable = Math.min(taxableIncomeNew - 800000, 400000);
+        const slabTax = taxable * 0.10;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹8,00,001 - ₹12,00,000', rate: '10%', amount: taxable, tax: slabTax });
+      }
+      if (taxableIncomeNew > 400000) {
+        const taxable = Math.min(taxableIncomeNew - 400000, 400000);
+        const slabTax = taxable * 0.05;
+        taxBeforeRebateNew += slabTax;
+        slabBreakdownNew.unshift({ slab: '₹4,00,001 - ₹8,00,000', rate: '5%', amount: taxable, tax: slabTax });
+      }
+      slabBreakdownNew.unshift({ slab: 'Up to ₹4,00,000', rate: '0%', amount: Math.min(taxableIncomeNew, 400000), tax: 0 });
+
+      // Rebate under Section 87A / Chapter III (Limit ₹12,00,000, max ₹60,000) & Marginal Relief
+      if (taxableIncomeNew <= 1200000) {
+        rebate87ANew = taxBeforeRebateNew;
+      } else {
+        const excessIncome = taxableIncomeNew - 1200000;
+        if (taxBeforeRebateNew > excessIncome) {
+          rebate87ANew = taxBeforeRebateNew - excessIncome;
+        }
       }
     }
     const taxAfterRebateNew = Math.max(0, taxBeforeRebateNew - rebate87ANew);
 
+    // Surcharge & Marginal Relief (New Regime)
     let surchargeRateNew = 0;
-    if (taxableIncomeNew > 20000000) surchargeRateNew = 0.25;
-    else if (taxableIncomeNew > 10000000) surchargeRateNew = 0.15;
-    else if (taxableIncomeNew > 5000000) surchargeRateNew = 0.10;
-    const surchargeNew = taxAfterRebateNew * surchargeRateNew;
+    let thresholdNew = 0;
+    let prevSurchargeRateNew = 0;
+    if (taxableIncomeNew > 20000000) {
+      surchargeRateNew = 0.25; thresholdNew = 20000000; prevSurchargeRateNew = 0.15;
+    } else if (taxableIncomeNew > 10000000) {
+      surchargeRateNew = 0.15; thresholdNew = 10000000; prevSurchargeRateNew = 0.10;
+    } else if (taxableIncomeNew > 5000000) {
+      surchargeRateNew = 0.10; thresholdNew = 5000000; prevSurchargeRateNew = 0.00;
+    }
 
-    const cessNew = (taxAfterRebateNew + surchargeNew) * 0.04;
+    let surchargeNew = taxAfterRebateNew * surchargeRateNew;
+    let marginalReliefSurchargeNew = 0;
+    if (thresholdNew > 0) {
+      const taxAtThreshold = taxAfterRebateNew - ((taxableIncomeNew - thresholdNew) * 0.30);
+      const surchargeAtThreshold = taxAtThreshold * prevSurchargeRateNew;
+      const totalPayableAtThreshold = taxAtThreshold + surchargeAtThreshold;
+      const maxAllowedPayable = totalPayableAtThreshold + (taxableIncomeNew - thresholdNew);
+      const payableWithRawSurcharge = taxAfterRebateNew + surchargeNew;
+      if (payableWithRawSurcharge > maxAllowedPayable) {
+        marginalReliefSurchargeNew = payableWithRawSurcharge - maxAllowedPayable;
+        surchargeNew = Math.max(0, surchargeNew - marginalReliefSurchargeNew);
+      }
+    }
+    surchargeNew = Math.round(surchargeNew);
+
+    const cessNew = Math.round((taxAfterRebateNew + surchargeNew) * 0.04);
     const totalTaxNew = Math.round(taxAfterRebateNew + surchargeNew + cessNew);
     const netTakeHomeNew = Math.max(0, gross - totalTaxNew);
 
@@ -1098,14 +1193,36 @@ const MathEngine = {
     }
     const taxAfterRebateOld = Math.max(0, taxBeforeRebateOld - rebate87AOld);
 
+    // Surcharge & Marginal Relief (Old Regime)
     let surchargeRateOld = 0;
-    if (taxableIncomeOld > 50000000) surchargeRateOld = 0.37;
-    else if (taxableIncomeOld > 20000000) surchargeRateOld = 0.25;
-    else if (taxableIncomeOld > 10000000) surchargeRateOld = 0.15;
-    else if (taxableIncomeOld > 5000000) surchargeRateOld = 0.10;
-    const surchargeOld = taxAfterRebateOld * surchargeRateOld;
+    let thresholdOld = 0;
+    let prevSurchargeRateOld = 0;
+    if (taxableIncomeOld > 50000000) {
+      surchargeRateOld = 0.37; thresholdOld = 50000000; prevSurchargeRateOld = 0.25;
+    } else if (taxableIncomeOld > 20000000) {
+      surchargeRateOld = 0.25; thresholdOld = 20000000; prevSurchargeRateOld = 0.15;
+    } else if (taxableIncomeOld > 10000000) {
+      surchargeRateOld = 0.15; thresholdOld = 10000000; prevSurchargeRateOld = 0.10;
+    } else if (taxableIncomeOld > 5000000) {
+      surchargeRateOld = 0.10; thresholdOld = 5000000; prevSurchargeRateOld = 0.00;
+    }
 
-    const cessOld = (taxAfterRebateOld + surchargeOld) * 0.04;
+    let surchargeOld = taxAfterRebateOld * surchargeRateOld;
+    let marginalReliefSurchargeOld = 0;
+    if (thresholdOld > 0) {
+      const taxAtThreshold = taxAfterRebateOld - ((taxableIncomeOld - thresholdOld) * 0.30);
+      const surchargeAtThreshold = taxAtThreshold * prevSurchargeRateOld;
+      const totalPayableAtThreshold = taxAtThreshold + surchargeAtThreshold;
+      const maxAllowedPayable = totalPayableAtThreshold + (taxableIncomeOld - thresholdOld);
+      const payableWithRawSurcharge = taxAfterRebateOld + surchargeOld;
+      if (payableWithRawSurcharge > maxAllowedPayable) {
+        marginalReliefSurchargeOld = payableWithRawSurcharge - maxAllowedPayable;
+        surchargeOld = Math.max(0, surchargeOld - marginalReliefSurchargeOld);
+      }
+    }
+    surchargeOld = Math.round(surchargeOld);
+
+    const cessOld = Math.round((taxAfterRebateOld + surchargeOld) * 0.04);
     const totalTaxOld = Math.round(taxAfterRebateOld + surchargeOld + cessOld);
     const netTakeHomeOld = Math.max(0, gross - totalTaxOld);
 
@@ -1113,6 +1230,11 @@ const MathEngine = {
     const betterRegime = totalTaxNew <= totalTaxOld ? 'new' : 'old';
 
     return {
+      financialYear: yearKey,
+      statutoryTitle,
+      regimeTitleNew,
+      stdDedStatute,
+      rebateStatute,
       grossAnnualIncome: gross,
       newRegime: {
         standardDeduction: stdDedNew,
@@ -1121,6 +1243,7 @@ const MathEngine = {
         taxBeforeRebate: taxBeforeRebateNew,
         rebate87A: rebate87ANew,
         surcharge: surchargeNew,
+        marginalReliefSurcharge: marginalReliefSurchargeNew,
         cess: cessNew,
         totalTax: totalTaxNew,
         effectiveRate: gross > 0 ? (totalTaxNew / gross) * 100 : 0,
@@ -1141,6 +1264,7 @@ const MathEngine = {
         taxBeforeRebate: taxBeforeRebateOld,
         rebate87A: rebate87AOld,
         surcharge: surchargeOld,
+        marginalReliefSurcharge: marginalReliefSurchargeOld,
         cess: cessOld,
         totalTax: totalTaxOld,
         effectiveRate: gross > 0 ? (totalTaxOld / gross) * 100 : 0,
@@ -1224,13 +1348,18 @@ const MathEngine = {
     }
 
     // EPS calculation
-    const eligibleYears = Math.min(yearsToRetire, 35);
-    const bonusYears = eligibleYears >= 20 ? 2 : 0;
-    const pensionableService = eligibleYears + bonusYears;
+    // Under EPS-95 Para 6(a), membership and contributions cease at age 58
+    const epsContributoryYears = Math.max(0, Math.min(yearsToRetire, 58 - currentAge));
+    const eligibleYears = Math.min(epsContributoryYears, 35);
+    const isSuperannuated = (Number(retirementAge) || 58) >= 58;
+    const bonusYears = (eligibleYears >= 20 && isSuperannuated) ? 2 : 0;
+    // 35 years represents the standard 50% salary replacement benchmark cap (35/70)
+    const pensionableService = Math.min(35, eligibleYears + bonusYears);
     const pensionableSalary = Math.min(Number(monthlyBasicSalary) || 0, epsWageCeiling);
 
     let monthlyEpsPension = 0;
-    if (eligibleYears >= 10) {
+    const isEpsEligible = eligibleYears >= 10 && pensionableSalary > 0;
+    if (isEpsEligible) {
       monthlyEpsPension = Math.round((pensionableSalary * pensionableService) / 70);
       monthlyEpsPension = Math.max(1000, monthlyEpsPension);
     }
@@ -1248,7 +1377,10 @@ const MathEngine = {
     const totalNpsInvested = (Number(existingNpsBalance) || 0) + (mNps * months);
     const npsWealthGained = Math.max(0, npsCorpus - totalNpsInvested);
 
-    const annuityRatio = Math.max(40, Math.min(100, Number(npsAnnuityPercent) || 40)) / 100;
+    const rawAnnuityPct = (npsAnnuityPercent !== undefined && npsAnnuityPercent !== null && !isNaN(Number(npsAnnuityPercent)))
+      ? Number(npsAnnuityPercent)
+      : 40;
+    const annuityRatio = Math.max(0, Math.min(100, rawAnnuityPct)) / 100;
     const npsAnnuityCorpus = npsCorpus * annuityRatio;
     const npsLumpSum = npsCorpus * (1 - annuityRatio);
 
@@ -1282,7 +1414,7 @@ const MathEngine = {
         monthlyPension: monthlyEpsPension,
         pensionableSalary,
         pensionableService,
-        eligible: eligibleYears >= 10,
+        eligible: isEpsEligible,
         guaranteedByGovt: true
       },
       nps: {

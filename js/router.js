@@ -48,6 +48,11 @@ const AppRouter = {
         window.location.replace('#/category/converters');
         return;
       }
+      if (window.STANDALONE_CALCULATOR_PAGES && window.STANDALONE_CALCULATOR_PAGES[slug]) {
+        const queryPart = rawHash.includes('?') ? rawHash.split('?').slice(1).join('?') : '';
+        window.location.replace(window.getCalculatorHref(slug, queryPart));
+        return;
+      }
       this.activeView = 'calculator';
       this.activeCalculator = slug;
 
@@ -141,7 +146,7 @@ const AppRouter = {
         .filter(Boolean);
 
       popularGrid.innerHTML = populars.map(calc => `
-        <a href="#/calculator/${calc.slug}" class="calc-card" data-category="${calc.category}">
+        <a href="${window.getCalculatorHref ? window.getCalculatorHref(calc.slug) : `#/calculator/${calc.slug}`}" class="calc-card" data-category="${calc.category}">
           <div>
             <div class="calc-card-header">
               <div class="calc-card-icon">${calc.icon}</div>
@@ -229,7 +234,7 @@ const AppRouter = {
 
           <div class="calc-grid">
             ${catCalcs.map(calc => `
-              <a href="#/calculator/${calc.slug}" class="calc-card" data-category="${calc.category}">
+              <a href="${window.getCalculatorHref ? window.getCalculatorHref(calc.slug) : `#/calculator/${calc.slug}`}" class="calc-card" data-category="${calc.category}">
                 <div>
                   <div class="calc-card-header">
                     <div class="calc-card-icon">${calc.icon}</div>
@@ -323,7 +328,7 @@ const AppRouter = {
 
       <div class="calc-grid">
         ${calcs.map(c => `
-          <a href="#/calculator/${c.slug}" class="calc-card">
+          <a href="${window.getCalculatorHref ? window.getCalculatorHref(c.slug) : `#/calculator/${c.slug}`}" class="calc-card">
             <div>
               <div class="calc-card-header">
                 <div class="calc-card-icon">${c.icon}</div>
@@ -922,6 +927,9 @@ const AppRouter = {
           <p style="margin-bottom:1.25rem;">
             Where required, we will seek appropriate consent before using non-essential cookies or similar technologies.
           </p>
+          <div style="margin:0 0 1.25rem;">
+            <button type="button" class="btn-result-action primary" data-open-cookie-preferences>Manage Cookie Preferences</button>
+          </div>
 
           <h2 style="font-size:1.25rem; font-weight:700; color:var(--slate-900); margin:1.75rem 0 0.5rem; padding-top:1.25rem; border-top:1px solid var(--slate-100);">7. Third-Party Websites and Services</h2>
           <p style="margin-bottom:1rem;">
@@ -1148,7 +1156,7 @@ const AppRouter = {
               <p class="blog-card-excerpt">Learn how regular, disciplined Systematic Investment Planning creates exponential wealth over time through Rupee Cost Averaging and the 8-4-3 compounding rule.</p>
             </div>
             <div class="blog-card-footer">
-              <a href="#/calculator/sip" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
+              <a href="sip.html" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
                 Use SIP Calculator
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>
@@ -1170,7 +1178,7 @@ const AppRouter = {
               <p class="blog-card-excerpt">A complete step-by-step breakdown comparing tax slabs, Section 80C deductions, HRA exemptions, and standard deduction under the latest Finance Act provisions.</p>
             </div>
             <div class="blog-card-footer">
-              <a href="#/calculator/income-tax" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
+              <a href="income-tax.html" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
                 Compare Tax Regimes
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>
@@ -1192,7 +1200,7 @@ const AppRouter = {
               <p class="blog-card-excerpt">Discover how loan amortization works, why the early years are interest-heavy, and how paying just one extra EMI per year can shave 5+ years off your mortgage.</p>
             </div>
             <div class="blog-card-footer">
-              <a href="#/calculator/mortgage" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
+              <a href="mortgage.html" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
                 Calculate EMI &amp; Savings
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>

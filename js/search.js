@@ -90,7 +90,12 @@ const SearchModal = {
         if (this.heroResults.length > 0) {
           const target = this.heroResults[this.heroHighlightedIndex] || this.heroResults[0];
           if (target) {
-            window.location.hash = `#/calculator/${target.slug}`;
+            const targetHref = window.getCalculatorHref ? window.getCalculatorHref(target.slug) : `#/calculator/${target.slug}`;
+            if (targetHref.startsWith('#')) {
+              window.location.hash = targetHref;
+            } else {
+              window.location.href = targetHref;
+            }
             this.closeHeroDropdown();
           }
         } else {
@@ -214,7 +219,7 @@ const SearchModal = {
       }
 
       return `
-        <a href="#/calculator/${calc.slug}" class="header-search-item ${idx === 0 ? 'highlighted' : ''}" data-index="${idx}">
+        <a href="${window.getCalculatorHref ? window.getCalculatorHref(calc.slug) : `#/calculator/${calc.slug}`}" class="header-search-item ${idx === 0 ? 'highlighted' : ''}" data-index="${idx}">
           <div class="search-item-icon">${calc.icon}</div>
           <div class="search-item-info">
             <div class="search-item-title-row">
@@ -367,7 +372,7 @@ const SearchModal = {
     }
 
     resultsContainer.innerHTML = filtered.map((calc, idx) => `
-      <a href="#/calculator/${calc.slug}" class="search-result-item ${idx === 0 ? 'highlighted' : ''}" data-index="${idx}">
+      <a href="${window.getCalculatorHref ? window.getCalculatorHref(calc.slug) : `#/calculator/${calc.slug}`}" class="search-result-item ${idx === 0 ? 'highlighted' : ''}" data-index="${idx}">
         <div class="search-result-left">
           <div class="search-result-icon">${calc.icon}</div>
           <div>

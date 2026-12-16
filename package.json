@@ -1,0 +1,13 @@
+{
+  "name": "calculate-fast-cms",
+  "version": "1.0.0",
+  "description": "Node.js + built-in SQLite CMS admin panel for Calculate Fast",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "migrate": "node server/migrate.js",
+    "start": "node server/index.js"
+  }
+}
