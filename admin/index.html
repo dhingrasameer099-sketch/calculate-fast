@@ -15,7 +15,7 @@
       <div class="cf-brand-mark" aria-hidden="true">CF</div>
       <div>
         <strong>Calculate Fast</strong>
-        <span>CMS Admin</span>
+        <span>Supabase CMS</span>
       </div>
     </div>
     <nav class="cf-nav">
@@ -40,14 +40,9 @@
         <h1 id="sectionHeading">Dashboard</h1>
       </div>
       <div class="cf-topbar-right">
-        <span id="currentUserLabel" class="cf-user-pill">Administrator</span>
+        <span id="currentUserLabel" class="cf-user-pill">Loading...</span>
       </div>
     </header>
-
-    <div id="passwordNoticeBanner" class="cf-banner-warn" hidden>
-      <span>You are using a local bootstrap password. Please update your password under <strong>Users &amp; Roles</strong>.</span>
-      <button type="button" class="cf-btn cf-btn-sm cf-btn-primary" data-jump="users">Change Password</button>
-    </div>
 
     <div id="globalToast" class="cf-toast" role="status" aria-live="polite" hidden></div>
 
@@ -58,21 +53,15 @@
           <article class="cf-stat-card"><span>Published Posts</span><strong id="statPostsPub">0</strong><small id="statPostsTotal">0 total</small></article>
           <article class="cf-stat-card"><span>Categories</span><strong id="statCategories">0</strong><small>Blog taxonomy</small></article>
           <article class="cf-stat-card"><span>SEO Entries</span><strong id="statSeo">0</strong><small>Calculators &amp; pages</small></article>
-          <article class="cf-stat-card"><span>Media Assets</span><strong id="statMedia">0</strong><small>Uploaded images</small></article>
+          <article class="cf-stat-card"><span>Media Assets</span><strong id="statMedia">0</strong><small>Supabase Storage</small></article>
         </div>
 
-        <div class="cf-two-col">
-          <div class="cf-panel">
-            <div class="cf-panel-head">
-              <h2>Recent Posts</h2>
-              <button type="button" class="cf-btn cf-btn-sm cf-btn-primary" data-jump="posts">Manage Posts</button>
-            </div>
-            <div id="dashRecentPosts" class="cf-list"></div>
+        <div class="cf-panel">
+          <div class="cf-panel-head">
+            <h2>Recent Posts</h2>
+            <button type="button" class="cf-btn cf-btn-sm cf-btn-primary" data-jump="posts">Manage Posts</button>
           </div>
-          <div class="cf-panel">
-            <div class="cf-panel-head"><h2>Recent Activity</h2></div>
-            <div id="dashRecentActivity" class="cf-list"></div>
-          </div>
+          <div id="dashRecentPosts" class="cf-list"></div>
         </div>
       </section>
 
@@ -88,7 +77,7 @@
             <div class="cf-field"><label for="postTitle">Title</label><input id="postTitle" required placeholder="Article title"></div>
             <div class="cf-field"><label for="postSlug">Slug</label><input id="postSlug" placeholder="auto-generated-from-title"></div>
             <div class="cf-field"><label for="postCategory">Category</label><select id="postCategory"><option value="">Uncategorized</option></select></div>
-            <div class="cf-field"><label for="postStatus">Status</label><select id="postStatus"><option value="draft">Draft</option><option value="published">Published (generates /blog/&lt;slug&gt;.html)</option></select></div>
+            <div class="cf-field"><label for="postStatus">Status</label><select id="postStatus"><option value="draft">Draft</option><option value="published">Published</option></select></div>
             <div class="cf-field cf-col-2"><label for="postExcerpt">Excerpt</label><input id="postExcerpt" placeholder="Short summary for blog cards and meta description"></div>
             <div class="cf-field cf-col-2"><label for="postContent">Content (HTML or Plain Text)</label><textarea id="postContent" rows="6" required placeholder="<p>Write your calculator guide here...</p>"></textarea></div>
             <div class="cf-field"><label for="postSeoTitle">SEO Title</label><input id="postSeoTitle" placeholder="Optional custom SEO title"></div>
@@ -118,7 +107,7 @@
         <div class="cf-panel">
           <div class="cf-panel-head"><h2>Categories</h2></div>
           <div class="cf-table-wrap">
-            <table class="cf-table"><thead><tr><th>Name</th><th>Slug</th><th>Posts</th><th>Actions</th></tr></thead><tbody id="categoriesTableBody"></tbody></table>
+            <table class="cf-table"><thead><tr><th>Name</th><th>Slug</th><th>Description</th><th>Actions</th></tr></thead><tbody id="categoriesTableBody"></tbody></table>
           </div>
         </div>
       </section>
@@ -147,7 +136,7 @@
       <!-- Media -->
       <section id="sec-media" class="cf-section" hidden>
         <div class="cf-panel">
-          <div class="cf-panel-head"><h2>Upload Image</h2></div>
+          <div class="cf-panel-head"><h2>Upload Image to Supabase Storage</h2></div>
           <form id="mediaForm" class="cf-form-grid">
             <div class="cf-field"><label for="mediaFile">Image File (PNG, JPG, WebP, GIF, max 5 MB)</label><input id="mediaFile" type="file" accept="image/*" required></div>
             <div class="cf-field"><label for="mediaAlt">Alt Text</label><input id="mediaAlt" placeholder="Descriptive alt text"></div>
@@ -163,28 +152,17 @@
       <!-- Users & Roles -->
       <section id="sec-users" class="cf-section" hidden>
         <div class="cf-panel">
-          <div class="cf-panel-head"><h2>Change Your Password</h2></div>
+          <div class="cf-panel-head"><h2>Update Your Password</h2></div>
           <form id="changePasswordForm" class="cf-form-grid">
-            <div class="cf-field"><label for="currPass">Current Password</label><input id="currPass" type="password" required></div>
             <div class="cf-field"><label for="newPass">New Password (min 8 chars)</label><input id="newPass" type="password" minlength="8" required></div>
+            <div class="cf-field"><label for="confirmPass">Confirm New Password</label><input id="confirmPass" type="password" minlength="8" required></div>
             <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Update Password</button></div>
           </form>
         </div>
         <div class="cf-panel">
-          <div class="cf-panel-head"><h2>Create User</h2></div>
-          <form id="userForm" class="cf-form-grid">
-            <div class="cf-field"><label for="usrName">Username</label><input id="usrName" required></div>
-            <div class="cf-field"><label for="usrEmail">Email</label><input id="usrEmail" type="email" required></div>
-            <div class="cf-field"><label for="usrDisplay">Display Name</label><input id="usrDisplay"></div>
-            <div class="cf-field"><label for="usrRole">Role</label><select id="usrRole"><option value="editor">Editor</option><option value="administrator">Administrator</option></select></div>
-            <div class="cf-field cf-col-2"><label for="usrPass">Password (min 8 chars)</label><input id="usrPass" type="password" minlength="8" required></div>
-            <div class="cf-col-2"><button type="submit" class="cf-btn cf-btn-primary">Add User</button></div>
-          </form>
-        </div>
-        <div class="cf-panel">
-          <div class="cf-panel-head"><h2>CMS Users</h2></div>
+          <div class="cf-panel-head"><h2>CMS Users &amp; Roles</h2></div>
           <div class="cf-table-wrap">
-            <table class="cf-table"><thead><tr><th>Username</th><th>Email</th><th>Role</th><th>Last Login</th><th>Actions</th></tr></thead><tbody id="usersTableBody"></tbody></table>
+            <table class="cf-table"><thead><tr><th>Display Name</th><th>Email</th><th>Role</th><th>Created</th><th>Actions</th></tr></thead><tbody id="usersTableBody"></tbody></table>
           </div>
         </div>
       </section>
@@ -207,6 +185,8 @@
     </main>
   </div>
 
+  <script src="js/supabase.umd.js"></script>
+  <script src="js/supabase-config.js"></script>
   <script src="js/admin.js"></script>
 </body>
 </html>

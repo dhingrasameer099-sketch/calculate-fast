@@ -19,11 +19,12 @@
       </div>
 
       <div id="loginAlert" class="cf-alert cf-alert-error" role="alert" hidden></div>
+      <div id="loginInfo" class="cf-toast" style="margin:0 0 1rem;" role="status" hidden></div>
 
       <form id="loginForm" class="cf-form" novalidate>
         <div class="cf-field">
-          <label for="loginUsername">Username or Email</label>
-          <input id="loginUsername" name="username" type="text" autocomplete="username" required placeholder="Enter username">
+          <label for="loginEmail">Email Address</label>
+          <input id="loginEmail" name="email" type="email" autocomplete="email" required placeholder="admin@calculate-fast.com">
         </div>
         <div class="cf-field">
           <label for="loginPassword">Password</label>
@@ -33,14 +34,17 @@
           </div>
         </div>
         <button type="submit" id="loginSubmitBtn" class="cf-btn cf-btn-primary cf-btn-block">Sign In to Dashboard</button>
+        <button type="button" id="signupBtn" class="cf-btn cf-btn-ghost cf-btn-block">Create Account (First User = Admin)</button>
       </form>
 
       <div class="cf-auth-footer">
         <a href="../index.html">&larr; Back to Calculate Fast</a>
-        <span class="cf-muted">Node.js + SQLite CMS</span>
+        <span class="cf-muted">Supabase CMS</span>
       </div>
     </section>
   </main>
+  <script src="js/supabase.umd.js"></script>
+  <script src="js/supabase-config.js"></script>
   <script src="js/admin.js"></script>
 </body>
 </html>

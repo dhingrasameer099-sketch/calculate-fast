@@ -12,6 +12,12 @@ desktop.ini
 # Log files
 *.log
 
+# Node dependencies & env files
+node_modules/
+.env
+.env.local
+.env.*.local
+
 # Node.js CMS SQLite database & uploaded media
 server/data/*.sqlite*
 uploads/media/*
