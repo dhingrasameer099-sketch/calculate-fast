@@ -4,13 +4,14 @@
   "description": "Node.js + built-in SQLite CMS admin panel for Calculate Fast",
   "private": true,
   "engines": {
-    "node": ">=22.5.0"
+    "node": ">=20.0.0"
   },
   "scripts": {
     "migrate": "node server/migrate.js",
     "start": "node server/index.js"
   },
   "dependencies": {
+    "@supabase/server": "^1.10.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.1"
   }

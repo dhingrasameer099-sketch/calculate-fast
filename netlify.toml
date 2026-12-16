@@ -1,0 +1,12 @@
+# Netlify configuration for Calculate Fast + Supabase CMS
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/api/cms/*"
+  to = "/.netlify/functions/cms/:splat"
+  status = 200
