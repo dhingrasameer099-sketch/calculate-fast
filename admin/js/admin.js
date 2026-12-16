@@ -478,7 +478,7 @@
       document.getElementById('passwordNoticeBanner').hidden = false;
     }
     loadDashboard().catch((err) => showToast(err.message, true));
-  }).catch((err) => {
-    showToast(err.message, true);
+  }).catch(() => {
+    window.location.replace('login.html');
   });
 })();
