@@ -1,0 +1,7 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 301 Redirect /index.html to https://calculate-fast.com/ without causing a DirectoryIndex loop
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://calculate-fast.com/ [R=301,L]
+</IfModule>
