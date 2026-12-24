@@ -51,13 +51,7 @@
         "@id": "https://calculate-fast.com/#organization",
         "name": "Calculate Fast",
         "url": "https://calculate-fast.com/",
-        "email": "support@calculate-fast.com",
-        "telephone": "+918284038539",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Chandigarh",
-          "addressCountry": "IN"
-        }
+        "email": "support@calculate-fast.com"
       },
       {
         "@type": "BreadcrumbList",
@@ -461,7 +455,6 @@
             </div>
             <div style="display:flex; flex-direction:column; gap:0.35rem;">
               <a href="mailto:support@calculate-fast.com" class="contact-card-link">support@calculate-fast.com</a>
-              <a href="tel:+918284038539" class="contact-card-link" style="color:var(--slate-700);">Tel: +918284038539</a>
             </div>
           </div>
 
@@ -602,8 +595,6 @@
               <h3 style="font-size:1rem; font-weight:800; color:var(--slate-900); margin:0 0 0.75rem;">Direct Contact Details</h3>
               <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.6rem; font-size:0.875rem; color:var(--slate-700);">
                 <li><strong>Email:</strong> <a href="mailto:support@calculate-fast.com" style="color:var(--blue-600); font-weight:600;">support@calculate-fast.com</a></li>
-                <li><strong>Phone:</strong> <a href="tel:+918284038539" style="color:var(--blue-600); font-weight:600;">+918284038539</a></li>
-                <li><strong>Location:</strong> Chandigarh, India</li>
               </ul>
               <div style="margin-top:1rem; padding-top:0.85rem; border-top:1px solid var(--slate-100); font-size:0.82rem; color:var(--slate-600); display:flex; flex-wrap:wrap; gap:0.75rem;">
                 <a href="about.html" style="color:var(--blue-600); font-weight:600;">About Us</a>
@@ -616,36 +607,7 @@
         </div>
       </section>
 
-      <!-- Section 5: Find Us on Google Maps (Consent-Gated) -->
-      <section aria-label="Find Us on Google Maps" style="max-width:1140px; margin:0 auto 2.5rem;">
-        <div class="calc-results-card" style="padding:2rem; position:static;">
-          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1rem;">
-            <div>
-              <h2 style="font-size:1.3rem; font-weight:800; color:var(--slate-900); margin:0 0 0.25rem;">Find Us on Google Maps</h2>
-              <p style="font-size:0.9rem; color:var(--slate-600); margin:0;">Verified location: <strong>Chandigarh, India</strong></p>
-            </div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Chandigarh%2C+India" target="_blank" rel="noopener noreferrer" class="btn-result-action" style="width:auto; padding:0.6rem 1.15rem;">
-              Get Directions
-            </a>
-          </div>
-
-          <div class="contact-map-frame-wrap" id="contactMapContainer">
-            <div class="contact-map-placeholder" id="contactMapPlaceholder">
-              <div style="font-size:1.75rem;" aria-hidden="true">📍</div>
-              <div style="font-size:0.95rem; font-weight:700; color:var(--slate-900);">Interactive Google Map (Chandigarh, India)</div>
-              <p style="font-size:0.84rem; color:var(--slate-600); max-width:520px; margin:0; line-height:1.55;">
-                Loading Google Maps connects to third-party Google services. Click below to load the map or manage your cookie preferences.
-              </p>
-              <div style="display:flex; flex-wrap:wrap; gap:0.65rem; justify-content:center;">
-                <button type="button" id="btnLoadMap" class="cf-cookie-btn cf-cookie-btn-primary">Load Map</button>
-                <button type="button" class="cf-cookie-btn cf-cookie-btn-ghost" data-open-cookie-preferences>Cookie Preferences</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 6: Frequently Asked Questions -->
+      <!-- Section 5: Frequently Asked Questions -->
       <section aria-label="Frequently Asked Questions" style="max-width:1140px; margin:0 auto 2.5rem;">
         <h2 style="font-size:1.45rem; font-weight:800; color:var(--slate-900); margin:0 0 1rem; text-align:center;">Frequently Asked Questions</h2>
         <div class="contact-faq-list" id="contactFaqList">
@@ -655,7 +617,7 @@
               <svg class="contact-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </button>
             <div class="contact-faq-panel" id="faqPanel1">
-              You can email us directly at <a href="mailto:support@calculate-fast.com" style="color:var(--blue-600); font-weight:600;">support@calculate-fast.com</a>, call <a href="tel:+918284038539" style="color:var(--blue-600); font-weight:600;">+918284038539</a>, or use the enquiry form on this page.
+              You can email us directly at <a href="mailto:support@calculate-fast.com" style="color:var(--blue-600); font-weight:600;">support@calculate-fast.com</a> or use the enquiry form on this page.
             </div>
           </div>
 
@@ -963,28 +925,6 @@
           }
         });
       }
-
-      // Consent-gated Google Maps loader (Chandigarh, India)
-      const mapContainer = document.getElementById('contactMapContainer');
-      const loadMapIframe = () => {
-        if (!mapContainer || mapContainer.querySelector('iframe')) return;
-        mapContainer.innerHTML = '<iframe title="Calculate Fast location in Chandigarh, India on Google Maps" src="https://maps.google.com/maps?q=Chandigarh,+India&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
-      };
-
-      document.getElementById('btnLoadMap')?.addEventListener('click', loadMapIframe);
-
-      if (window.CookieConsent && typeof window.CookieConsent.getConsent === 'function') {
-        const cState = window.CookieConsent.getConsent();
-        if (cState.functional || cState.advertising) {
-          loadMapIframe();
-        }
-      }
-      window.addEventListener('cf:cookie-consent-updated', (e) => {
-        const detail = e.detail || {};
-        if (detail.functional || detail.advertising) {
-          loadMapIframe();
-        }
-      });
 
       // Accessible FAQ Accordion
       document.querySelectorAll('#contactFaqList .contact-faq-trigger').forEach(btn => {
