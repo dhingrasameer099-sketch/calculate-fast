@@ -40,7 +40,10 @@ function serveStatic(req, res, urlObj) {
     return res.end('Forbidden');
   }
 
-  const filePath = path.join(config.rootDir, normalized.replace(/^\//, ''));
+  let filePath = path.join(config.rootDir, normalized.replace(/^\//, ''));
+  if (filePath.startsWith(config.rootDir) && !path.extname(filePath) && !fs.existsSync(filePath) && fs.existsSync(`${filePath}.html`)) {
+    filePath = `${filePath}.html`;
+  }
   if (!filePath.startsWith(config.rootDir) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     return res.end('Not Found');

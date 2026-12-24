@@ -1,7 +1,18 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # 301 Redirect /index.html to https://calculate-fast.com/ without causing a DirectoryIndex loop
+  # 1. 301 Redirect /index.html to canonical homepage https://calculate-fast.com/
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://calculate-fast.com/ [R=301,L]
+
+  # 2. 301 Redirect external /*.html requests (excluding /admin/) to clean extensionless URLs
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteCond %{REQUEST_URI} !^/admin/ [NC]
+  RewriteRule ^(.+?)\.html$ https://calculate-fast.com/$1 [R=301,L]
+
+  # 3. Internally serve matching .html file for clean extensionless URLs
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME}\.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
 </IfModule>

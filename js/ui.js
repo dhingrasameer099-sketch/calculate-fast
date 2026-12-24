@@ -4995,9 +4995,10 @@ const CalculatorUI = {
           const standaloneHref = (typeof window.getCalculatorHref === 'function')
             ? window.getCalculatorHref(targetSlug)
             : `#/calculator/${targetSlug}`;
-          const onStandalonePage = window.location.pathname.endsWith('length-converter.html') || window.location.pathname.endsWith('volume-converter.html') || window.location.pathname.endsWith('weight-converter.html') || window.location.pathname.endsWith('temperature-converter.html') || window.location.pathname.endsWith('area-converter.html') || window.location.pathname.endsWith('speed-converter.html') || window.location.pathname.endsWith('data-storage-converter.html');
+          const cleanPath = window.location.pathname.replace(/\.html$/, '');
+          const onStandalonePage = ['/length-converter', '/volume-converter', '/weight-converter', '/temperature-converter', '/area-converter', '/speed-converter', '/data-storage-converter'].some(p => cleanPath.endsWith(p));
           if (onStandalonePage) {
-            window.location.href = standaloneHref.startsWith('#/') ? `index.html${standaloneHref}` : standaloneHref;
+            window.location.href = standaloneHref.startsWith('#/') ? `/${standaloneHref}` : standaloneHref;
             return;
           }
           if (window.location.hash !== `#/calculator/${targetSlug}`) {
@@ -6898,7 +6899,7 @@ const CalculatorUI = {
           `New Regime Tax: ${taxNew}\n` +
           `Old Regime Tax: ${taxOld}\n` +
           `Tax Savings: ${savings}\n` +
-          `Calculate online: https://calculate-fast.com/income-tax.html`;
+          `Calculate online: https://calculate-fast.com/income-tax`;
         navigator.clipboard.writeText(summary).then(() => {
           if (window.Toast) Toast.show('Tax calculation summary copied to clipboard!');
         });
@@ -7446,7 +7447,7 @@ const CalculatorUI = {
           else if (currentMode === 'nps') modeTitle = 'NPS Retirement & Annuity Plan';
 
           let planSummary = `Indian Pension & Retirement Plan — ${modeTitle}\n` +
-            `Source: Calculate Fast (https://calculate-fast.com/pension.html)\n` +
+            `Source: Calculate Fast (https://calculate-fast.com/pension)\n` +
             `--------------------------------------------------\n`;
 
           if (currentMode === 'eps') {
