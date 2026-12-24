@@ -26,6 +26,7 @@ const MIME_TYPES = {
 function serveStatic(req, res, urlObj) {
   let reqPath = decodeURIComponent(urlObj.pathname);
   if (reqPath === '/') reqPath = '/index.html';
+  if (reqPath === '/contact-us') reqPath = '/contact.html';
   if (reqPath === '/admin' || reqPath === '/admin/') reqPath = '/admin/index.html';
   if (reqPath === '/admin/login') reqPath = '/admin/login.html';
 

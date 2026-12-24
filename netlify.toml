@@ -12,6 +12,21 @@
   status = 301
 
 [[redirects]]
+  from = "/contact"
+  to = "/contact-us"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact-us"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact.html"
+  status = 200
+
+[[redirects]]
   from = "/api/cms/*"
   to = "/.netlify/functions/cms/:splat"
   status = 200

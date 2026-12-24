@@ -5,12 +5,19 @@
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://calculate-fast.com/ [R=301,L]
 
-  # 2. 301 Redirect external /*.html requests (excluding /admin/) to clean extensionless URLs
+  # 2. 301 Redirect /contact and /contact.html to canonical /contact-us
+  RewriteCond %{THE_REQUEST} \s/+contact(?:\.html)?[\s?] [NC]
+  RewriteRule ^contact(?:\.html)?$ https://calculate-fast.com/contact-us [R=301,L]
+
+  # 3. 301 Redirect external /*.html requests (excluding /admin/) to clean extensionless URLs
   RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
   RewriteCond %{REQUEST_URI} !^/admin/ [NC]
   RewriteRule ^(.+?)\.html$ https://calculate-fast.com/$1 [R=301,L]
 
-  # 3. Internally serve matching .html file for clean extensionless URLs
+  # 4. Internally serve contact.html for /contact-us
+  RewriteRule ^contact-us/?$ contact.html [L]
+
+  # 5. Internally serve matching .html file for clean extensionless URLs
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME}\.html -f
