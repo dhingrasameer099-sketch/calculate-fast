@@ -5,19 +5,43 @@
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://calculate-fast.com/ [R=301,L]
 
-  # 2. 301 Redirect /contact and /contact.html to canonical /contact-us
+  # 2. 301 Redirect legacy un-hyphenated slugs (and .html) to hyphenated SEO URLs
+  RewriteCond %{THE_REQUEST} \s/+about(?:\.html)?[\s?] [NC]
+  RewriteRule ^about(?:\.html)?$ https://calculate-fast.com/about-us [R=301,L]
   RewriteCond %{THE_REQUEST} \s/+contact(?:\.html)?[\s?] [NC]
   RewriteRule ^contact(?:\.html)?$ https://calculate-fast.com/contact-us [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+privacy(?:\.html)?[\s?] [NC]
+  RewriteRule ^privacy(?:\.html)?$ https://calculate-fast.com/privacy-policy [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+terms(?:\.html)?[\s?] [NC]
+  RewriteRule ^terms(?:\.html)?$ https://calculate-fast.com/terms-and-conditions [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+disclaimer(?:\.html)?[\s?] [NC]
+  RewriteRule ^disclaimer(?:\.html)?$ https://calculate-fast.com/legal-disclaimer [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+blog(?:\.html)?[\s?] [NC]
+  RewriteRule ^blog(?:\.html)?$ https://calculate-fast.com/calculator-blog [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+categories(?:\.html)?[\s?] [NC]
+  RewriteRule ^categories(?:\.html)?$ https://calculate-fast.com/calculator-categories [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+currency(?:\.html)?[\s?] [NC]
+  RewriteRule ^currency(?:\.html)?$ https://calculate-fast.com/currency-converter [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+(age|bmi|calorie|discount|fractions|lease|loan|mortgage|pension|percentage|salary|scientific|sip|standard|tip)(?:\.html)?[\s?] [NC]
+  RewriteRule ^(age|bmi|calorie|discount|fractions|lease|loan|mortgage|pension|percentage|salary|scientific|sip|standard|tip)(?:\.html)?$ https://calculate-fast.com/$1-calculator [R=301,L]
 
-  # 3. 301 Redirect external /*.html requests (excluding /admin/) to clean extensionless URLs
+  # 3. 301 Redirect remaining external /*.html requests (excluding /admin/) to clean extensionless URLs
   RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
   RewriteCond %{REQUEST_URI} !^/admin/ [NC]
   RewriteRule ^(.+?)\.html$ https://calculate-fast.com/$1 [R=301,L]
 
-  # 4. Internally serve contact.html for /contact-us
+  # 4. Internal rewrites from hyphenated URLs to underlying .html files
+  RewriteRule ^about-us/?$ about.html [L]
   RewriteRule ^contact-us/?$ contact.html [L]
+  RewriteRule ^privacy-policy/?$ privacy.html [L]
+  RewriteRule ^terms-and-conditions/?$ terms.html [L]
+  RewriteRule ^legal-disclaimer/?$ disclaimer.html [L]
+  RewriteRule ^calculator-blog/?$ blog.html [L]
+  RewriteRule ^calculator-categories/?$ categories.html [L]
+  RewriteRule ^currency-converter/?$ currency.html [L]
+  RewriteRule ^(age|bmi|calorie|discount|fractions|lease|loan|mortgage|pension|percentage|salary|scientific|sip|standard|tip)-calculator/?$ $1.html [L]
 
-  # 5. Internally serve matching .html file for clean extensionless URLs
+  # 5. Internally serve matching .html file for already-hyphenated clean URLs
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME}\.html -f

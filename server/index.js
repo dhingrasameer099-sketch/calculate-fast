@@ -24,9 +24,22 @@ const MIME_TYPES = {
 };
 
 function serveStatic(req, res, urlObj) {
+  const CLEAN_ALIASES = {
+    '/about-us': '/about.html',
+    '/contact-us': '/contact.html',
+    '/privacy-policy': '/privacy.html',
+    '/terms-and-conditions': '/terms.html',
+    '/legal-disclaimer': '/disclaimer.html',
+    '/calculator-blog': '/blog.html',
+    '/calculator-categories': '/categories.html',
+    '/currency-converter': '/currency.html',
+  };
   let reqPath = decodeURIComponent(urlObj.pathname);
   if (reqPath === '/') reqPath = '/index.html';
-  if (reqPath === '/contact-us') reqPath = '/contact.html';
+  else if (CLEAN_ALIASES[reqPath]) reqPath = CLEAN_ALIASES[reqPath];
+  else if (/^\/(age|bmi|calorie|discount|fractions|lease|loan|mortgage|pension|percentage|salary|scientific|sip|standard|tip)-calculator$/.test(reqPath)) {
+    reqPath = `/${reqPath.slice(1).replace(/-calculator$/, '')}.html`;
+  }
   if (reqPath === '/admin' || reqPath === '/admin/') reqPath = '/admin/index.html';
   if (reqPath === '/admin/login') reqPath = '/admin/login.html';
 

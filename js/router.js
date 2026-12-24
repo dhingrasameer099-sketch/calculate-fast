@@ -1156,7 +1156,7 @@ const AppRouter = {
               <p class="blog-card-excerpt">Learn how regular, disciplined Systematic Investment Planning creates exponential wealth over time through Rupee Cost Averaging and the 8-4-3 compounding rule.</p>
             </div>
             <div class="blog-card-footer">
-              <a href="/sip" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
+              <a href="/sip-calculator" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
                 Use SIP Calculator
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>
@@ -1200,7 +1200,7 @@ const AppRouter = {
               <p class="blog-card-excerpt">Discover how loan amortization works, why the early years are interest-heavy, and how paying just one extra EMI per year can shave 5+ years off your mortgage.</p>
             </div>
             <div class="blog-card-footer">
-              <a href="/mortgage" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
+              <a href="/mortgage-calculator" style="color:var(--blue-600); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; font-weight:600;">
                 Calculate EMI &amp; Savings
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>

@@ -9,7 +9,7 @@
 
   <!-- Core Standalone Pages -->
   <url>
-    <loc>https://calculate-fast.com/about</loc>
+    <loc>https://calculate-fast.com/about-us</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -19,14 +19,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://calculate-fast.com/blog</loc>
+    <loc>https://calculate-fast.com/calculator-blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Standalone Calculation & Planning Engines -->
   <url>
-    <loc>https://calculate-fast.com/sip</loc>
+    <loc>https://calculate-fast.com/sip-calculator</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -36,7 +36,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://calculate-fast.com/pension</loc>
+    <loc>https://calculate-fast.com/pension-calculator</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

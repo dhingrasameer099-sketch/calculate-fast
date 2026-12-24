@@ -7447,7 +7447,7 @@ const CalculatorUI = {
           else if (currentMode === 'nps') modeTitle = 'NPS Retirement & Annuity Plan';
 
           let planSummary = `Indian Pension & Retirement Plan — ${modeTitle}\n` +
-            `Source: Calculate Fast (https://calculate-fast.com/pension)\n` +
+            `Source: Calculate Fast (https://calculate-fast.com/pension-calculator)\n` +
             `--------------------------------------------------\n`;
 
           if (currentMode === 'eps') {

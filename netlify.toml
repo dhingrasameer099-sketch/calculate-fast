@@ -12,18 +12,242 @@
   status = 301
 
 [[redirects]]
+  from = "/about"
+  to = "/about-us"
+  status = 301
+[[redirects]]
+  from = "/about.html"
+  to = "/about-us"
+  status = 301
+[[redirects]]
+  from = "/about-us"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
   from = "/contact"
   to = "/contact-us"
   status = 301
-
 [[redirects]]
   from = "/contact.html"
   to = "/contact-us"
   status = 301
-
 [[redirects]]
   from = "/contact-us"
   to = "/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy-policy"
+  status = 301
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy-policy"
+  status = 301
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms-and-conditions"
+  status = 301
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms-and-conditions"
+  status = 301
+[[redirects]]
+  from = "/terms-and-conditions"
+  to = "/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/disclaimer"
+  to = "/legal-disclaimer"
+  status = 301
+[[redirects]]
+  from = "/disclaimer.html"
+  to = "/legal-disclaimer"
+  status = 301
+[[redirects]]
+  from = "/legal-disclaimer"
+  to = "/disclaimer.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog"
+  to = "/calculator-blog"
+  status = 301
+[[redirects]]
+  from = "/blog.html"
+  to = "/calculator-blog"
+  status = 301
+[[redirects]]
+  from = "/calculator-blog"
+  to = "/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/categories"
+  to = "/calculator-categories"
+  status = 301
+[[redirects]]
+  from = "/categories.html"
+  to = "/calculator-categories"
+  status = 301
+[[redirects]]
+  from = "/calculator-categories"
+  to = "/categories.html"
+  status = 200
+
+[[redirects]]
+  from = "/currency"
+  to = "/currency-converter"
+  status = 301
+[[redirects]]
+  from = "/currency.html"
+  to = "/currency-converter"
+  status = 301
+[[redirects]]
+  from = "/currency-converter"
+  to = "/currency.html"
+  status = 200
+
+[[redirects]]
+  from = "/age"
+  to = "/age-calculator"
+  status = 301
+[[redirects]]
+  from = "/age-calculator"
+  to = "/age.html"
+  status = 200
+
+[[redirects]]
+  from = "/bmi"
+  to = "/bmi-calculator"
+  status = 301
+[[redirects]]
+  from = "/bmi-calculator"
+  to = "/bmi.html"
+  status = 200
+
+[[redirects]]
+  from = "/calorie"
+  to = "/calorie-calculator"
+  status = 301
+[[redirects]]
+  from = "/calorie-calculator"
+  to = "/calorie.html"
+  status = 200
+
+[[redirects]]
+  from = "/discount"
+  to = "/discount-calculator"
+  status = 301
+[[redirects]]
+  from = "/discount-calculator"
+  to = "/discount.html"
+  status = 200
+
+[[redirects]]
+  from = "/fractions"
+  to = "/fractions-calculator"
+  status = 301
+[[redirects]]
+  from = "/fractions-calculator"
+  to = "/fractions.html"
+  status = 200
+
+[[redirects]]
+  from = "/lease"
+  to = "/lease-calculator"
+  status = 301
+[[redirects]]
+  from = "/lease-calculator"
+  to = "/lease.html"
+  status = 200
+
+[[redirects]]
+  from = "/loan"
+  to = "/loan-calculator"
+  status = 301
+[[redirects]]
+  from = "/loan-calculator"
+  to = "/loan.html"
+  status = 200
+
+[[redirects]]
+  from = "/mortgage"
+  to = "/mortgage-calculator"
+  status = 301
+[[redirects]]
+  from = "/mortgage-calculator"
+  to = "/mortgage.html"
+  status = 200
+
+[[redirects]]
+  from = "/pension"
+  to = "/pension-calculator"
+  status = 301
+[[redirects]]
+  from = "/pension-calculator"
+  to = "/pension.html"
+  status = 200
+
+[[redirects]]
+  from = "/percentage"
+  to = "/percentage-calculator"
+  status = 301
+[[redirects]]
+  from = "/percentage-calculator"
+  to = "/percentage.html"
+  status = 200
+
+[[redirects]]
+  from = "/salary"
+  to = "/salary-calculator"
+  status = 301
+[[redirects]]
+  from = "/salary-calculator"
+  to = "/salary.html"
+  status = 200
+
+[[redirects]]
+  from = "/scientific"
+  to = "/scientific-calculator"
+  status = 301
+[[redirects]]
+  from = "/scientific-calculator"
+  to = "/scientific.html"
+  status = 200
+
+[[redirects]]
+  from = "/sip"
+  to = "/sip-calculator"
+  status = 301
+[[redirects]]
+  from = "/sip-calculator"
+  to = "/sip.html"
+  status = 200
+
+[[redirects]]
+  from = "/standard"
+  to = "/standard-calculator"
+  status = 301
+[[redirects]]
+  from = "/standard-calculator"
+  to = "/standard.html"
+  status = 200
+
+[[redirects]]
+  from = "/tip"
+  to = "/tip-calculator"
+  status = 301
+[[redirects]]
+  from = "/tip-calculator"
+  to = "/tip.html"
   status = 200
 
 [[redirects]]
