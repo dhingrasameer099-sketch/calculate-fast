@@ -1,64 +1,83 @@
 /* ==========================================================================
-   Calculate Fast - Modern Editorial + Earthy Luxury Design System
-   Palette: Warm Ivory (#F5F1E9), Stone Beige (#E8E1D5), Sage (#DCE5D5),
-            Olive (#71865B), Terracotta (#D98261), Muted Amber (#E9BD65),
-            Charcoal (#343631), Warm Grey (#6D6B63), Soft Ivory (#FFFEFB),
-            Warm Neutral (#E4DED2), Deep Olive Footer (#414A3C)
+   Calculate Fast - Modern Grey + Orange SaaS Design System
+   Palette: Light Grey (#E7E8EA), Mid Light Grey (#D9DBDE),
+            Soft White Cards (#F7F7F6), Pure White Inputs (#FFFFFF),
+            Modern Orange (#E87543), Deep Orange (#C95C32),
+            Charcoal (#25272A), Slate Grey (#62666B), Muted Grey (#85898E)
    Typography: Inter
    ========================================================================== */
 
 :root {
-  /* Primary & Supporting Earthy Accents */
-  --blue-50: #DCE5D5;  /* Sage soft green background */
-  --blue-100: #E8E1D5; /* Stone Beige secondary background */
-  --blue-200: #E4DED2; /* Warm Neutral border */
-  --blue-300: #D5CEC0;
-  --blue-400: #E0987C;
-  --blue-500: #D98261; /* Terracotta */
-  --blue-600: #D98261; /* Primary accent: Terracotta */
-  --blue-700: #B96647; /* Hover / Active Terracotta */
-  --blue-800: #995035;
-  --blue-900: #414A3C; /* Deep Olive */
-  --blue-950: #343631; /* Charcoal */
+  /* Explicit Modern Grey + Orange Design Tokens */
+  --color-page-bg: #E7E8EA;
+  --color-section-bg: #D9DBDE;
+  --color-card-bg: #F7F7F6;
+  --color-input-bg: #FFFFFF;
 
-  /* Warm Neutrals & Charcoal Typography */
-  --white: #FFFEFB;    /* Soft Ivory card surfaces */
-  --slate-50: #F5F1E9; /* Warm Ivory primary background */
-  --slate-100: #E8E1D5;/* Stone Beige secondary background */
-  --slate-200: #E4DED2;/* Warm Neutral borders */
-  --slate-300: #D5CEC0;
-  --slate-400: #8D897E;
-  --slate-500: #6D6B63;/* Warm Grey body text */
-  --slate-600: #6D6B63;/* Warm Grey body text */
-  --slate-700: #4B4A43;
-  --slate-800: #343631;/* Charcoal */
-  --slate-900: #343631;/* Charcoal headings */
+  --color-primary: #E87543;
+  --color-primary-hover: #C95C32;
 
-  /* Accent & Semantic */
-  --emerald-50: #DCE5D5; /* Sage */
-  --emerald-500: #71865B;/* Olive */
-  --emerald-600: #71865B;/* Olive accent green */
-  --emerald-700: #596B46;
+  --color-heading: #25272A;
+  --color-text: #62666B;
+  --color-muted: #85898E;
+
+  --color-border: #CFD1D4;
+  --color-divider: #D5D7DA;
+
+  --color-footer-bg: #25272A;
+  --color-footer-text: #E7E8EA;
+
+  /* Semantic Accents (Mapped to Modern Grey + Orange) */
+  --blue-50: #FBF0EB;
+  --blue-100: #F7E1D6;
+  --blue-200: #CFD1D4;
+  --blue-300: #D5D7DA;
+  --blue-400: #EE936C;
+  --blue-500: #E87543;
+  --blue-600: #E87543; /* Primary accent: Modern Orange */
+  --blue-700: #C95C32; /* Hover accent: Deep Orange */
+  --blue-800: #A94B27;
+  --blue-900: #25272A; /* Charcoal */
+  --blue-950: #181A1C;
+
+  /* Neutral Surfaces & Charcoal Typography */
+  --white: #F7F7F6;    /* Soft White card background */
+  --slate-50: #E7E8EA; /* Light Grey main page background */
+  --slate-100: #D9DBDE;/* Mid Light Grey alternate section background */
+  --slate-200: #CFD1D4;/* Neutral Grey borders */
+  --slate-300: #D5D7DA;/* Light Grey dividers */
+  --slate-400: #85898E;/* Muted Grey secondary text */
+  --slate-500: #62666B;/* Slate Grey body text */
+  --slate-600: #62666B;/* Slate Grey body text */
+  --slate-700: #3E4146;
+  --slate-800: #25272A;/* Charcoal */
+  --slate-900: #25272A;/* Charcoal heading text */
+
+  /* Semantic Status */
+  --emerald-50: #EAF4EE;
+  --emerald-500: #287A57;
+  --emerald-600: #287A57;
+  --emerald-700: #1E6144;
 
   --amber-50: #FBF4E2;
-  --amber-500: #E9BD65;  /* Muted Amber secondary accent */
-  --amber-600: #C99C42;
+  --amber-500: #D99B26;
+  --amber-600: #B77E14;
 
   --rose-50: #FBEFEF;
   --rose-500: #B94B4B;
   --rose-600: #B94B4B;
 
-  --indigo-50: #DCE5D5;
-  --indigo-600: #71865B;
+  --indigo-50: #D9DBDE;
+  --indigo-600: #E87543;
 
-  /* Restrained Editorial Shadows */
-  --shadow-xs: 0 1px 2px 0 rgba(52, 54, 49, 0.04);
-  --shadow-sm: 0 1px 3px 0 rgba(52, 54, 49, 0.06), 0 1px 2px -1px rgba(52, 54, 49, 0.04);
-  --shadow-md: 0 2px 6px -1px rgba(52, 54, 49, 0.07), 0 1px 3px -1px rgba(52, 54, 49, 0.04);
-  --shadow-lg: 0 6px 14px -3px rgba(52, 54, 49, 0.08), 0 2px 6px -2px rgba(52, 54, 49, 0.04);
-  --shadow-xl: 0 12px 20px -5px rgba(52, 54, 49, 0.09), 0 4px 8px -4px rgba(52, 54, 49, 0.04);
-  --shadow-glow: 0 0 0 3px rgba(217, 130, 97, 0.22);
-  --shadow-card-hover: 0 6px 16px -3px rgba(65, 74, 60, 0.10), 0 2px 4px -1px rgba(52, 54, 49, 0.04);
+  /* Restrained SaaS Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(37, 39, 42, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(37, 39, 42, 0.06), 0 1px 2px -1px rgba(37, 39, 42, 0.04);
+  --shadow-md: 0 2px 6px -1px rgba(37, 39, 42, 0.07), 0 1px 3px -1px rgba(37, 39, 42, 0.04);
+  --shadow-lg: 0 6px 14px -3px rgba(37, 39, 42, 0.08), 0 2px 6px -2px rgba(37, 39, 42, 0.04);
+  --shadow-xl: 0 12px 20px -5px rgba(37, 39, 42, 0.09), 0 4px 8px -4px rgba(37, 39, 42, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(232, 117, 67, 0.22);
+  --shadow-card-hover: 0 6px 16px -3px rgba(37, 39, 42, 0.10), 0 2px 4px -1px rgba(37, 39, 42, 0.04);
 
   /* Radius */
   --radius-sm: 6px;
@@ -117,13 +136,13 @@ img, svg {
 }
 
 a {
-  color: var(--emerald-700);
+  color: var(--color-primary);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
 a:hover {
-  color: var(--blue-600);
+  color: var(--color-primary-hover);
 }
 
 button {
@@ -2514,9 +2533,9 @@ input, select, textarea {
    ========================================================================== */
 
 .value-props-section {
-  background: var(--blue-50);
-  border-top: 1px solid var(--slate-200);
-  border-bottom: 1px solid var(--slate-200);
+  background: var(--color-section-bg);
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
 }
 
 .props-grid {
@@ -2770,14 +2789,14 @@ input, select, textarea {
 
 .site-footer {
   margin-top: auto;
-  background: #414A3C;
-  color: #F5F1E9;
-  border-top: 1px solid #343631;
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  border-top: 1px solid #1C1E20;
   padding: 4rem 0 2rem;
 }
 
 .site-footer .brand-logo {
-  background: #FFFEFB;
+  background: #FFFFFF;
   padding: 0.25rem 0.45rem;
   border-radius: var(--radius-md);
   display: inline-flex;
@@ -2815,14 +2834,14 @@ input, select, textarea {
 
 .footer-desc {
   font-size: 0.88rem;
-  color: rgba(245, 241, 233, 0.82);
+  color: rgba(231, 232, 234, 0.82);
   line-height: 1.6;
 }
 
 .footer-col-title {
   font-size: 0.85rem;
   font-weight: 700;
-  color: #F5F1E9;
+  color: var(--color-footer-text);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 1rem;
@@ -2837,12 +2856,12 @@ input, select, textarea {
 
 .footer-link {
   font-size: 0.875rem;
-  color: rgba(245, 241, 233, 0.88);
+  color: rgba(231, 232, 234, 0.88);
   transition: color var(--transition-fast);
 }
 
 .footer-link:hover {
-  color: #E9BD65;
+  color: var(--color-primary);
 }
 
 .footer-bottom {
@@ -2850,11 +2869,11 @@ input, select, textarea {
   align-items: center;
   justify-content: space-between;
   padding-top: 2rem;
-  border-top: 1px solid rgba(245, 241, 233, 0.16);
+  border-top: 1px solid rgba(231, 232, 234, 0.16);
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.82rem;
-  color: rgba(245, 241, 233, 0.78);
+  color: rgba(231, 232, 234, 0.78);
 }
 
 @media (max-width: 639px) {
