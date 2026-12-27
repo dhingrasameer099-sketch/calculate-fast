@@ -52,6 +52,7 @@
 /* Calculator Header */
 .calc-page-header {
   margin-bottom: 2rem;
+  text-align: center;
 }
 
 .calc-page-badge {
@@ -81,6 +82,8 @@
   font-size: 1.05rem;
   color: var(--slate-600);
   max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
   line-height: 1.5;
 }
 
