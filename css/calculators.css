@@ -87,7 +87,7 @@
 /* Two-Column Master Calculator Layout */
 .calculator-view-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
   align-items: start;
 }
@@ -347,6 +347,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 0;
 }
 
 @media (min-width: 960px) {
@@ -406,7 +407,7 @@
 
 /* Primary Result Box */
 .primary-result-box {
-  background: linear-gradient(135deg, var(--blue-50) 0%, #F0F7FF 100%);
+  background: var(--blue-50);
   border: 1px solid var(--blue-200);
   border-radius: var(--radius-lg);
   padding: 1.5rem;
@@ -1154,13 +1155,13 @@
 }
 
 .tax-recommendation-card.new-regime {
-  background: linear-gradient(135deg, rgba(239, 246, 255, 0.95) 0%, rgba(219, 234, 254, 0.6) 100%);
-  border-color: var(--blue-300);
+  background: var(--blue-50);
+  border-color: var(--blue-200);
 }
 
 .tax-recommendation-card.old-regime {
-  background: linear-gradient(135deg, rgba(236, 253, 245, 0.95) 0%, rgba(209, 250, 229, 0.6) 100%);
-  border-color: #6ee7b7;
+  background: var(--emerald-50);
+  border-color: #B7D7C8;
 }
 
 .tax-rec-icon {
@@ -1576,22 +1577,22 @@
   justify-content: center;
   gap: 0.5rem;
   padding: 0.9rem 1.5rem;
-  background: linear-gradient(135deg, var(--blue-600) 0%, var(--blue-700) 100%);
+  background: var(--blue-600);
   color: var(--white);
   border: none;
   border-radius: var(--radius-lg);
   font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+  box-shadow: var(--shadow-sm);
   transition: all var(--transition-fast);
   margin-top: 1.5rem;
   letter-spacing: -0.01em;
 }
 
 .btn-calculate:hover {
-  background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-800) 100%);
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.38);
+  background: var(--blue-700);
+  box-shadow: var(--shadow-md);
   transform: translateY(-1px);
 }
 

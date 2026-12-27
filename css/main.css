@@ -1,61 +1,62 @@
 /* ==========================================================================
-   Calculate Fast - Modern SaaS Design System
-   Color Palette: Pure White, Premium Blue (#2563EB, #1D4ED8), Slate Neutrals
-   Typography: Inter (SaaS Standard)
+   Calculate Fast - Professional Minimalism Design System
+   Color Palette: Warm White (#F5F6F4), Pure White (#FFFFFF),
+                  Deep Navy (#172B3A), Muted Teal (#397F78)
+   Typography: Inter
    ========================================================================== */
 
 :root {
-  /* Brand Blue Palette */
-  --blue-50: #EFF6FF;
-  --blue-100: #DBEAFE;
-  --blue-200: #BFDBFE;
-  --blue-300: #93C5FD;
-  --blue-400: #60A5FA;
-  --blue-500: #3B82F6;
-  --blue-600: #2563EB; /* Primary brand */
-  --blue-700: #1D4ED8; /* Hover / Accent */
-  --blue-800: #1E40AF;
-  --blue-900: #1E3A8A;
-  --blue-950: #172554;
+  /* Primary Accent: Muted Teal & Hover Scale */
+  --blue-50: #EDF4F2;
+  --blue-100: #DCE9E5;
+  --blue-200: #BDD5CE;
+  --blue-300: #8DB8AF;
+  --blue-400: #5A9991;
+  --blue-500: #397F78;
+  --blue-600: #397F78; /* Primary accent */
+  --blue-700: #2D6862; /* Hover / Active */
+  --blue-800: #24534E;
+  --blue-900: #172B3A; /* Deep navy */
+  --blue-950: #10202C;
 
-  /* Neutrals & Slate */
+  /* Neutrals, Warm Surfaces & Deep Navy Typography */
   --white: #FFFFFF;
-  --slate-50: #F8FAFC;
-  --slate-100: #F1F5F9;
-  --slate-200: #E2E8F0;
-  --slate-300: #CBD5E1;
-  --slate-400: #94A3B8;
-  --slate-500: #64748B;
-  --slate-600: #475569;
-  --slate-700: #334155;
-  --slate-800: #1E293B;
-  --slate-900: #0F172A;
+  --slate-50: #F5F6F4;  /* Main website background */
+  --slate-100: #E7ECEA; /* Secondary surface */
+  --slate-200: #E1E6E3; /* Borders */
+  --slate-300: #CFD6D2;
+  --slate-400: #7B8992;
+  --slate-500: #52616B; /* Secondary text */
+  --slate-600: #52616B; /* Secondary text */
+  --slate-700: #2C4150;
+  --slate-800: #172B3A; /* Primary body & nav text */
+  --slate-900: #172B3A; /* Primary headings */
 
   /* Accent & Semantic */
-  --emerald-50: #ECFDF5;
-  --emerald-500: #10B981;
-  --emerald-600: #059669;
-  --emerald-700: #047857;
+  --emerald-50: #EAF3EF;
+  --emerald-500: #287A57;
+  --emerald-600: #287A57; /* Success */
+  --emerald-700: #1E6144;
 
-  --amber-50: #FFFBEB;
-  --amber-500: #F59E0B;
-  --amber-600: #D97706;
+  --amber-50: #FBF6EA;
+  --amber-500: #B7791F;
+  --amber-600: #975A16;
 
-  --rose-50: #FFF1F2;
-  --rose-500: #F43F5E;
-  --rose-600: #E11D48;
+  --rose-50: #F9ECEC;
+  --rose-500: #B94B4B;
+  --rose-600: #B94B4B; /* Error */
 
-  --indigo-50: #EEF2FF;
-  --indigo-600: #4F46E5;
+  --indigo-50: #E7ECEA;
+  --indigo-600: #397F78;
 
-  /* Shadows (Modern soft SaaS) */
-  --shadow-xs: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
-  --shadow-sm: 0 1px 3px 0 rgba(15, 23, 42, 0.08), 0 1px 2px -1px rgba(15, 23, 42, 0.08);
-  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
-  --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
-  --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
-  --shadow-glow: 0 0 0 3px rgba(37, 99, 235, 0.18);
-  --shadow-card-hover: 0 12px 28px -4px rgba(37, 99, 235, 0.12), 0 4px 8px -2px rgba(15, 23, 42, 0.04);
+  /* Restrained Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(23, 43, 58, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(23, 43, 58, 0.06), 0 1px 2px -1px rgba(23, 43, 58, 0.04);
+  --shadow-md: 0 2px 6px -1px rgba(23, 43, 58, 0.06), 0 1px 3px -1px rgba(23, 43, 58, 0.04);
+  --shadow-lg: 0 6px 14px -3px rgba(23, 43, 58, 0.07), 0 2px 6px -2px rgba(23, 43, 58, 0.04);
+  --shadow-xl: 0 12px 20px -5px rgba(23, 43, 58, 0.08), 0 4px 8px -4px rgba(23, 43, 58, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(57, 127, 120, 0.2);
+  --shadow-card-hover: 0 4px 12px -2px rgba(23, 43, 58, 0.08), 0 2px 4px -1px rgba(23, 43, 58, 0.04);
 
   /* Radius */
   --radius-sm: 6px;
@@ -172,9 +173,7 @@ input, select, textarea {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--white);
   border-bottom: 1px solid var(--slate-200);
   height: var(--header-height);
   display: flex;
@@ -275,13 +274,13 @@ input, select, textarea {
 .brand-icon {
   width: 38px;
   height: 38px;
-  background: linear-gradient(135deg, var(--blue-500) 0%, var(--blue-700) 100%);
+  background: var(--blue-600);
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--white);
-  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+  box-shadow: var(--shadow-xs);
   flex-shrink: 0;
   transition: transform var(--transition-fast);
 }
@@ -1198,7 +1197,7 @@ input, select, textarea {
 
 /* Featured Card inside Mega Menu */
 .mega-featured-card {
-  background: linear-gradient(135deg, var(--blue-50) 0%, #EFF6FF 100%);
+  background: var(--blue-50);
   border: 1px solid var(--blue-200);
   border-radius: var(--radius-lg);
   padding: 1rem;
@@ -1432,7 +1431,7 @@ input, select, textarea {
   position: relative;
   padding: 2.25rem 0 1.25rem;
   overflow: visible;
-  background: radial-gradient(circle at 50% 0%, rgba(219, 234, 254, 0.45) 0%, rgba(248, 250, 252, 0) 70%);
+  background: var(--slate-50);
 }
 
 @media (max-width: 767px) {
@@ -1483,9 +1482,7 @@ input, select, textarea {
 }
 
 .hero-title-gradient {
-  background: linear-gradient(135deg, var(--blue-600) 0%, var(--indigo-600) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--blue-600);
 }
 
 .hero-subtitle {
@@ -1931,7 +1928,7 @@ input, select, textarea {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--blue-500), var(--blue-700));
+  background: var(--blue-600);
   opacity: 0;
   transition: opacity var(--transition-fast);
 }
@@ -3283,8 +3280,8 @@ input, select, textarea {
 .faq-help-card {
   margin-top: 3rem;
   padding: 2rem;
-  background: linear-gradient(135deg, var(--slate-50) 0%, #EFF6FF 100%);
-  border: 1px solid var(--blue-100);
+  background: var(--white);
+  border: 1px solid var(--slate-200);
   border-radius: var(--radius-xl);
   display: flex;
   align-items: center;
