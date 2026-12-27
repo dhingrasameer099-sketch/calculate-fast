@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" fill="none">
+  <rect width="260" height="64" fill="#FFFFFF"/>
+
+  <!-- Single-Colour Monochrome Mark -->
+  <g transform="translate(12, 12)">
+    <rect x="0" y="0" width="40" height="40" rx="9" fill="#000000"/>
+    <path d="M21 11 H13 C11.343 11 10 12.343 10 14 V26 C10 27.657 11.343 29 13 29 H21" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M18 17.5 H30.5 L27.5 21 H18 Z" fill="#FFFFFF"/>
+    <rect x="18" y="23.5" width="10" height="3.5" fill="#FFFFFF"/>
+  </g>
+
+  <text x="66" y="38.5" font-family="'Inter', 'Plus Jakarta Sans', 'Avenir Next', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.4" fill="#000000">
+    CALCULATE FAST
+  </text>
+</svg>
