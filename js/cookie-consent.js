@@ -241,6 +241,17 @@
   };
 
   const injectFooterTrigger = () => {
+    const legalLinks = document.querySelector('.footer-legal-links');
+    if (legalLinks && !document.getElementById('cfFooterCookiePrefs')) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.id = 'cfFooterCookiePrefs';
+      btn.className = 'footer-link cf-cookie-prefs-trigger';
+      btn.textContent = 'Cookie Preferences';
+      btn.setAttribute('data-open-cookie-preferences', 'true');
+      legalLinks.appendChild(btn);
+    }
+
     document.addEventListener('click', (e) => {
       const trigger = e.target.closest('[data-open-cookie-preferences]');
       if (trigger) {

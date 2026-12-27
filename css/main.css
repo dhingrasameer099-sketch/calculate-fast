@@ -2880,12 +2880,13 @@ input, select, textarea {
 .footer-legal-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.1rem;
   flex-wrap: nowrap;
 }
 
 .footer-legal-links .footer-link {
   white-space: nowrap;
+  font-size: 0.82rem;
 }
 
 @media (max-width: 639px) {
