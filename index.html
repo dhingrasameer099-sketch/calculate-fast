@@ -502,110 +502,160 @@
   <main id="appMain">
     <!-- VIEW 1: HOME -->
     <div id="viewHome">
-      <!-- Hero Section (Tightened & Highly Engaging) -->
+      <!-- Hero Section (Two-Column Professional Minimalist Layout) -->
       <section class="hero-section">
         <div class="container">
-          <div class="hero-inner">
-            <div class="hero-pill">
-              <span class="hero-pill-sparkle">⚡</span>
-              <span>Fast, Accurate Calculations in Milliseconds</span>
-            </div>
+          <div class="hero-grid">
+            <!-- Left Column: Copy, Search & Popular Searches -->
+            <div class="hero-content-col">
+              <div class="hero-eyebrow">FREE ONLINE CALCULATORS</div>
 
-            <h1 class="hero-title">
-              Instant, accurate online calculators <br>
-              <span class="hero-title-gradient">fast, free & client-side.</span>
-            </h1>
+              <h1 class="hero-title">Smart Calculations. Simple Solutions.</h1>
 
-            <p class="hero-subtitle">
-              Built for precision and performance, our online calculators combine intuitive controls, clean Inter typography, live mathematical insights, and seamless browser-based processing for an effortless calculation experience.
-            </p>
+              <h2 class="hero-subheading">All Your Online Calculators in One Place</h2>
 
-            <!-- Prominent Hero Search Box with Instant Autocomplete -->
-            <div class="hero-search-wrapper" id="heroSearchWrapper">
-              <div class="hero-search-box" id="heroSearchBox">
-                <svg class="hero-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <input type="text" id="heroSearchInput" class="hero-search-input" placeholder="Search mortgage, SIP, income tax, loan EMI, BMI, percentage, unit converter..." autocomplete="off" spellcheck="false" aria-label="Search all calculators">
-                <button type="button" class="hero-search-clear" id="heroSearchClear" style="display:none;" aria-label="Clear search input">✕</button>
-                <div class="hero-search-kbd-hint"><kbd>Ctrl+K</kbd></div>
-                <button type="button" class="hero-search-btn" id="heroSearchBtn" aria-label="Search calculators">
-                  <span>Search</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                </button>
-              </div>
+              <p class="hero-subtitle">
+                Calculate faster and make informed decisions with easy-to-use calculators for finance, mathematics, health, conversions and everyday needs.
+              </p>
 
-              <!-- Hero Autocomplete Dropdown -->
-              <div class="hero-search-dropdown" id="heroSearchDropdown" style="display:none;">
-                <div class="hero-search-filter-row" id="heroSearchFilters">
-                  <button type="button" class="search-filter-tag active" data-cat="all">All (22+)</button>
-                  <button type="button" class="search-filter-tag" data-cat="financial">💰 Financial</button>
-                  <button type="button" class="search-filter-tag" data-cat="math">📐 Math</button>
-                  <button type="button" class="search-filter-tag" data-cat="health">🏃 Health</button>
-                  <button type="button" class="search-filter-tag" data-cat="converters">🔄 Converters</button>
-                  <button type="button" class="search-filter-tag" data-cat="tools">🛠️ Tools</button>
+              <!-- Prominent Hero Search Box with Instant Autocomplete -->
+              <div class="hero-search-wrapper" id="heroSearchWrapper">
+                <div class="hero-search-box" id="heroSearchBox">
+                  <svg class="hero-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <label for="heroSearchInput" class="sr-only">Search online calculators</label>
+                  <input type="text" id="heroSearchInput" class="hero-search-input" placeholder="Search for a calculator (e.g. SIP, Income Tax, Age, Percentage)..." autocomplete="off" spellcheck="false" aria-label="Search for a calculator">
+                  <button type="button" class="hero-search-clear" id="heroSearchClear" style="display:none;" aria-label="Clear search input">✕</button>
+                  <div class="hero-search-kbd-hint"><kbd>Ctrl+K</kbd></div>
+                  <button type="button" class="hero-search-btn" id="heroSearchBtn" aria-label="Search calculators">
+                    <span>Search</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                  </button>
                 </div>
 
-                <!-- Quick Suggestions Strip (shown when query is empty) -->
-                <div class="hero-search-quick-suggestions" id="heroQuickSuggestions">
-                  <div class="hero-suggestion-label">🔥 Popular:</div>
-                  <div class="hero-suggestion-chips">
-                    <button type="button" class="hero-suggestion-chip" data-search="SIP">SIP</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="Income Tax">Income Tax</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="Home Loan">Mortgage EMI</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="Loan EMI">Loan EMI</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="Standard Tape">Tape</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="BMI">BMI</button>
-                    <button type="button" class="hero-suggestion-chip" data-search="Unit Converter">Unit Converter</button>
+                <!-- Hero Autocomplete Dropdown -->
+                <div class="hero-search-dropdown" id="heroSearchDropdown" style="display:none;">
+                  <div class="hero-search-filter-row" id="heroSearchFilters">
+                    <button type="button" class="search-filter-tag active" data-cat="all">All (22+)</button>
+                    <button type="button" class="search-filter-tag" data-cat="financial">Financial</button>
+                    <button type="button" class="search-filter-tag" data-cat="math">Math</button>
+                    <button type="button" class="search-filter-tag" data-cat="health">Health</button>
+                    <button type="button" class="search-filter-tag" data-cat="converters">Converters</button>
+                    <button type="button" class="search-filter-tag" data-cat="tools">Tools</button>
+                  </div>
+
+                  <!-- Quick Suggestions Strip (shown when query is empty) -->
+                  <div class="hero-search-quick-suggestions" id="heroQuickSuggestions">
+                    <div class="hero-suggestion-label">Popular:</div>
+                    <div class="hero-suggestion-chips">
+                      <button type="button" class="hero-suggestion-chip" data-search="SIP">SIP</button>
+                      <button type="button" class="hero-suggestion-chip" data-search="Income Tax">Income Tax</button>
+                      <button type="button" class="hero-suggestion-chip" data-search="Age">Age</button>
+                      <button type="button" class="hero-suggestion-chip" data-search="Percentage">Percentage</button>
+                      <button type="button" class="hero-suggestion-chip" data-search="Mortgage">Mortgage</button>
+                      <button type="button" class="hero-suggestion-chip" data-search="BMI">BMI</button>
+                    </div>
+                  </div>
+
+                  <!-- Live Search Results List -->
+                  <div class="hero-search-results-list" id="heroSearchResults"></div>
+
+                  <div class="hero-search-dropdown-footer">
+                    <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
+                    <span><kbd>ESC</kbd> to close</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Popular Searches -->
+              <div class="hero-quick-tags">
+                <span class="trending-label">Popular Searches:</span>
+                <a href="/sip-calculator" class="hero-tag-link">SIP Calculator</a>
+                <a href="/income-tax" class="hero-tag-link">Income Tax</a>
+                <a href="/age-calculator" class="hero-tag-link">Age Calculator</a>
+                <a href="/percentage-calculator" class="hero-tag-link">Percentage Calculator</a>
+                <a href="/mortgage-calculator" class="hero-tag-link">Mortgage Calculator</a>
+              </div>
+            </div>
+
+            <!-- Right Column: Clean Product UI Visual -->
+            <div class="hero-visual-col" aria-hidden="true">
+              <div class="hero-ui-preview">
+                <div class="hero-ui-card hero-ui-card-main">
+                  <div class="hero-ui-card-head">
+                    <span class="hero-ui-badge">SIP Return Preview</span>
+                    <span class="hero-ui-meta">15 Yrs · 12% p.a.</span>
+                  </div>
+                  <div class="hero-ui-figure">₹50,45,760</div>
+                  <div class="hero-ui-subrow">
+                    <span>Invested: <strong>₹18,00,000</strong></span>
+                    <span class="hero-ui-gain">+₹32,45,760</span>
+                  </div>
+                  <div class="hero-ui-bar">
+                    <span class="hero-ui-bar-invested" style="width:36%;"></span>
+                    <span class="hero-ui-bar-gain" style="width:64%;"></span>
                   </div>
                 </div>
 
-                <!-- Live Search Results List -->
-                <div class="hero-search-results-list" id="heroSearchResults"></div>
-
-                <div class="hero-search-dropdown-footer">
-                  <span>Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to select</span>
-                  <span><kbd>ESC</kbd> to close</span>
+                <div class="hero-ui-subgrid">
+                  <div class="hero-ui-card hero-ui-card-mini">
+                    <span class="hero-ui-mini-label">Percentage</span>
+                    <strong class="hero-ui-mini-val">24.5%</strong>
+                    <span class="hero-ui-mini-note">Instant ratio</span>
+                  </div>
+                  <div class="hero-ui-card hero-ui-card-mini">
+                    <span class="hero-ui-mini-label">Precision Mode</span>
+                    <div class="hero-ui-ops">
+                      <span>+</span><span>−</span><span>×</span><span>÷</span>
+                    </div>
+                    <span class="hero-ui-mini-note">Client-side math</span>
+                  </div>
                 </div>
               </div>
             </div>
-
-            <!-- Balanced Symmetrical Trending Chips -->
-            <div class="hero-quick-tags">
-              <span class="trending-label">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.556 7.847c-.504-.54-1.218-.847-1.956-.847-1.12 0-2.128.694-2.52 1.736-.392-1.042-1.4-1.736-2.52-1.736-.738 0-1.452.307-1.956.847C7.96 8.536 7.6 9.49 7.6 10.5c0 3.2 4.4 7.5 4.4 7.5s4.4-4.3 4.4-7.5c0-1.01-.36-1.964-1.004-2.653z"/></svg>
-                Trending:
-              </span>
-              <a href="/sip-calculator" class="hero-tag-link"><span>📈</span> SIP Planner</a>
-              <a href="/income-tax" class="hero-tag-link"><span>📋</span> Income Tax</a>
-              <a href="/mortgage-calculator" class="hero-tag-link"><span>🏠</span> Home Loan</a>
-              <a href="/loan-calculator" class="hero-tag-link"><span>💳</span> Loan EMI</a>
-              <a href="/standard-calculator" class="hero-tag-link"><span>🧮</span> Standard Tape</a>
-              <a href="#/calculator/bmi" class="hero-tag-link"><span>⚖️</span> BMI Tracker</a>
-              <a href="/length-converter" class="hero-tag-link"><span>📏</span> Length Converter</a>
-            </div>
-
-            <!-- Trust Bar (100% Accurate, Verifiable Indicators) -->
-            <div class="hero-trust-bar">
-              <div class="trust-item">
-                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Runs 100% In Your Browser</span>
-              </div>
-              <div class="trust-item">
-                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Standard Mathematical Formulas</span>
-              </div>
-              <div class="trust-item">
-                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>100% Free Forever</span>
-              </div>
-              <div class="trust-item">
-                <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Instant Real-Time Results</span>
-              </div>
-            </div>
           </div>
+
+          <!-- Compact Category Shortcuts -->
+          <nav class="hero-category-shortcuts" aria-label="Calculator Categories">
+            <a href="/category-financial" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </span>
+              <span>Financial Calculators</span>
+            </a>
+            <a href="/category-math" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="8" y1="12" x2="16" y2="12"></line><line x1="8" y1="17" x2="12" y2="17"></line></svg>
+              </span>
+              <span>Math Calculators</span>
+            </a>
+            <a href="/category-health" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+              </span>
+              <span>Health Calculators</span>
+            </a>
+            <a href="/#/category/datetime" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </span>
+              <span>Date &amp; Time</span>
+            </a>
+            <a href="/category-converters" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+              </span>
+              <span>Unit Converters</span>
+            </a>
+            <a href="/category-tools" class="hero-cat-shortcut">
+              <span class="hero-cat-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </span>
+              <span>Other Tools</span>
+            </a>
+          </nav>
         </div>
       </section>
 
