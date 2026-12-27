@@ -1,64 +1,64 @@
 /* ==========================================================================
-   Calculate Fast - Bright Lavender & Indigo Design System
-   Color Palette: Bright Lavender-White (#F7F8FF), Pure White (#FFFFFF),
-                  Light Indigo (#E9EDFF), Soft Blue (#E8F3FF),
-                  Deep Blue-Black (#272B48), Vibrant Indigo (#4056D8),
-                  Electric Blue (#2685D9), Violet (#7656D6)
+   Calculate Fast - Modern Editorial + Earthy Luxury Design System
+   Palette: Warm Ivory (#F5F1E9), Stone Beige (#E8E1D5), Sage (#DCE5D5),
+            Olive (#71865B), Terracotta (#D98261), Muted Amber (#E9BD65),
+            Charcoal (#343631), Warm Grey (#6D6B63), Soft Ivory (#FFFEFB),
+            Warm Neutral (#E4DED2), Deep Olive Footer (#414A3C)
    Typography: Inter
    ========================================================================== */
 
 :root {
-  /* Primary & Supporting Accents */
-  --blue-50: #E8F3FF;  /* Soft blue surface */
-  --blue-100: #E9EDFF; /* Light indigo alternate surface */
-  --blue-200: #CFD6F6;
-  --blue-300: #A5B4F3;
-  --blue-400: #6C7EE5;
-  --blue-500: #4056D8;
-  --blue-600: #4056D8; /* Primary accent: Vibrant indigo */
-  --blue-700: #2685D9; /* Secondary accent: Electric blue */
-  --blue-800: #2F42B5;
-  --blue-900: #272B48; /* Main headings: Deep blue-black */
-  --blue-950: #1B1F36;
+  /* Primary & Supporting Earthy Accents */
+  --blue-50: #DCE5D5;  /* Sage soft green background */
+  --blue-100: #E8E1D5; /* Stone Beige secondary background */
+  --blue-200: #E4DED2; /* Warm Neutral border */
+  --blue-300: #D5CEC0;
+  --blue-400: #E0987C;
+  --blue-500: #D98261; /* Terracotta */
+  --blue-600: #D98261; /* Primary accent: Terracotta */
+  --blue-700: #B96647; /* Hover / Active Terracotta */
+  --blue-800: #995035;
+  --blue-900: #414A3C; /* Deep Olive */
+  --blue-950: #343631; /* Charcoal */
 
-  /* Neutrals, Lavender Surfaces & Deep Blue-Black Typography */
-  --white: #FFFFFF;
-  --slate-50: #F7F8FF;  /* Main website background: Bright lavender-white */
-  --slate-100: #E9EDFF; /* Alternate sections: Light indigo */
-  --slate-200: #E2E6F2; /* Borders: Pale lavender-grey */
-  --slate-300: #CFD5E6;
-  --slate-400: #8790A6;
-  --slate-500: #606982; /* Body text: Slate */
-  --slate-600: #606982; /* Body text: Slate */
-  --slate-700: #3E4563;
-  --slate-800: #272B48; /* Deep blue-black */
-  --slate-900: #272B48; /* Main headings */
+  /* Warm Neutrals & Charcoal Typography */
+  --white: #FFFEFB;    /* Soft Ivory card surfaces */
+  --slate-50: #F5F1E9; /* Warm Ivory primary background */
+  --slate-100: #E8E1D5;/* Stone Beige secondary background */
+  --slate-200: #E4DED2;/* Warm Neutral borders */
+  --slate-300: #D5CEC0;
+  --slate-400: #8D897E;
+  --slate-500: #6D6B63;/* Warm Grey body text */
+  --slate-600: #6D6B63;/* Warm Grey body text */
+  --slate-700: #4B4A43;
+  --slate-800: #343631;/* Charcoal */
+  --slate-900: #343631;/* Charcoal headings */
 
   /* Accent & Semantic */
-  --emerald-50: #EAF6F0;
-  --emerald-500: #287A57;
-  --emerald-600: #287A57;
-  --emerald-700: #1E6144;
+  --emerald-50: #DCE5D5; /* Sage */
+  --emerald-500: #71865B;/* Olive */
+  --emerald-600: #71865B;/* Olive accent green */
+  --emerald-700: #596B46;
 
-  --amber-50: #FBF6EA;
-  --amber-500: #B7791F;
-  --amber-600: #975A16;
+  --amber-50: #FBF4E2;
+  --amber-500: #E9BD65;  /* Muted Amber secondary accent */
+  --amber-600: #C99C42;
 
   --rose-50: #FBEFEF;
   --rose-500: #B94B4B;
   --rose-600: #B94B4B;
 
-  --indigo-50: #E9EDFF;
-  --indigo-600: #7656D6; /* Supporting accent: Violet */
+  --indigo-50: #DCE5D5;
+  --indigo-600: #71865B;
 
-  /* Restrained Shadows */
-  --shadow-xs: 0 1px 2px 0 rgba(39, 43, 72, 0.04);
-  --shadow-sm: 0 1px 3px 0 rgba(39, 43, 72, 0.06), 0 1px 2px -1px rgba(39, 43, 72, 0.04);
-  --shadow-md: 0 2px 6px -1px rgba(39, 43, 72, 0.06), 0 1px 3px -1px rgba(39, 43, 72, 0.04);
-  --shadow-lg: 0 6px 14px -3px rgba(39, 43, 72, 0.07), 0 2px 6px -2px rgba(39, 43, 72, 0.04);
-  --shadow-xl: 0 12px 20px -5px rgba(39, 43, 72, 0.08), 0 4px 8px -4px rgba(39, 43, 72, 0.04);
-  --shadow-glow: 0 0 0 3px rgba(64, 86, 216, 0.18);
-  --shadow-card-hover: 0 6px 16px -3px rgba(64, 86, 216, 0.12), 0 2px 4px -1px rgba(39, 43, 72, 0.04);
+  /* Restrained Editorial Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(52, 54, 49, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(52, 54, 49, 0.06), 0 1px 2px -1px rgba(52, 54, 49, 0.04);
+  --shadow-md: 0 2px 6px -1px rgba(52, 54, 49, 0.07), 0 1px 3px -1px rgba(52, 54, 49, 0.04);
+  --shadow-lg: 0 6px 14px -3px rgba(52, 54, 49, 0.08), 0 2px 6px -2px rgba(52, 54, 49, 0.04);
+  --shadow-xl: 0 12px 20px -5px rgba(52, 54, 49, 0.09), 0 4px 8px -4px rgba(52, 54, 49, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(217, 130, 97, 0.22);
+  --shadow-card-hover: 0 6px 16px -3px rgba(65, 74, 60, 0.10), 0 2px 4px -1px rgba(52, 54, 49, 0.04);
 
   /* Radius */
   --radius-sm: 6px;
@@ -117,7 +117,7 @@ img, svg {
 }
 
 a {
-  color: var(--blue-700);
+  color: var(--emerald-700);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
@@ -1478,12 +1478,12 @@ input, select, textarea {
 
 .hero-gradient-card {
   position: relative;
-  background: linear-gradient(135deg, #292C85 0%, #253F9C 52%, #40329A 100%);
+  background: linear-gradient(135deg, #414A3C 0%, #4C5745 60%, #58654F 100%);
   border-radius: 28px;
   padding: 4rem 2rem 3.5rem;
-  color: var(--white);
+  color: #F5F1E9;
   text-align: center;
-  box-shadow: 0 18px 40px -16px rgba(41, 44, 133, 0.35);
+  box-shadow: 0 18px 40px -18px rgba(52, 54, 49, 0.28);
   overflow: visible;
 }
 
@@ -1538,10 +1538,10 @@ input, select, textarea {
   display: inline-flex;
   align-items: center;
   padding: 0.32rem 0.9rem;
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(233, 189, 101, 0.16);
+  border: 1px solid rgba(233, 189, 101, 0.38);
   border-radius: var(--radius-full);
-  color: var(--white);
+  color: #F5F1E9;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1597,23 +1597,23 @@ input, select, textarea {
 }
 
 .hero-pill-btn-primary {
-  background: var(--white);
-  color: #292C85;
+  background: #FFFEFB;
+  color: #343631;
 }
 
 .hero-pill-btn-primary:hover {
-  background: #F5F6F4;
+  background: #E8E1D5;
   transform: translateY(-1px);
 }
 
 .hero-pill-btn-secondary {
-  background: rgba(255, 255, 255, 0.14);
-  color: var(--white);
-  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(245, 241, 233, 0.14);
+  color: #F5F1E9;
+  border: 1px solid rgba(245, 241, 233, 0.34);
 }
 
 .hero-pill-btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(245, 241, 233, 0.22);
   transform: translateY(-1px);
 }
 
@@ -1696,16 +1696,17 @@ input, select, textarea {
 }
 
 .hero-search-box:focus-within {
-  border-color: #5665D8;
-  box-shadow: 0 0 0 4px rgba(86, 101, 216, 0.28), 0 14px 30px -8px rgba(16, 24, 64, 0.32);
+  border-color: #D98261;
+  box-shadow: 0 0 0 4px rgba(217, 130, 97, 0.24), 0 14px 30px -8px rgba(52, 54, 49, 0.25);
 }
 
 .hero-search-box .hero-search-btn {
-  background: #5665D8;
+  background: #D98261;
+  color: #FFFEFB;
 }
 
 .hero-search-box .hero-search-btn:hover {
-  background: #40329A;
+  background: #B96647;
 }
 
 .hero-search-icon {
@@ -2769,9 +2770,18 @@ input, select, textarea {
 
 .site-footer {
   margin-top: auto;
-  background: var(--slate-100);
-  border-top: 1px solid var(--slate-200);
+  background: #414A3C;
+  color: #F5F1E9;
+  border-top: 1px solid #343631;
   padding: 4rem 0 2rem;
+}
+
+.site-footer .brand-logo {
+  background: #FFFEFB;
+  padding: 0.25rem 0.45rem;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  width: fit-content;
 }
 
 .footer-grid {
@@ -2805,14 +2815,14 @@ input, select, textarea {
 
 .footer-desc {
   font-size: 0.88rem;
-  color: var(--slate-500);
+  color: rgba(245, 241, 233, 0.82);
   line-height: 1.6;
 }
 
 .footer-col-title {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--slate-900);
+  color: #F5F1E9;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 1rem;
@@ -2827,12 +2837,12 @@ input, select, textarea {
 
 .footer-link {
   font-size: 0.875rem;
-  color: var(--slate-600);
+  color: rgba(245, 241, 233, 0.88);
   transition: color var(--transition-fast);
 }
 
 .footer-link:hover {
-  color: var(--blue-600);
+  color: #E9BD65;
 }
 
 .footer-bottom {
@@ -2840,11 +2850,11 @@ input, select, textarea {
   align-items: center;
   justify-content: space-between;
   padding-top: 2rem;
-  border-top: 1px solid var(--slate-200);
+  border-top: 1px solid rgba(245, 241, 233, 0.16);
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.82rem;
-  color: var(--slate-500);
+  color: rgba(245, 241, 233, 0.78);
 }
 
 @media (max-width: 639px) {
