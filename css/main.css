@@ -1497,12 +1497,13 @@ input, select, textarea {
 
 .hero-gradient-card {
   position: relative;
-  background: linear-gradient(135deg, #414A3C 0%, #4C5745 60%, #58654F 100%);
+  background: linear-gradient(135deg, #25272A 0%, #32353A 55%, #3E4248 100%);
+  border: 1px solid #3E4248;
   border-radius: 28px;
   padding: 4rem 2rem 3.5rem;
-  color: #F5F1E9;
+  color: #E7E8EA;
   text-align: center;
-  box-shadow: 0 18px 40px -18px rgba(52, 54, 49, 0.28);
+  box-shadow: 0 18px 40px -18px rgba(37, 39, 42, 0.32);
   overflow: visible;
 }
 
@@ -1557,10 +1558,10 @@ input, select, textarea {
   display: inline-flex;
   align-items: center;
   padding: 0.32rem 0.9rem;
-  background: rgba(233, 189, 101, 0.16);
-  border: 1px solid rgba(233, 189, 101, 0.38);
+  background: rgba(232, 117, 67, 0.16);
+  border: 1px solid rgba(232, 117, 67, 0.42);
   border-radius: var(--radius-full);
-  color: #F5F1E9;
+  color: #F7F7F6;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1616,23 +1617,23 @@ input, select, textarea {
 }
 
 .hero-pill-btn-primary {
-  background: #FFFEFB;
-  color: #343631;
+  background: #E87543;
+  color: #FFFFFF;
 }
 
 .hero-pill-btn-primary:hover {
-  background: #E8E1D5;
+  background: #C95C32;
   transform: translateY(-1px);
 }
 
 .hero-pill-btn-secondary {
-  background: rgba(245, 241, 233, 0.14);
-  color: #F5F1E9;
-  border: 1px solid rgba(245, 241, 233, 0.34);
+  background: rgba(247, 247, 246, 0.12);
+  color: #E7E8EA;
+  border: 1px solid rgba(231, 232, 234, 0.32);
 }
 
 .hero-pill-btn-secondary:hover {
-  background: rgba(245, 241, 233, 0.22);
+  background: rgba(247, 247, 246, 0.20);
   transform: translateY(-1px);
 }
 
@@ -1715,17 +1716,17 @@ input, select, textarea {
 }
 
 .hero-search-box:focus-within {
-  border-color: #D98261;
-  box-shadow: 0 0 0 4px rgba(217, 130, 97, 0.24), 0 14px 30px -8px rgba(52, 54, 49, 0.25);
+  border-color: #E87543;
+  box-shadow: 0 0 0 4px rgba(232, 117, 67, 0.24), 0 14px 30px -8px rgba(37, 39, 42, 0.25);
 }
 
 .hero-search-box .hero-search-btn {
-  background: #D98261;
-  color: #FFFEFB;
+  background: #E87543;
+  color: #FFFFFF;
 }
 
 .hero-search-box .hero-search-btn:hover {
-  background: #B96647;
+  background: #C95C32;
 }
 
 .hero-search-icon {
