@@ -1,62 +1,64 @@
 /* ==========================================================================
-   Calculate Fast - Professional Minimalism Design System
-   Color Palette: Warm White (#F5F6F4), Pure White (#FFFFFF),
-                  Deep Navy (#172B3A), Muted Teal (#397F78)
+   Calculate Fast - Bright Lavender & Indigo Design System
+   Color Palette: Bright Lavender-White (#F7F8FF), Pure White (#FFFFFF),
+                  Light Indigo (#E9EDFF), Soft Blue (#E8F3FF),
+                  Deep Blue-Black (#272B48), Vibrant Indigo (#4056D8),
+                  Electric Blue (#2685D9), Violet (#7656D6)
    Typography: Inter
    ========================================================================== */
 
 :root {
-  /* Primary Accent: Muted Teal & Hover Scale */
-  --blue-50: #EDF4F2;
-  --blue-100: #DCE9E5;
-  --blue-200: #BDD5CE;
-  --blue-300: #8DB8AF;
-  --blue-400: #5A9991;
-  --blue-500: #397F78;
-  --blue-600: #397F78; /* Primary accent */
-  --blue-700: #2D6862; /* Hover / Active */
-  --blue-800: #24534E;
-  --blue-900: #172B3A; /* Deep navy */
-  --blue-950: #10202C;
+  /* Primary & Supporting Accents */
+  --blue-50: #E8F3FF;  /* Soft blue surface */
+  --blue-100: #E9EDFF; /* Light indigo alternate surface */
+  --blue-200: #CFD6F6;
+  --blue-300: #A5B4F3;
+  --blue-400: #6C7EE5;
+  --blue-500: #4056D8;
+  --blue-600: #4056D8; /* Primary accent: Vibrant indigo */
+  --blue-700: #2685D9; /* Secondary accent: Electric blue */
+  --blue-800: #2F42B5;
+  --blue-900: #272B48; /* Main headings: Deep blue-black */
+  --blue-950: #1B1F36;
 
-  /* Neutrals, Warm Surfaces & Deep Navy Typography */
+  /* Neutrals, Lavender Surfaces & Deep Blue-Black Typography */
   --white: #FFFFFF;
-  --slate-50: #F5F6F4;  /* Main website background */
-  --slate-100: #E7ECEA; /* Secondary surface */
-  --slate-200: #E1E6E3; /* Borders */
-  --slate-300: #CFD6D2;
-  --slate-400: #7B8992;
-  --slate-500: #52616B; /* Secondary text */
-  --slate-600: #52616B; /* Secondary text */
-  --slate-700: #2C4150;
-  --slate-800: #172B3A; /* Primary body & nav text */
-  --slate-900: #172B3A; /* Primary headings */
+  --slate-50: #F7F8FF;  /* Main website background: Bright lavender-white */
+  --slate-100: #E9EDFF; /* Alternate sections: Light indigo */
+  --slate-200: #E2E6F2; /* Borders: Pale lavender-grey */
+  --slate-300: #CFD5E6;
+  --slate-400: #8790A6;
+  --slate-500: #606982; /* Body text: Slate */
+  --slate-600: #606982; /* Body text: Slate */
+  --slate-700: #3E4563;
+  --slate-800: #272B48; /* Deep blue-black */
+  --slate-900: #272B48; /* Main headings */
 
   /* Accent & Semantic */
-  --emerald-50: #EAF3EF;
+  --emerald-50: #EAF6F0;
   --emerald-500: #287A57;
-  --emerald-600: #287A57; /* Success */
+  --emerald-600: #287A57;
   --emerald-700: #1E6144;
 
   --amber-50: #FBF6EA;
   --amber-500: #B7791F;
   --amber-600: #975A16;
 
-  --rose-50: #F9ECEC;
+  --rose-50: #FBEFEF;
   --rose-500: #B94B4B;
-  --rose-600: #B94B4B; /* Error */
+  --rose-600: #B94B4B;
 
-  --indigo-50: #E7ECEA;
-  --indigo-600: #397F78;
+  --indigo-50: #E9EDFF;
+  --indigo-600: #7656D6; /* Supporting accent: Violet */
 
   /* Restrained Shadows */
-  --shadow-xs: 0 1px 2px 0 rgba(23, 43, 58, 0.04);
-  --shadow-sm: 0 1px 3px 0 rgba(23, 43, 58, 0.06), 0 1px 2px -1px rgba(23, 43, 58, 0.04);
-  --shadow-md: 0 2px 6px -1px rgba(23, 43, 58, 0.06), 0 1px 3px -1px rgba(23, 43, 58, 0.04);
-  --shadow-lg: 0 6px 14px -3px rgba(23, 43, 58, 0.07), 0 2px 6px -2px rgba(23, 43, 58, 0.04);
-  --shadow-xl: 0 12px 20px -5px rgba(23, 43, 58, 0.08), 0 4px 8px -4px rgba(23, 43, 58, 0.04);
-  --shadow-glow: 0 0 0 3px rgba(57, 127, 120, 0.2);
-  --shadow-card-hover: 0 4px 12px -2px rgba(23, 43, 58, 0.08), 0 2px 4px -1px rgba(23, 43, 58, 0.04);
+  --shadow-xs: 0 1px 2px 0 rgba(39, 43, 72, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(39, 43, 72, 0.06), 0 1px 2px -1px rgba(39, 43, 72, 0.04);
+  --shadow-md: 0 2px 6px -1px rgba(39, 43, 72, 0.06), 0 1px 3px -1px rgba(39, 43, 72, 0.04);
+  --shadow-lg: 0 6px 14px -3px rgba(39, 43, 72, 0.07), 0 2px 6px -2px rgba(39, 43, 72, 0.04);
+  --shadow-xl: 0 12px 20px -5px rgba(39, 43, 72, 0.08), 0 4px 8px -4px rgba(39, 43, 72, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(64, 86, 216, 0.18);
+  --shadow-card-hover: 0 6px 16px -3px rgba(64, 86, 216, 0.12), 0 2px 4px -1px rgba(39, 43, 72, 0.04);
 
   /* Radius */
   --radius-sm: 6px;
@@ -115,13 +117,13 @@ img, svg {
 }
 
 a {
-  color: var(--blue-600);
+  color: var(--blue-700);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
 a:hover {
-  color: var(--blue-700);
+  color: var(--blue-600);
 }
 
 button {
@@ -2314,7 +2316,7 @@ input, select, textarea {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: var(--slate-50);
+  background: var(--slate-100);
   border: 1px solid var(--slate-200);
   border-radius: var(--radius-xl);
   padding: 1.35rem 1.5rem;
@@ -2511,7 +2513,7 @@ input, select, textarea {
    ========================================================================== */
 
 .value-props-section {
-  background: var(--white);
+  background: var(--blue-50);
   border-top: 1px solid var(--slate-200);
   border-bottom: 1px solid var(--slate-200);
 }
@@ -2767,7 +2769,7 @@ input, select, textarea {
 
 .site-footer {
   margin-top: auto;
-  background: var(--white);
+  background: var(--slate-100);
   border-top: 1px solid var(--slate-200);
   padding: 4rem 0 2rem;
 }
