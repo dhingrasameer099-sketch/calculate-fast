@@ -35,7 +35,7 @@ const AppRouter = {
     if (!cleanHash || cleanHash === '') {
       // Home Route
       this.activeView = 'home';
-      document.title = 'Calculate Fast - Modern, Instant & Free Online Calculators';
+      document.title = 'Free Online Calculators for Everyday Calculations';
       if (homeView) {
         homeView.style.display = 'block';
         this.renderHome();
