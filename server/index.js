@@ -30,7 +30,7 @@ function serveStatic(req, res, urlObj) {
     '/privacy-policy': '/privacy.html',
     '/terms-and-conditions': '/terms.html',
     '/disclaimer': '/disclaimer.html',
-    '/calculator-blog': '/blog.html',
+    '/blog': '/blog.html',
     '/calculator-categories': '/categories.html',
     '/currency-converter': '/currency.html',
   };

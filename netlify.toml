@@ -77,15 +77,15 @@
   status = 200
 
 [[redirects]]
-  from = "/blog"
-  to = "/calculator-blog"
+  from = "/calculator-blog"
+  to = "/blog"
   status = 301
 [[redirects]]
   from = "/blog.html"
-  to = "/calculator-blog"
+  to = "/blog"
   status = 301
 [[redirects]]
-  from = "/calculator-blog"
+  from = "/blog"
   to = "/blog.html"
   status = 200
 
