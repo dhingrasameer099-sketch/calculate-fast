@@ -991,7 +991,7 @@ const AppRouter = {
         </div>
       `;
     } else if (pageKey === 'terms') {
-      document.title = 'Terms and Conditions - Calculate Fast';
+      document.title = 'Terms and Conditions | Calculate Fast';
       container.innerHTML = `
         <div class="breadcrumbs">
           <a href="#/" class="breadcrumb-link">Home</a>
