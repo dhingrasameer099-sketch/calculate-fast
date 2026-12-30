@@ -357,7 +357,7 @@ const AppRouter = {
     if (!container) return;
 
     if (pageKey === 'about') {
-      document.title = 'About Us - Calculate Fast | Modern & Accurate Calculation Suite';
+      document.title = 'About Us – Your Free Online Calculator Website | Calculate Fast';
       container.innerHTML = `
         <div class="breadcrumbs">
           <a href="#/" class="breadcrumb-link">Home</a>
