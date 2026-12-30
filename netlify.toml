@@ -64,15 +64,15 @@
   status = 200
 
 [[redirects]]
-  from = "/disclaimer"
-  to = "/legal-disclaimer"
+  from = "/legal-disclaimer"
+  to = "/disclaimer"
   status = 301
 [[redirects]]
   from = "/disclaimer.html"
-  to = "/legal-disclaimer"
+  to = "/disclaimer"
   status = 301
 [[redirects]]
-  from = "/legal-disclaimer"
+  from = "/disclaimer"
   to = "/disclaimer.html"
   status = 200
 
