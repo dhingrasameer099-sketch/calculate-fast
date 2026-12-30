@@ -591,7 +591,7 @@ const AppRouter = {
 
       this.bindContactForm();
     } else if (pageKey === 'disclaimer') {
-      document.title = 'Online Calculator Disclaimer - Calculate Fast';
+      document.title = 'Disclaimer | Calculate Fast';
       container.innerHTML = `
         <div class="breadcrumbs">
           <a href="#/" class="breadcrumb-link">Home</a>
