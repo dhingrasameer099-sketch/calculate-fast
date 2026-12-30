@@ -784,7 +784,7 @@ const AppRouter = {
         </div>
       `;
     } else if (pageKey === 'privacy') {
-      document.title = 'Privacy Policy - Calculate Fast';
+      document.title = 'Privacy Policy | Calculate Fast';
       container.innerHTML = `
         <div class="breadcrumbs">
           <a href="#/" class="breadcrumb-link">Home</a>
