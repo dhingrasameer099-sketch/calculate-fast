@@ -4223,10 +4223,20 @@ body.dark-theme .breadcrumbs .breadcrumb-current {
 
 @media (max-width: 767px) {
   .cf-cookie-banner {
-    bottom: 0.65rem;
-    left: 0.65rem;
-    right: 0.65rem;
-    padding: 1rem;
+    bottom: 0.5rem;
+    left: 0.5rem;
+    right: 0.5rem;
+    padding: 0.85rem 0.95rem;
+  }
+
+  .cf-cookie-banner-title {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .cf-cookie-banner-desc {
+    font-size: 0.78rem;
+    line-height: 1.4;
   }
 
   .cf-cookie-banner-actions,
@@ -4238,11 +4248,18 @@ body.dark-theme .breadcrumbs .breadcrumb-current {
   .cf-cookie-banner-actions .cf-cookie-btn,
   .cf-cookie-modal-footer .cf-cookie-btn {
     flex: 1 1 auto;
+    padding: 0.48rem 0.7rem;
+    font-size: 0.78rem;
   }
 }
 
 @media (max-width: 480px) {
-  .cf-cookie-banner-actions,
+  .cf-cookie-banner-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
   .cf-cookie-modal-footer {
     flex-direction: column;
     align-items: stretch;
