@@ -2797,9 +2797,8 @@ input, select, textarea {
 }
 
 .site-footer .brand-logo {
-  background: #FFFFFF;
-  padding: 0.25rem 0.45rem;
-  border-radius: var(--radius-md);
+  background: transparent;
+  padding: 0;
   display: inline-flex;
   width: fit-content;
 }
